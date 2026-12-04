@@ -5,6 +5,7 @@ export interface Project {
   title: string;
   slug: string;
   shortDescription: string;
+  longDescription?: string;
   technologies: string[];
   liveUrl?: string;
   githubUrl?: string;

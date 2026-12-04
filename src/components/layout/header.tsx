@@ -15,22 +15,15 @@ const NAV_LINKS = [
 export function Header() {
   const pathname = usePathname();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-
   const [prevPathname, setPrevPathname] = useState(pathname);
 
-  // Fermer le menu au changement de page
   if (pathname !== prevPathname) {
     setPrevPathname(pathname);
     setIsMobileMenuOpen(false);
   }
 
-  // Empêcher le scroll du body
   useEffect(() => {
-    if (isMobileMenuOpen) {
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "unset";
-    }
+    document.body.style.overflow = isMobileMenuOpen ? "hidden" : "unset";
     return () => {
       document.body.style.overflow = "unset";
     };
@@ -39,27 +32,21 @@ export function Header() {
   return (
     <header className="sticky top-0 z-60 w-full border-b border-white/10 bg-background/80 backdrop-blur-md">
       <div className="container mx-auto flex h-16 items-center justify-between px-4 sm:px-6 lg:px-8">
-        {/* Nom + Prénom */}
         <Link
           href="/"
-          className="text-lg font-bold tracking-tight hover:text-accent transition-colors z-70 relative"
+          className="text-lg font-bold tracking-tight hover:text-accent transition-colors z-70 relative cursor-pointer"
           onClick={() => setIsMobileMenuOpen(false)}
         >
           [TON_PRENOM] [TON_NOM]
         </Link>
 
-        {/* Navigation Desktop & Theme Toggle */}
         <div className="hidden md:flex items-center gap-8">
           <nav className="flex items-center gap-6">
             {NAV_LINKS.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className={`text-sm font-medium transition-colors hover:text-accent ${
-                  pathname.startsWith(link.href)
-                    ? "text-accent"
-                    : "text-foreground/80"
-                }`}
+                className={`text-sm font-medium transition-colors hover:text-accent cursor-pointer ${pathname.startsWith(link.href) ? "text-accent" : "text-foreground/80"}`}
               >
                 {link.label}
               </Link>
@@ -68,11 +55,10 @@ export function Header() {
           <ThemeToggle />
         </div>
 
-        {/* Mobile : Theme Toggle + Burger Button */}
         <div className="flex items-center gap-4 md:hidden z-70 relative">
           <ThemeToggle />
           <button
-            className="p-2 text-foreground"
+            className="p-2 text-foreground cursor-pointer"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             aria-label="Toggle menu"
           >
@@ -109,13 +95,8 @@ export function Header() {
           </button>
         </div>
 
-        {/* Menu Mobile Overlay */}
         <div
-          className={`fixed inset-0 top-16 z-50 h-[calc(100vh-4rem)] bg-background transition-all duration-300 ease-in-out md:hidden flex flex-col ${
-            isMobileMenuOpen
-              ? "opacity-100 pointer-events-auto"
-              : "opacity-0 pointer-events-none"
-          }`}
+          className={`fixed inset-0 top-16 z-50 h-[calc(100vh-4rem)] bg-background transition-all duration-300 ease-in-out md:hidden flex flex-col ${isMobileMenuOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"}`}
         >
           <nav className="flex flex-col gap-2 p-6 mt-4">
             {NAV_LINKS.map((link) => (
@@ -123,11 +104,7 @@ export function Header() {
                 key={link.href}
                 href={link.href}
                 onClick={() => setIsMobileMenuOpen(false)}
-                className={`text-2xl font-semibold p-4 rounded-xl transition-colors ${
-                  pathname.startsWith(link.href)
-                    ? "bg-accent/10 text-accent"
-                    : "text-foreground hover:bg-white/5"
-                }`}
+                className={`text-2xl font-semibold p-4 rounded-xl transition-colors cursor-pointer ${pathname.startsWith(link.href) ? "bg-accent/10 text-accent" : "text-foreground hover:bg-white/5"}`}
               >
                 {link.label}
               </Link>

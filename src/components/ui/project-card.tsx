@@ -1,12 +1,13 @@
 import Link from "next/link";
 import { Project } from "@/types";
-// import Image from 'next/image' // 👈 À décommenter quand j'aurai les images
+// import Image from 'next/image' // 👈 À décommenter quand j'aurai mes images
 
 interface ProjectCardProps {
   project: Project;
+  detailed?: boolean;
 }
 
-export function ProjectCard({ project }: ProjectCardProps) {
+export function ProjectCard({ project, detailed = false }: ProjectCardProps) {
   return (
     <div className="group relative flex flex-col h-full rounded-xl border border-white/10 bg-background/40 backdrop-blur-md overflow-hidden transition-all duration-300 hover:border-accent/50 hover:shadow-[0_0_30px_rgba(59,130,246,0.15)]">
       {/* Lien principal */}
@@ -30,7 +31,6 @@ export function ProjectCard({ project }: ProjectCardProps) {
           />
         */}
 
-        {/* Skeleton Loader / Placeholder */}
         <div className="absolute inset-0 flex items-center justify-center animate-pulse bg-white/5">
           <div className="flex flex-col items-center gap-3 opacity-30">
             <svg
@@ -67,9 +67,13 @@ export function ProjectCard({ project }: ProjectCardProps) {
           )}
         </div>
 
-        {/* Description */}
-        <p className="text-sm text-foreground/70 mb-5 flex-1 line-clamp-3">
-          {project.shortDescription}
+        {/* Description (longue ou courte selon la prop) */}
+        <p
+          className={`text-sm text-foreground/70 mb-5 flex-1 ${detailed ? "" : "line-clamp-3"}`}
+        >
+          {detailed
+            ? project.longDescription || project.shortDescription
+            : project.shortDescription}
         </p>
 
         {/* Technologies */}
@@ -84,10 +88,10 @@ export function ProjectCard({ project }: ProjectCardProps) {
           ))}
         </div>
 
-        {/* Liens (Boutons en bas de carte) */}
+        {/* Liens */}
         <div className="flex items-center justify-between mt-auto pt-4 border-t border-white/5">
           <span className="text-sm font-medium text-accent group-hover:underline flex items-center gap-1">
-            Voir le projet
+            Détails du projet
             <svg
               width="14"
               height="14"
