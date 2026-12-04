@@ -3,7 +3,6 @@
 import { useTheme } from "next-themes";
 import { useSyncExternalStore } from "react";
 
-// Fonction vide pour useSyncExternalStore
 const subscribe = () => () => {};
 
 export function ThemeToggle() {
@@ -16,21 +15,21 @@ export function ThemeToggle() {
 
   if (!mounted) {
     return (
-      <div className="fixed bottom-6 right-6 z-50 h-12 w-12 rounded-full border border-white/10 bg-background/80 backdrop-blur-md" />
+      <div className="h-10 w-10 rounded-full border border-white/10 bg-white/5 animate-pulse" />
     );
   }
 
   return (
     <button
       onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-      className="fixed bottom-6 right-6 z-50 flex h-12 w-12 items-center justify-center rounded-full border border-white/10 bg-background/80 backdrop-blur-md transition-colors hover:bg-accent hover:text-white"
+      className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-white/5 text-foreground/80 transition-colors hover:bg-accent hover:text-white"
       aria-label="Changer de thème"
     >
       {theme === "dark" ? (
         <svg
           xmlns="http://www.w3.org/2000/svg"
-          width="20"
-          height="20"
+          width="18"
+          height="18"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -51,8 +50,8 @@ export function ThemeToggle() {
       ) : (
         <svg
           xmlns="http://www.w3.org/2000/svg"
-          width="20"
-          height="20"
+          width="18"
+          height="18"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
