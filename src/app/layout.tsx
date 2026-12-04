@@ -1,7 +1,12 @@
 import type { Metadata } from "next";
+import { headers } from "next/headers";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Providers } from "./providers";
+import { Header } from "@/components/layout/header";
+import { Footer } from "@/components/layout/footer";
+import { PageBackground } from "@/components/layout/page-background";
+import { ThemeToggle } from "@/components/theme-toggle";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -13,7 +18,6 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-// ⚠️ Placeholder SEO de base — sera enrichi à l'étape 6 (sitemap, robots, JSON-LD)
 export const metadata: Metadata = {
   title: {
     default: "[TON_NOM] — Portfolio",
@@ -21,26 +25,33 @@ export const metadata: Metadata = {
   },
   description:
     "[TON_NOM], développeur. Portfolio de projets, compétences et contact.",
-  metadataBase: new URL("https://[TON_DOMAINE].com"),
+  metadataBase: new URL("http://localhost:3000"),
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const nonce = (await headers()).get("x-nonce") ?? undefined;
+
   return (
     <html lang="fr" suppressHydrationWarning>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased min-h-screen flex flex-col`}
       >
         <Providers
           attribute="class"
           defaultTheme="dark"
           enableSystem={false}
           disableTransitionOnChange
+          nonce={nonce}
         >
-          {children}
+          <PageBackground />
+          <Header />
+          <main className="flex-1 relative z-10">{children}</main>
+          <Footer />
+          <ThemeToggle />
         </Providers>
       </body>
     </html>
