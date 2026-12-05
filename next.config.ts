@@ -1,6 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  experimental: {
+    // Optimise les imports de lucide-react (tree-shaking)
+    optimizePackageImports: ["lucide-react"],
+  },
   async headers() {
     return [
       {

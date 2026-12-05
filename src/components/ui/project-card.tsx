@@ -5,12 +5,16 @@ import { Project } from "@/types";
 interface ProjectCardProps {
   project: Project;
   detailed?: boolean;
+  priority?: boolean;
 }
 
-export function ProjectCard({ project, detailed = false }: ProjectCardProps) {
+export function ProjectCard({
+  project,
+  detailed = false,
+  priority = false,
+}: ProjectCardProps) {
   return (
     <div className="group relative flex flex-col h-full rounded-xl border border-white/10 bg-background/40 backdrop-blur-md overflow-hidden transition-all duration-300 hover:border-accent/50 hover:shadow-[0_0_30px_rgba(59,130,246,0.15)]">
-      {/* Lien principal */}
       <Link
         href={`/projets/${project.slug}`}
         className="absolute inset-0 z-10"
@@ -20,16 +24,15 @@ export function ProjectCard({ project, detailed = false }: ProjectCardProps) {
       {/* ESPACE IMAGE */}
       <div className="relative aspect-video w-full overflow-hidden bg-muted border-b border-white/5">
         {project.imageUrl ? (
-          // Si l'image existe, on l'affiche
           <Image
             src={project.imageUrl}
             alt={`Aperçu du projet ${project.title}`}
             fill
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+            preload={priority}
             className="object-cover transition-transform duration-500 group-hover:scale-105"
           />
         ) : (
-          // Sinon, on garde l'animation Skeleton
           <div className="absolute inset-0 flex items-center justify-center animate-pulse bg-white/5">
             <div className="flex flex-col items-center gap-3 opacity-30">
               <svg
@@ -55,7 +58,6 @@ export function ProjectCard({ project, detailed = false }: ProjectCardProps) {
       </div>
 
       <div className="flex flex-col flex-1 p-5">
-        {/* Titre & Statut */}
         <div className="flex items-start justify-between gap-2 mb-3">
           <h3 className="text-xl font-bold tracking-tight group-hover:text-accent transition-colors">
             {project.title}
@@ -67,7 +69,6 @@ export function ProjectCard({ project, detailed = false }: ProjectCardProps) {
           )}
         </div>
 
-        {/* Description (longue ou courte selon la prop) */}
         <p
           className={`text-sm text-foreground/70 mb-5 flex-1 ${detailed ? "" : "line-clamp-3"}`}
         >
@@ -76,7 +77,6 @@ export function ProjectCard({ project, detailed = false }: ProjectCardProps) {
             : project.shortDescription}
         </p>
 
-        {/* Technologies */}
         <div className="flex flex-wrap gap-2 mb-5">
           {project.technologies.map((tech) => (
             <span
@@ -88,7 +88,6 @@ export function ProjectCard({ project, detailed = false }: ProjectCardProps) {
           ))}
         </div>
 
-        {/* Liens */}
         <div className="flex items-center justify-between mt-auto pt-4 border-t border-white/5">
           <span className="text-sm font-medium text-accent group-hover:underline flex items-center gap-1">
             Détails du projet
@@ -107,13 +106,12 @@ export function ProjectCard({ project, detailed = false }: ProjectCardProps) {
             </svg>
           </span>
 
-          {/* Lien Live (z-20 pour être cliquable au-dessus du lien principal) */}
           {project.liveUrl && (
             <a
               href={project.liveUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="relative z-20 flex items-center gap-1.5 text-xs font-semibold text-foreground/80 hover:text-white bg-white/5 hover:bg-accent px-3 py-1.5 rounded-md transition-colors border border-white/10 hover:border-accent"
+              className="relative z-20 flex items-center gap-1.5 text-xs font-semibold text-foreground/80 hover:text-white bg-white/5 hover:bg-accent px-3 py-1.5 rounded-md transition-colors border border-white/10 hover:border-accent cursor-pointer"
             >
               Site en ligne
               <svg

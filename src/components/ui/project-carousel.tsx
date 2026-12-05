@@ -47,7 +47,11 @@ export function ProjectCarousel({ projects }: ProjectCarouselProps) {
           key={currentIndex}
           className="w-full animate-in fade-in zoom-in-95 duration-500 ease-out fill-mode-both"
         >
-          <ProjectCard project={projects[currentIndex]} detailed={true} />
+          <ProjectCard
+            project={projects[currentIndex]}
+            detailed={true}
+            priority={currentIndex === 0}
+          />
         </div>
 
         <button

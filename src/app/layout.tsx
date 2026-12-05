@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { headers } from "next/headers";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
@@ -18,14 +18,76 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+// Configuration du viewport (couleur de la barre d'adresse sur mobile)
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 5,
+  userScalable: true,
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#0a0a0a" },
+  ],
+};
+
+// Métadonnées SEO complètes
 export const metadata: Metadata = {
+  metadataBase: new URL("http://localhost:3000"),
+
+  // Titre et description
   title: {
-    default: "Matteo Ventura — Portfolio",
+    default: "Matteo Ventura — Développeur Web Full Stack",
     template: "%s | Matteo Ventura",
   },
   description:
-    "Matteo Ventura, développeur. Portfolio de projets, compétences et contact.",
-  metadataBase: new URL("http://localhost:3000"),
+    "Portfolio de Matteo Ventura, développeur web full stack spécialisé en frameworks modernes tant frontend que backend. Découvrez mes projets, mon parcours et contactez-moi.",
+  keywords: [
+    "Matteo Ventura",
+    "Développeur Web",
+    "Full Stack",
+    "Frontend",
+    "Backend",
+    "Portfolio",
+  ],
+  authors: [{ name: "Matteo Ventura" }],
+  creator: "Matteo Ventura",
+
+  // Open Graph (pour Facebook, LinkedIn, etc.)
+  openGraph: {
+    type: "website",
+    locale: "fr_FR",
+    url: "http://localhost:3000",
+    siteName: "Matteo Ventura - Portfolio",
+    title: "Matteo Ventura - Développeur Web Full Stack",
+    description: "Portfolio de Matteo Ventura, développeur web full stack.",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Aperçu du portfolio de Matteo Ventura",
+      },
+    ],
+  },
+
+  // Twitter Cards
+  twitter: {
+    card: "summary_large_image",
+    title: "Matteo Ventura - Développeur Web Full Stack",
+    description: "Portfolio de Matteo Ventura, développeur web full stack.",
+    images: ["/og-image.png"],
+  },
+
+  // Canonical URL (évite le contenu dupliqué)
+  alternates: {
+    canonical: "/",
+  },
+
+  // Directives pour les robots
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default async function RootLayout({
