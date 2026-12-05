@@ -66,7 +66,6 @@ export default async function ProjectDetailPage({ params }: Props) {
       />
 
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 max-w-4xl">
-        {/* Bouton Retour */}
         <Link
           href="/projets"
           className="inline-flex items-center gap-2 text-sm font-medium text-foreground/60 hover:text-accent transition-colors mb-8 cursor-pointer"
@@ -86,7 +85,6 @@ export default async function ProjectDetailPage({ params }: Props) {
           Retour aux projets
         </Link>
 
-        {/* En-tête du projet */}
         <div className="mb-10">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">
@@ -161,19 +159,16 @@ export default async function ProjectDetailPage({ params }: Props) {
           </div>
         </div>
 
-        {/* Image / Placeholder */}
         <div className="relative aspect-video w-full overflow-hidden rounded-xl bg-muted border border-white/10 mb-12">
           {project.imageUrl ? (
-            // Si l'image existe, on l'affiche
             <Image
               src={project.imageUrl}
               alt={`Aperçu du projet ${project.title}`}
               fill
+              preload
               className="object-cover"
-              priority
             />
           ) : (
-            // Sinon, on garde l'animation Skeleton
             <div className="absolute inset-0 flex items-center justify-center animate-pulse bg-white/5">
               <div className="flex flex-col items-center gap-3 opacity-30">
                 <svg
@@ -198,7 +193,6 @@ export default async function ProjectDetailPage({ params }: Props) {
           )}
         </div>
 
-        {/* Description longue */}
         <div className="prose prose-invert prose-lg max-w-none text-foreground/80 leading-relaxed">
           <h2 className="text-2xl font-bold text-foreground mb-4">
             À propos de ce projet
