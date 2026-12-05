@@ -32,7 +32,7 @@ export const viewport: Viewport = {
 
 // Métadonnées SEO complètes
 export const metadata: Metadata = {
-  metadataBase: new URL("http://localhost:3000"),
+  metadataBase: new URL("https://matteo-ventura-portfolio.vercel.app/"),
 
   // Titre et description
   title: {
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "fr_FR",
-    url: "http://localhost:3000",
+    url: "https://matteo-ventura-portfolio.vercel.app/",
     siteName: "Matteo Ventura - Portfolio",
     title: "Matteo Ventura - Développeur Web Full Stack",
     description: "Portfolio de Matteo Ventura, développeur web full stack.",
