@@ -1,6 +1,6 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Project } from "@/types";
-// import Image from 'next/image' // 👈 À décommenter quand j'aurai mes images
 
 interface ProjectCardProps {
   project: Project;
@@ -17,41 +17,41 @@ export function ProjectCard({ project, detailed = false }: ProjectCardProps) {
         aria-label={`Voir les détails du projet ${project.title}`}
       />
 
-      {/* ESPACE IMAGE (Avec Skeleton Loading) */}
+      {/* ESPACE IMAGE */}
       <div className="relative aspect-video w-full overflow-hidden bg-muted border-b border-white/5">
-        {/* 
-          👇👇👇 DÉCOMMENTER CES LIGNES ET AJOUTER MES IMAGES DANS PUBLIC/ 👇👇👇
-          
+        {project.imageUrl ? (
+          // Si l'image existe, on l'affiche
           <Image
-            src={project.imageUrl!}
+            src={project.imageUrl}
             alt={`Aperçu du projet ${project.title}`}
             fill
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
             className="object-cover transition-transform duration-500 group-hover:scale-105"
           />
-        */}
-
-        <div className="absolute inset-0 flex items-center justify-center animate-pulse bg-white/5">
-          <div className="flex flex-col items-center gap-3 opacity-30">
-            <svg
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-              <circle cx="8.5" cy="8.5" r="1.5"></circle>
-              <polyline points="21 15 16 10 5 21"></polyline>
-            </svg>
-            <span className="text-xs font-mono tracking-wider">
-              Chargement de l&apos;aperçu...
-            </span>
+        ) : (
+          // Sinon, on garde l'animation Skeleton
+          <div className="absolute inset-0 flex items-center justify-center animate-pulse bg-white/5">
+            <div className="flex flex-col items-center gap-3 opacity-30">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                <polyline points="21 15 16 10 5 21"></polyline>
+              </svg>
+              <span className="text-xs font-mono tracking-wider">
+                Image à venir...
+              </span>
+            </div>
           </div>
-        </div>
+        )}
       </div>
 
       <div className="flex flex-col flex-1 p-5">

@@ -45,7 +45,7 @@ export function Footer() {
               </Link>
             ))}
             <a
-              href="https://github.com/[TON_USERNAME_GITHUB]"
+              href="https://github.com/MacFly-99"
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm text-foreground/70 hover:text-accent transition-colors"
@@ -56,7 +56,7 @@ export function Footer() {
         </div>
 
         <div className="mt-6 text-center text-xs text-foreground/50">
-          © {new Date().getFullYear()} [TON_NOM]. Tous droits réservés.
+          © {new Date().getFullYear()} Matteo Ventura. Tous droits réservés.
         </div>
       </div>
     </footer>

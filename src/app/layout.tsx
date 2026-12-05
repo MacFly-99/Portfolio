@@ -20,11 +20,11 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "[TON_NOM] — Portfolio",
-    template: "%s | [TON_NOM]",
+    default: "Matteo Ventura — Portfolio",
+    template: "%s | Matteo Ventura",
   },
   description:
-    "[TON_NOM], développeur. Portfolio de projets, compétences et contact.",
+    "Matteo Ventura, développeur. Portfolio de projets, compétences et contact.",
   metadataBase: new URL("http://localhost:3000"),
 };
 

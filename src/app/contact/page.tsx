@@ -66,7 +66,7 @@ export default function ContactPage() {
             <div>
               <h3 className="text-lg font-bold mb-1">Localisation</h3>
               <p className="text-foreground/70">
-                [TA_VILLE], [TON_PAYS]
+                Annemasse, France
                 <br />
                 <span className="text-sm text-foreground/50">
                   Disponible pour du télétravail
@@ -79,7 +79,7 @@ export default function ContactPage() {
             <h3 className="text-lg font-bold mb-6">Retrouvez-moi sur</h3>
             <div className="flex flex-col gap-3">
               <a
-                href="https://github.com/[TON_USERNAME_GITHUB]"
+                href="https://github.com/MacFly-99"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-between p-4 rounded-lg bg-white/5 hover:bg-white/10 border border-transparent hover:border-white/10 transition-all cursor-pointer group"
