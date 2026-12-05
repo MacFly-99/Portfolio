@@ -17,13 +17,12 @@ export default function Home() {
 
         {/* Titre & Résumé */}
         <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight mb-6">
-          Salut, je suis <span className="text-accent">[TON_PRENOM]</span>
+          Salut, je suis <span className="text-accent">Matteo Ventura</span>
         </h1>
         <p className="text-lg md:text-xl text-foreground/70 leading-relaxed">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Je suis un
-          développeur passionné qui aime créer des expériences web modernes,
-          performantes et sécurisées. Sed do eiusmod tempor incididunt ut labore
-          et dolore magna aliqua.
+          Je suis un développeur web full stack passionné qui aime créer des
+          expériences, applications et sites web modernes, performants et
+          sécurisés.
         </p>
       </section>
 

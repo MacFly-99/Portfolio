@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description:
     "Découvrez mon parcours, ma philosophie de développement et les technologies que j'utilise au quotidien pour créer des applications web performantes.",
   openGraph: {
-    title: "À propos | [TON_NOM]",
+    title: "À propos | Matteo Ventura",
     description: "Découvrez mon parcours et mes compétences techniques.",
   },
 };
@@ -20,11 +20,11 @@ export default async function AboutPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Person",
-    name: "[TON_PRENOM] [TON_NOM]",
+    name: "Matteo Ventura",
     jobTitle: "Développeur Web",
     url: "https://[TON_DOMAINE].com/a-propos",
     sameAs: [
-      "https://github.com/[TON_USERNAME_GITHUB]",
+      "https://github.com/MacFly-99",
       "https://www.linkedin.com/in/[TON_LINKEDIN]", // Optionnel
     ],
     knowsAbout: skillsData.flatMap((category) => category.skills),
@@ -46,27 +46,39 @@ export default async function AboutPage() {
             <div className="flex-1">
               <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight mb-6">
                 Enchanté, je suis{" "}
-                <span className="text-accent">[TON_PRENOM]</span>
+                <span className="text-accent">Matteo Ventura</span>
               </h1>
 
               <div className="prose prose-invert prose-lg text-foreground/80 leading-relaxed space-y-4">
                 <p>
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed
-                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
-                  laboris nisi ut aliquip ex ea commodo consequat.
+                  Issu de plusieurs formations notamment en logistique, puis
+                  dans le commerce de détail et enfin dans la restauration, je
+                  me suis reconverti dans le développement web il y a 2 ans
+                  environ. L&apos;informatique a toujours été une passion pour
+                  moi mais je n&apos;avais jamais eu l&apos;opportunité de
+                  m&apos;y consacrer pleinement hors loisir ou passe-temps.
+                  Lorsque j&apos;ai décidé de me reconvertir professionnellement
+                  car je n&apos;étais jamais vraiment heureux dans les métiers
+                  que j&apos;exerçais, j&apos;ai choisi de me tourner vers le
+                  développement web. J&apos;ai vécu une véritable renaissance et
+                  je peux désormais dire que j&apos;ai trouvé ma voie. J&apos;ai
+                  transformé ma passion en un métier en constante évolution dans
+                  lequel je m&apos;épanouis.
                 </p>
                 <p>
-                  Duis aute irure dolor in reprehenderit in voluptate velit esse
-                  cillum dolore eu fugiat nulla pariatur. Excepteur sint
-                  occaecat cupidatat non proident, sunt in culpa qui officia
-                  deserunt mollit anim id est laborum.
+                  J&apos;ai encore beaucoup à apprendre et à explorer dans le
+                  domaine du développement web mais je me perfectionne de jour
+                  en jour car j&apos;aime profondément ce que je fais
+                  aujourd&apos;hui et je ne vois actuellement aucun autre
+                  secteur professionnel dans lequel je serai aussi heureux
+                  d&apos;avancer, de proposer mes services, de partager mes
+                  connaissances et d&apos;utiliser mon expérience.
                 </p>
                 <p className="font-medium text-foreground">
                   👉{" "}
                   <em>
-                    [C&apos;est ici que je raconterai mon parcours, ma passion
-                    pour le code, et ce qui me motive au quotidien.]
+                    C&apos;est avec plaisir que je vous raconte mon parcours, ma
+                    passion pour le code, et ce qui me motive au quotidien.
                   </em>
                 </p>
               </div>

@@ -37,7 +37,7 @@ export function Header() {
           className="text-lg font-bold tracking-tight hover:text-accent transition-colors z-70 relative cursor-pointer"
           onClick={() => setIsMobileMenuOpen(false)}
         >
-          [TON_PRENOM] [TON_NOM]
+          Matteo Ventura
         </Link>
 
         <div className="hidden md:flex items-center gap-8">

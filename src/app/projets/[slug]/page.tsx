@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
+import Image from "next/image";
 import { headers } from "next/headers";
 import { projects } from "@/lib/projects";
 
@@ -8,14 +9,12 @@ interface Props {
   params: Promise<{ slug: string }>;
 }
 
-// 1. Génération Statique des routes (SSG) pour des performances optimales
 export async function generateStaticParams() {
   return projects.map((project) => ({
     slug: project.slug,
   }));
 }
 
-// 2. Génération dynamique des Métadonnées SEO
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const project = projects.find((p) => p.slug === slug);
@@ -44,7 +43,6 @@ export default async function ProjectDetailPage({ params }: Props) {
     notFound();
   }
 
-  // 3. SEO Avancé : Données structurées JSON-LD (Schema.org)
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
@@ -61,7 +59,6 @@ export default async function ProjectDetailPage({ params }: Props) {
 
   return (
     <>
-      {/* Injection du JSON-LD pour Google */}
       <script
         type="application/ld+json"
         nonce={nonce}
@@ -166,38 +163,39 @@ export default async function ProjectDetailPage({ params }: Props) {
 
         {/* Image / Placeholder */}
         <div className="relative aspect-video w-full overflow-hidden rounded-xl bg-muted border border-white/10 mb-12">
-          {/* 
-            👇👇👇 DÉCOMMENTER CES LIGNES ET AJOUTER MES IMAGES DANS PUBLIC/ 👇👇👇
-            
+          {project.imageUrl ? (
+            // Si l'image existe, on l'affiche
             <Image
-              src={project.imageUrl!}
+              src={project.imageUrl}
               alt={`Aperçu du projet ${project.title}`}
               fill
               className="object-cover"
               priority
             />
-          */}
-          <div className="absolute inset-0 flex items-center justify-center animate-pulse bg-white/5">
-            <div className="flex flex-col items-center gap-3 opacity-30">
-              <svg
-                width="32"
-                height="32"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-                <circle cx="8.5" cy="8.5" r="1.5"></circle>
-                <polyline points="21 15 16 10 5 21"></polyline>
-              </svg>
-              <span className="text-sm font-mono tracking-wider">
-                Aperçu en cours de chargement...
-              </span>
+          ) : (
+            // Sinon, on garde l'animation Skeleton
+            <div className="absolute inset-0 flex items-center justify-center animate-pulse bg-white/5">
+              <div className="flex flex-col items-center gap-3 opacity-30">
+                <svg
+                  width="32"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                  <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                  <polyline points="21 15 16 10 5 21"></polyline>
+                </svg>
+                <span className="text-sm font-mono tracking-wider">
+                  Aperçu en cours de chargement...
+                </span>
+              </div>
             </div>
-          </div>
+          )}
         </div>
 
         {/* Description longue */}
