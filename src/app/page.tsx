@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { ArrowRight, Mail } from "lucide-react";
 import { projects } from "@/lib/projects";
 import { ProjectCard } from "@/components/ui/project-card";
 
@@ -14,13 +16,31 @@ export default function Home() {
         </div>
 
         <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight mb-6">
-          Salut, je suis <span className="text-accent">Matteo Ventura</span>
+          Salut, je suis <span className="text-accent">Matteo DevWeb</span>
         </h1>
-        <p className="text-lg md:text-xl text-foreground/70 leading-relaxed">
+        <p className="text-lg md:text-xl text-foreground/70 leading-relaxed mb-10">
           Je suis un développeur web full stack passionné qui aime créer des
           expériences, applications et sites web modernes, performants et
           sécurisés.
         </p>
+
+        {/* BOUTONS */}
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
+          <Link
+            href="/services"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-accent text-white px-8 py-3.5 rounded-xl font-semibold hover:bg-accent/90 transition-all hover:shadow-[0_0_20px_rgba(59,130,246,0.4)] hover:scale-105 active:scale-95 cursor-pointer"
+          >
+            Découvrir mes services
+            <ArrowRight className="w-5 h-5" />
+          </Link>
+          <Link
+            href="/contact"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/5 border border-white/10 text-foreground px-8 py-3.5 rounded-xl font-semibold hover:bg-white/10 transition-all hover:scale-105 active:scale-95 cursor-pointer"
+          >
+            Me contacter
+            <Mail className="w-5 h-5 text-foreground/70" />
+          </Link>
+        </div>
       </section>
 
       <section id="projets">

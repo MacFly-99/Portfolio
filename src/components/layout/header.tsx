@@ -1,12 +1,14 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useState, useEffect } from "react";
 import { ThemeToggle } from "@/components/theme-toggle";
 
 const NAV_LINKS = [
   { href: "/projets", label: "Projets" },
+  { href: "/services", label: "Services" },
   { href: "/a-propos", label: "À propos" },
   { href: "/contact", label: "Contact" },
   { href: "/cv", label: "CV" },
@@ -34,10 +36,20 @@ export function Header() {
       <div className="container mx-auto flex h-16 items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link
           href="/"
-          className="text-lg font-bold tracking-tight hover:text-accent transition-colors z-70 relative cursor-pointer"
+          className="flex items-center gap-3 text-lg font-bold tracking-tight hover:text-accent transition-colors z-70 relative cursor-pointer group"
           onClick={() => setIsMobileMenuOpen(false)}
         >
-          Matteo Ventura
+          <div className="relative w-8 h-8 md:w-9 md:h-9 overflow-hidden rounded-lg border border-white/10 bg-white/5 group-hover:border-accent/50 transition-colors">
+            <Image
+              src="/logo-matteo-devweb.webp"
+              alt="Logo Matteo DevWeb"
+              fill
+              sizes="40px"
+              className="object-cover"
+              priority
+            />
+          </div>
+          <span>Matteo DevWeb</span>
         </Link>
 
         <div className="hidden md:flex items-center gap-8">

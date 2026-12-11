@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Mail, MapPin, ArrowRight } from "lucide-react";
-import { GithubIcon, LinkedinIcon } from "@/components/social-icons";
+import { GithubIcon, InstagramIcon } from "@/components/social-icons";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     "Un projet en tête ? Contactez-moi directement par e-mail ou retrouvez-moi sur mes réseaux sociaux.",
 };
 
-const MY_EMAIL = "matteo.ventura1999@gmail.com";
+const MY_EMAIL = "contact.matteo.devweb@gmail.com";
 
 export default function ContactPage() {
   const mailtoLink = `mailto:${MY_EMAIL}?subject=${encodeURIComponent("Prise de contact - Portfolio")}`;
@@ -91,15 +91,16 @@ export default function ContactPage() {
                 <ArrowRight className="w-4 h-4 text-foreground/30 group-hover:text-accent transition-colors -translate-x-2 group-hover:translate-x-0" />
               </a>
 
+              {/* Instagram */}
               <a
-                href="https://www.linkedin.com/in/[TON_LINKEDIN]"
+                href="https://www.instagram.com/matteo.devweb"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-between p-4 rounded-lg bg-white/5 hover:bg-white/10 border border-transparent hover:border-white/10 transition-all cursor-pointer group"
               >
                 <div className="flex items-center gap-3">
-                  <LinkedinIcon className="h-5 w-5 text-foreground/70 group-hover:text-foreground transition-colors" />
-                  <span className="font-medium">LinkedIn</span>
+                  <InstagramIcon className="h-5 w-5 text-foreground/70 group-hover:text-foreground transition-colors" />
+                  <span className="font-medium">Instagram</span>
                 </div>
                 <ArrowRight className="w-4 h-4 text-foreground/30 group-hover:text-accent transition-colors -translate-x-2 group-hover:translate-x-0" />
               </a>

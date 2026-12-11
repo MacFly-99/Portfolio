@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
 import { headers } from "next/headers";
+import Image from "next/image";
+import Link from "next/link";
+import { FileText, Mail } from "lucide-react";
 import { skillsData } from "@/lib/skills";
 
 // SEO spécifique à la page À propos
@@ -20,12 +23,12 @@ export default async function AboutPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Person",
-    name: "Matteo Ventura",
+    name: "Matteo DevWeb",
     jobTitle: "Développeur Web",
-    url: "https://[TON_DOMAINE].com/a-propos",
+    url: "https://matteo-devweb-portfolio.vercel.app/a-propos",
     sameAs: [
       "https://github.com/MacFly-99",
-      "https://www.linkedin.com/in/[TON_LINKEDIN]", // Optionnel
+      "https://www.instagram.com/matteo.devweb",
     ],
     knowsAbout: skillsData.flatMap((category) => category.skills),
   };
@@ -46,7 +49,7 @@ export default async function AboutPage() {
             <div className="flex-1">
               <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight mb-6">
                 Enchanté, je suis{" "}
-                <span className="text-accent">Matteo Ventura</span>
+                <span className="text-accent">Matteo DevWeb</span>
               </h1>
 
               <div className="prose prose-invert prose-lg text-foreground/80 leading-relaxed space-y-4">
@@ -84,20 +87,34 @@ export default async function AboutPage() {
               </div>
             </div>
 
-            {/* Emplacement Photo de Profil (Optionnel) */}
-            <div className="w-full md:w-64 shrink-0 flex justify-center md:justify-end">
-              <div className="relative w-48 h-48 md:w-64 md:h-64 rounded-2xl overflow-hidden border border-white/10 bg-muted flex items-center justify-center group">
-                {/* 
-                  👇👇👇 POUR AJOUTER MA PHOTO :
-                  1. Placer mon image dans le dossier `public/` (ex: `public/avatar.jpg`)
-                  2. Décommenter les lignes ci-dessous (et l'import Image en haut du fichier)
-                */}
+            {/* Photo de Profil & Boutons */}
+            <div className="w-full md:w-64 shrink-0 flex flex-col items-center md:items-end gap-6">
+              <div className="relative w-48 h-48 md:w-64 md:h-64 rounded-2xl overflow-hidden border border-white/10 bg-muted flex items-center justify-center group shadow-2xl">
+                <Image
+                  src="/logo-matteo-devweb.webp"
+                  alt="Matteo Ventura"
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  priority
+                />
+              </div>
 
-                {/* <Image src="/avatar.jpg" alt="[TON_NOM]" fill className="object-cover" /> */}
-
-                <span className="text-sm font-mono text-foreground/40 text-center px-4">
-                  [Ma photo de profil ici]
-                </span>
+              {/* BOUTONS */}
+              <div className="flex flex-col w-full gap-3">
+                <Link
+                  href="/cv"
+                  className="w-full inline-flex items-center justify-center gap-2 bg-accent text-white px-6 py-3 rounded-xl font-semibold hover:bg-accent/90 transition-all hover:shadow-[0_0_20px_rgba(59,130,246,0.3)] hover:scale-[1.02] active:scale-95 cursor-pointer"
+                >
+                  <FileText className="w-4 h-4" />
+                  Voir mon CV
+                </Link>
+                <Link
+                  href="/contact"
+                  className="w-full inline-flex items-center justify-center gap-2 bg-white/5 border border-white/10 text-foreground px-6 py-3 rounded-xl font-semibold hover:bg-white/10 transition-all hover:scale-[1.02] active:scale-95 cursor-pointer"
+                >
+                  <Mail className="w-4 h-4 text-foreground/70" />
+                  Me contacter
+                </Link>
               </div>
             </div>
           </div>

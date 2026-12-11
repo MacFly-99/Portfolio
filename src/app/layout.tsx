@@ -32,40 +32,53 @@ export const viewport: Viewport = {
 
 // Métadonnées SEO complètes
 export const metadata: Metadata = {
-  metadataBase: new URL("https://matteo-ventura-portfolio.vercel.app/"),
+  metadataBase: new URL("https://matteo-devweb-portfolio.vercel.app/"),
 
   // Titre et description
   title: {
-    default: "Matteo Ventura — Développeur Web Full Stack",
-    template: "%s | Matteo Ventura",
+    default: "Matteo DevWeb — Développeur Web Full Stack",
+    template: "%s | Matteo DevWeb",
   },
   description:
-    "Portfolio de Matteo Ventura, développeur web full stack spécialisé en frameworks modernes tant frontend que backend. Découvrez mes projets, mon parcours et contactez-moi.",
+    "Portfolio de Matteo DevWeb, développeur web full stack spécialisé en frameworks modernes tant frontend que backend. Découvrez mes projets, mon parcours et contactez-moi.",
   keywords: [
-    "Matteo Ventura",
+    "Matteo DevWeb",
     "Développeur Web",
     "Full Stack",
     "Frontend",
     "Backend",
     "Portfolio",
   ],
-  authors: [{ name: "Matteo Ventura" }],
-  creator: "Matteo Ventura",
+  authors: [{ name: "Matteo DevWeb" }],
+  creator: "Matteo DevWeb",
+
+  // Favicons et Manifest
+  icons: {
+    icon: [
+      { url: "/favicon.ico" },
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon-96x96.png", sizes: "96x96", type: "image/png" },
+    ],
+    apple: [
+      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+    ],
+  },
+  manifest: "/site.webmanifest",
 
   // Open Graph (pour Facebook, LinkedIn, etc.)
   openGraph: {
     type: "website",
     locale: "fr_FR",
-    url: "https://matteo-ventura-portfolio.vercel.app/",
-    siteName: "Matteo Ventura - Portfolio",
-    title: "Matteo Ventura - Développeur Web Full Stack",
-    description: "Portfolio de Matteo Ventura, développeur web full stack.",
+    url: "https://matteo-devweb-portfolio.vercel.app/",
+    siteName: "Matteo DevWeb - Portfolio",
+    title: "Matteo DevWeb - Développeur Web Full Stack",
+    description: "Portfolio de Matteo DevWeb, développeur web full stack.",
     images: [
       {
-        url: "/og-image.png",
+        url: "/images/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Aperçu du portfolio de Matteo Ventura",
+        alt: "Aperçu du portfolio de Matteo DevWeb",
       },
     ],
   },
@@ -73,9 +86,9 @@ export const metadata: Metadata = {
   // Twitter Cards
   twitter: {
     card: "summary_large_image",
-    title: "Matteo Ventura - Développeur Web Full Stack",
-    description: "Portfolio de Matteo Ventura, développeur web full stack.",
-    images: ["/og-image.png"],
+    title: "Matteo DevWeb - Développeur Web Full Stack",
+    description: "Portfolio de Matteo DevWeb, développeur web full stack.",
+    images: ["/images/og-image.png"],
   },
 
   // Canonical URL (évite le contenu dupliqué)

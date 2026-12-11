@@ -2,6 +2,7 @@ import Link from "next/link";
 
 const NAV_LINKS = [
   { href: "/projets", label: "Projets" },
+  { href: "/services", label: "Services" },
   { href: "/a-propos", label: "À propos" },
   { href: "/contact", label: "Contact" },
   { href: "/cv", label: "CV" },
@@ -56,7 +57,7 @@ export function Footer() {
         </div>
 
         <div className="mt-6 text-center text-xs text-foreground/50">
-          © {new Date().getFullYear()} Matteo Ventura. Tous droits réservés.
+          © {new Date().getFullYear()} Matteo DevWeb. Tous droits réservés.
         </div>
       </div>
     </footer>
