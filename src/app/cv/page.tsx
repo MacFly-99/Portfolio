@@ -358,34 +358,6 @@ export default function CVPage() {
                     </li>
                   </ul>
                 </div>
-
-                <div className="relative pl-6 before:absolute before:left-0 before:top-2 before:bottom-0 before:w-px before:bg-white/10">
-                  <div className="absolute left-0 top-2 w-2 h-2 rounded-full bg-accent translate-x-[3.5px]"></div>
-                  <h4 className="text-lg font-bold text-foreground">
-                    Développeur Web Full Stack
-                  </h4>
-                  <div className="flex flex-col sm:flex-row sm:items-center justify-between mb-3 gap-2">
-                    <span className="text-accent font-medium">
-                      Buns-N-Sugar - Chaîne d&apos;applications
-                    </span>
-                    <span className="shrink-0 text-xs text-foreground/50 bg-white/5 px-2 py-1 rounded-md border border-white/5 w-fit">
-                      En cours
-                    </span>
-                  </div>
-                  <ul className="list-disc list-inside text-sm text-foreground/70 space-y-1.5">
-                    <li>
-                      Développement d&apos;une chaîne d&apos;applications (style
-                      PCS) avec Next.js.
-                    </li>
-                    <li>
-                      Backend Java / Spring Boot et base de données PostgreSQL.
-                    </li>
-                    <li>
-                      Conteneurisation avec Docker pour un déploiement
-                      simplifié.
-                    </li>
-                  </ul>
-                </div>
               </div>
             </section>
 
