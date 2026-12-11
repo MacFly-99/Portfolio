@@ -33,9 +33,9 @@ export default function PolitiqueConfidentialitePage() {
           </h2>
           <p>
             La protection de votre vie privée est une priorité. Cette politique
-            de confidentialité explique comment Matteo Ventura traite vos
-            données personnelles lorsque vous visitez ce site web, conformément
-            au Règlement Général sur la Protection des Données (RGPD).
+            de confidentialité explique comment Matteo DevWeb traite vos données
+            personnelles lorsque vous visitez ce site web, conformément au
+            Règlement Général sur la Protection des Données (RGPD).
           </p>
         </section>
 
@@ -102,10 +102,10 @@ export default function PolitiqueConfidentialitePage() {
             Pour exercer ces droits, vous pouvez me contacter par e-mail à
             l&apos;adresse suivante :{" "}
             <a
-              href="mailto:matteo.ventura1999@gmail.com"
+              href="mailto:contact.matteo.devweb@gmail.com"
               className="text-accent hover:underline"
             >
-              matteo.ventura1999@gmail.com
+              contact.matteo.devweb@gmail.com
             </a>
             .
           </p>
@@ -131,10 +131,10 @@ export default function PolitiqueConfidentialitePage() {
             Pour toute question relative à cette politique de confidentialité,
             vous pouvez me contacter à :{" "}
             <a
-              href="mailto:matteo.ventura1999@gmail.com"
+              href="mailto:contact.matteo.devweb@gmail.com"
               className="text-accent hover:underline"
             >
-              matteo.ventura1999@gmail.com
+              contact.matteo.devweb@gmail.com
             </a>
             .
           </p>

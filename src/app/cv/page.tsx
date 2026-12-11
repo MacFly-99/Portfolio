@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Download, Mail, MapPin, Briefcase, GraduationCap } from "lucide-react";
-import { GithubIcon, LinkedinIcon } from "@/components/social-icons";
+import { GithubIcon, InstagramIcon } from "@/components/social-icons";
+import { skillsData } from "@/lib/skills";
 
 export const metadata: Metadata = {
   title: "Mon CV",
@@ -10,6 +11,9 @@ export const metadata: Metadata = {
 };
 
 export default function CVPage() {
+  // On aplatit les compétences pour avoir une seule liste
+  const allSkills = skillsData.flatMap((category) => category.skills);
+
   return (
     <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 max-w-5xl">
       {/* En-tête avec bouton de téléchargement */}
@@ -44,7 +48,7 @@ export default function CVPage() {
                 Matteo
               </h2>
               <h2 className="text-3xl font-bold text-foreground mb-3">
-                Ventura
+                DevWeb
               </h2>
               <p className="text-accent font-semibold text-lg">
                 Développeur Web Full Stack
@@ -57,12 +61,11 @@ export default function CVPage() {
               </h3>
               <div className="flex items-center gap-3 text-sm text-foreground/80">
                 <Mail size={16} className="text-accent shrink-0" />
-                {/* Lien cliquable vers la page contact */}
                 <Link
                   href="/contact"
                   className="hover:text-accent transition-colors underline decoration-accent/30 underline-offset-4"
                 >
-                  matteo.ventura1999@gmail.com
+                  contact.matteo.devweb@gmail.com
                 </Link>
               </div>
               <div className="flex items-center gap-3 text-sm text-foreground/80">
@@ -80,9 +83,17 @@ export default function CVPage() {
                   github.com/MacFly-99
                 </a>
               </div>
+              {/* Instagram */}
               <div className="flex items-center gap-3 text-sm text-foreground/80">
-                <LinkedinIcon className="w-4 h-4 text-accent shrink-0" />
-                <span>linkedin.com/in/[MON_LINKEDIN]</span>
+                <InstagramIcon className="w-4 h-4 text-accent shrink-0" />
+                <a
+                  href="https://www.instagram.com/matteo.devweb"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="hover:text-accent transition-colors"
+                >
+                  instagram.com/matteo.devweb
+                </a>
               </div>
             </div>
 
@@ -91,43 +102,8 @@ export default function CVPage() {
                 Compétences
               </h3>
               <div className="flex flex-wrap gap-2">
-                {[
-                  "React",
-                  "Next.js",
-                  "TypeScript",
-                  "JavaScript",
-                  "Tailwind",
-                  "Bootstrap",
-                  "Sass",
-                  "SCSS",
-                  "Node.js",
-                  "Express",
-                  "REST API",
-                  "Python",
-                  "PHP",
-                  "Symfony",
-                  "Java",
-                  "Spring",
-                  "MySQL",
-                  "MongoDB",
-                  "PostgreSQL",
-                  "Git",
-                  "Docker",
-                  "CI/CD",
-                  "Figma",
-                  "SEO",
-                  "Performance Web",
-                  "Tests Unitaires",
-                  "Tests d'Intégration",
-                  "Tests End-to-End",
-                  "Web Accessibility",
-                  "Responsive Design",
-                  "Mobile-First Design",
-                  "SSR",
-                  "SSG",
-                  "CSR",
-                  "Security Best Practices",
-                ].map((skill) => (
+                {/* Utilisation de la liste centralisée */}
+                {allSkills.map((skill) => (
                   <span
                     key={skill}
                     className="bg-white/10 border border-white/5 px-2.5 py-1 rounded-md text-xs font-medium text-foreground/90"
@@ -193,12 +169,11 @@ export default function CVPage() {
                 <div className="relative pl-6 before:absolute before:left-0 before:top-2 before:bottom-0 before:w-px before:bg-white/10">
                   <div className="absolute left-0 top-2 w-2 h-2 rounded-full bg-accent translate-x-[3.5px]"></div>
                   <h4 className="text-lg font-bold text-foreground">
-                    Développeur Web Frontend
+                    Développeur Web Frontend (Freelance)
                   </h4>
                   <div className="flex flex-col sm:flex-row sm:items-center justify-between mb-3 gap-2">
                     <span className="text-accent font-medium">
-                      MediStoreGE - Site Web vitrine pour une entreprise de
-                      vente de matériel pour professionnels de santé
+                      L&apos;Association Claie des Sens - Site vitrine
                     </span>
                     <span className="shrink-0 text-xs text-foreground/50 bg-white/5 px-2 py-1 rounded-md border border-white/5 w-fit">
                       2026
@@ -206,29 +181,29 @@ export default function CVPage() {
                   </div>
                   <ul className="list-disc list-inside text-sm text-foreground/70 space-y-1.5">
                     <li>
-                      Développement d&apos;un site web vitrine avec Next.js.
+                      Développement d&apos;un site web vitrine avec Next.js et
+                      Tailwind CSS.
                     </li>
                     <li>
-                      Optimisation des performances (Core Web Vitals) et du SEO.
+                      Mise en place de la présentation de l&apos;association,
+                      des événements et du système d&apos;adhésion.
                     </li>
                     <li>
-                      Mise en place de tests unitaires, d&apos;intégration et
-                      d&apos;e2e.
+                      Optimisation des performances (Core Web Vitals) et du SEO
+                      local.
                     </li>
-                    <li>Mise en place d&apos;une sécurité robuste.</li>
-                    <li>Mise en place d&apos;une documentation technique.</li>
+                    <li>Design responsive et accessible pour tous les âges.</li>
                   </ul>
                 </div>
 
                 <div className="relative pl-6 before:absolute before:left-0 before:top-2 before:bottom-0 before:w-px before:bg-white/10">
                   <div className="absolute left-0 top-2 w-2 h-2 rounded-full bg-accent translate-x-[3.5px]"></div>
                   <h4 className="text-lg font-bold text-foreground">
-                    Développeur Web Frontend
+                    Développeur Web Frontend (Freelance)
                   </h4>
                   <div className="flex flex-col sm:flex-row sm:items-center justify-between mb-3 gap-2">
                     <span className="text-accent font-medium">
-                      Les Nuances du Plaisir - Site Web vitrine pour un
-                      sexothérapeute
+                      Les Nuances du Plaisir - Site vitrine
                     </span>
                     <span className="shrink-0 text-xs text-foreground/50 bg-white/5 px-2 py-1 rounded-md border border-white/5 w-fit">
                       2026
@@ -236,17 +211,19 @@ export default function CVPage() {
                   </div>
                   <ul className="list-disc list-inside text-sm text-foreground/70 space-y-1.5">
                     <li>
-                      Développement d&apos;un site web vitrine avec Next.js.
+                      Développement d&apos;un site web vitrine avec Next.js et
+                      Tailwind CSS.
+                    </li>
+                    <li>
+                      Mise en avant des services et de la philosophie du
+                      professionnel.
                     </li>
                     <li>
                       Optimisation des performances (Core Web Vitals) et du SEO.
                     </li>
                     <li>
-                      Mise en place de tests unitaires, d&apos;intégration et
-                      d&apos;e2e.
+                      Mise en place d&apos;une sécurité robuste (RGPD, CSP).
                     </li>
-                    <li>Mise en place d&apos;une sécurité robuste.</li>
-                    <li>Mise en place d&apos;une documentation technique.</li>
                   </ul>
                 </div>
               </div>
@@ -256,7 +233,7 @@ export default function CVPage() {
             <section>
               <h3 className="text-xl font-bold text-foreground mb-6 flex items-center gap-2">
                 <Briefcase size={20} className="text-accent" />
-                Projets Professionnels
+                Projets Professionnels & Personnels
               </h3>
 
               <div className="space-y-10">
@@ -267,8 +244,7 @@ export default function CVPage() {
                   </h4>
                   <div className="flex flex-col sm:flex-row sm:items-center justify-between mb-3 gap-2">
                     <span className="text-accent font-medium">
-                      Projet Personnel - Application SaaS de devis, factures et
-                      dépenses
+                      DevFact-Flow - Application SaaS (Devis, factures)
                     </span>
                     <span className="shrink-0 text-xs text-foreground/50 bg-white/5 px-2 py-1 rounded-md border border-white/5 w-fit">
                       2026 - Présent
@@ -276,17 +252,21 @@ export default function CVPage() {
                   </div>
                   <ul className="list-disc list-inside text-sm text-foreground/70 space-y-1.5">
                     <li>
-                      Développement d&apos;une application SaaS avec Next.js.
+                      Développement d&apos;une application SaaS avec Next.js,
+                      TypeScript et Prisma.
                     </li>
                     <li>
-                      Optimisation des performances (Core Web Vitals) et du SEO.
+                      Gestion de base de données PostgreSQL, conteneurisation
+                      avec Docker.
                     </li>
                     <li>
-                      Mise en place de tests unitaires, d&apos;intégration et
-                      d&apos;e2e.
+                      Intégration de Redis pour la mise en cache et Resend pour
+                      les e-mails.
                     </li>
-                    <li>Mise en place d&apos;une sécurité robuste.</li>
-                    <li>Mise en place d&apos;une documentation technique.</li>
+                    <li>
+                      Mise en place de tests unitaires, d&apos;intégration et de
+                      sécurité robuste.
+                    </li>
                   </ul>
                 </div>
 
@@ -297,7 +277,7 @@ export default function CVPage() {
                   </h4>
                   <div className="flex flex-col sm:flex-row sm:items-center justify-between mb-3 gap-2">
                     <span className="text-accent font-medium">
-                      Projet Personnel - Plateforme e-commerce
+                      Car Palace - Plateforme E-commerce
                     </span>
                     <span className="shrink-0 text-xs text-foreground/50 bg-white/5 px-2 py-1 rounded-md border border-white/5 w-fit">
                       2026
@@ -305,15 +285,21 @@ export default function CVPage() {
                   </div>
                   <ul className="list-disc list-inside text-sm text-foreground/70 space-y-1.5">
                     <li>
-                      Développement d&apos;une plateforme e-commerce avec React
-                      et PHP/Symfony.
+                      Développement d&apos;une plateforme e-commerce avec
+                      Next.js et Tailwind CSS.
                     </li>
                     <li>
-                      Optimisation des performances (Core Web Vitals) et du SEO.
+                      Backend Python (FastAPI) pour la flexibilité et la
+                      fluidité des échanges.
                     </li>
-                    <li>Mise en place de tests unitaires et de CI/CD.</li>
-                    <li>Mise en place d&apos;une sécurité robuste.</li>
-                    <li>Mise en place d&apos;une documentation technique.</li>
+                    <li>
+                      Utilisation de SQLAlchemy pour la sécurité en base de
+                      données.
+                    </li>
+                    <li>
+                      Architecture pensée pour la haute charge et la résilience
+                      aux cyberattaques.
+                    </li>
                   </ul>
                 </div>
 
@@ -324,7 +310,7 @@ export default function CVPage() {
                   </h4>
                   <div className="flex flex-col sm:flex-row sm:items-center justify-between mb-3 gap-2">
                     <span className="text-accent font-medium">
-                      Projet Personnel - Application intranet de covoiturage
+                      Touche Pas au Klaxon - Application Intranet
                     </span>
                     <span className="shrink-0 text-xs text-foreground/50 bg-white/5 px-2 py-1 rounded-md border border-white/5 w-fit">
                       2026
@@ -333,14 +319,71 @@ export default function CVPage() {
                   <ul className="list-disc list-inside text-sm text-foreground/70 space-y-1.5">
                     <li>
                       Développement d&apos;une application intranet de
-                      covoiturage avec PHP et Bootstrap.
+                      covoiturage avec PHP.
+                    </li>
+                    <li>Design frontend avec Bootstrap et SCSS.</li>
+                    <li>
+                      Gestion de base de données PostgreSQL et déploiement sur
+                      Render.
+                    </li>
+                    <li>Mise en place de tests et de CI/CD.</li>
+                  </ul>
+                </div>
+
+                <div className="relative pl-6 before:absolute before:left-0 before:top-2 before:bottom-0 before:w-px before:bg-white/10">
+                  <div className="absolute left-0 top-2 w-2 h-2 rounded-full bg-accent translate-x-[3.5px]"></div>
+                  <h4 className="text-lg font-bold text-foreground">
+                    Développeur Web Frontend
+                  </h4>
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between mb-3 gap-2">
+                    <span className="text-accent font-medium">
+                      Flyer DevWeb - Carte de visite virtuelle
+                    </span>
+                    <span className="shrink-0 text-xs text-foreground/50 bg-white/5 px-2 py-1 rounded-md border border-white/5 w-fit">
+                      2026
+                    </span>
+                  </div>
+                  <ul className="list-disc list-inside text-sm text-foreground/70 space-y-1.5">
+                    <li>
+                      Création d&apos;un flyer de prestation codé avec Next.js
+                      et Tailwind CSS.
                     </li>
                     <li>
-                      Optimisation des performances (Core Web Vitals) et du SEO.
+                      Approche &quot;Mobile-First&quot; pensée pour le partage
+                      sur les réseaux sociaux.
                     </li>
-                    <li>Mise en place de tests unitaires et de CI/CD.</li>
-                    <li>Mise en place d&apos;une sécurité robuste.</li>
-                    <li>Mise en place d&apos;une documentation technique.</li>
+                    <li>
+                      Optimisation pour l&apos;export et le partage facile sur
+                      tous les appareils.
+                    </li>
+                  </ul>
+                </div>
+
+                <div className="relative pl-6 before:absolute before:left-0 before:top-2 before:bottom-0 before:w-px before:bg-white/10">
+                  <div className="absolute left-0 top-2 w-2 h-2 rounded-full bg-accent translate-x-[3.5px]"></div>
+                  <h4 className="text-lg font-bold text-foreground">
+                    Développeur Web Full Stack
+                  </h4>
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between mb-3 gap-2">
+                    <span className="text-accent font-medium">
+                      Buns-N-Sugar - Chaîne d&apos;applications
+                    </span>
+                    <span className="shrink-0 text-xs text-foreground/50 bg-white/5 px-2 py-1 rounded-md border border-white/5 w-fit">
+                      En cours
+                    </span>
+                  </div>
+                  <ul className="list-disc list-inside text-sm text-foreground/70 space-y-1.5">
+                    <li>
+                      Développement d&apos;une chaîne d&apos;applications (style
+                      PCS) avec Next.js.
+                    </li>
+                    <li>
+                      Backend Java / Spring Boot et base de données PostgreSQL.
+                    </li>
+                    <li>
+                      Conteneurisation avec Docker pour un déploiement
+                      simplifié.
+                    </li>
                   </ul>
                 </div>
               </div>

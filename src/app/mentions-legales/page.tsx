@@ -33,7 +33,7 @@ export default function MentionsLegalesPage() {
           </h2>
           <p>
             Le présent site est un portfolio personnel édité par :<br />
-            <strong>Nom :</strong> Matteo Ventura
+            <strong>Nom :</strong> Matteo DevWeb
             <br />
             <strong>Statut :</strong> Freelance / Développeur Web Full Stack
             <br />
@@ -44,7 +44,7 @@ export default function MentionsLegalesPage() {
               href="mailto:matteo.ventura1999@gmail.com"
               className="text-accent hover:underline"
             >
-              matteo.ventura1999@gmail.com
+              contact.matteo.devweb@gmail.com
             </a>
             <br />
           </p>
@@ -79,7 +79,7 @@ export default function MentionsLegalesPage() {
           </h2>
           <p>
             L&apos;ensemble de ce site (structure, textes, images, code source,
-            logo) est la propriété exclusive de Matteo Ventura, sauf mention
+            logo) est la propriété exclusive de Matteo DevWeb, sauf mention
             contraire. Toute reproduction, représentation, modification,
             publication, adaptation de tout ou partie des éléments du site, quel
             que soit le moyen ou le procédé utilisé, est interdite, sauf
@@ -96,12 +96,11 @@ export default function MentionsLegalesPage() {
             4. Limitation de responsabilité
           </h2>
           <p>
-            Matteo Ventura s&apos;efforce de fournir sur ce site des
-            informations aussi précises et honnêtes que possible. Toutefois, il
-            ne pourra être tenu responsable des omissions, des inexactitudes et
-            des carences dans la mise à jour, qu&apos;elles soient de son fait
-            ou du fait des tiers partenaires qui lui fournissent ces
-            informations.
+            Matteo DevWeb s&apos;efforce de fournir sur ce site des informations
+            aussi précises et honnêtes que possible. Toutefois, il ne pourra
+            être tenu responsable des omissions, des inexactitudes et des
+            carences dans la mise à jour, qu&apos;elles soient de son fait ou du
+            fait des tiers partenaires qui lui fournissent ces informations.
           </p>
         </section>
 
@@ -111,7 +110,7 @@ export default function MentionsLegalesPage() {
           </h2>
           <p>
             Ce site peut contenir des liens hypertextes vers d&apos;autres
-            sites. Matteo Ventura n&apos;exerce aucun contrôle sur ces sites et
+            sites. Matteo DevWeb n&apos;exerce aucun contrôle sur ces sites et
             décline toute responsabilité quant à leur contenu ou leurs pratiques
             en matière de protection des données.
           </p>
