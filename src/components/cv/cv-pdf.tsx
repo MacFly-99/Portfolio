@@ -1,5 +1,5 @@
 import { Document, Page, Text, View, StyleSheet } from "@react-pdf/renderer";
-import { skillsData } from "@/lib/skills"; // Import ajouté
+import { skillsData } from "@/lib/skills";
 
 const styles = StyleSheet.create({
   page: {
@@ -283,28 +283,6 @@ export const CVDocument = () => {
               <Text style={styles.bulletText}>
                 Approche &quot;Mobile-First&quot; pensée pour le partage sur les
                 réseaux sociaux.
-              </Text>
-            </View>
-          </View>
-
-          <View style={styles.itemContainer}>
-            <Text style={styles.jobTitle}>Développeur Web Full Stack</Text>
-            <Text style={styles.jobCompany}>
-              Buns-N-Sugar - Chaîne d&apos;applications
-            </Text>
-            <Text style={styles.jobDate}>En cours</Text>
-            <View style={styles.bulletPoint}>
-              <Text style={styles.bullet}>•</Text>
-              <Text style={styles.bulletText}>
-                Développement d&apos;une chaîne d&apos;applications (style PCS)
-                avec Next.js.
-              </Text>
-            </View>
-            <View style={styles.bulletPoint}>
-              <Text style={styles.bullet}>•</Text>
-              <Text style={styles.bulletText}>
-                Backend Java / Spring Boot, base de données PostgreSQL et
-                Docker.
               </Text>
             </View>
           </View>

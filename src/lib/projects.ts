@@ -21,7 +21,7 @@ export const projects: Project[] = [
     ],
     liveUrl: "https://devfact-flow.vercel.app",
     githubUrl: "https://github.com/MacFly-99/DevFact-Flow",
-    // imageUrl: "/images/devfact-flow.webp",
+    imageUrl: "/images/devfact-flow.webp",
     status: "completed",
   },
   {
@@ -56,7 +56,7 @@ export const projects: Project[] = [
     technologies: ["Next.js", "TypeScript", "Tailwind CSS"],
     liveUrl: "https://flyer-dev-web.vercel.app/",
     githubUrl: "https://github.com/MacFly-99/Flyer-DevWeb",
-    // imageUrl: "/images/flyer-devweb.webp",
+    imageUrl: "/images/flyer-devweb.webp",
     status: "completed",
   },
   {
@@ -70,7 +70,7 @@ export const projects: Project[] = [
     technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
     liveUrl: "https://www.claiedessens.com/",
     githubUrl: "https://github.com/MacFly-99/Claie-des-Sens",
-    // imageUrl: "/images/claie-des-sens.webp",
+    imageUrl: "/images/claie-des-sens.webp",
     status: "completed",
   },
   {
@@ -83,7 +83,7 @@ export const projects: Project[] = [
     technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
     liveUrl: "https://lesnuancesduplaisir.vercel.app/",
     githubUrl: "https://github.com/MacFly-99/LesNuancesduPlaisir",
-    // imageUrl: "/images/les-nuances-du-plaisir.webp",
+    imageUrl: "/images/les-nuances-du-plaisir.webp",
     status: "completed",
   },
   {
@@ -96,11 +96,25 @@ export const projects: Project[] = [
     technologies: ["PHP", "Bootstrap", "SCSS", "PostgreSQL", "Render", "TidB"],
     liveUrl: "https://touche-pas-au-klaxon-s080.onrender.com/",
     githubUrl: "https://github.com/MacFly-99/Touche_Pas_Au_Klaxon",
-    // imageUrl: "/images/touche-pas-au-klaxon.webp",
+    imageUrl: "/images/touche-pas-au-klaxon.webp",
     status: "completed",
   },
-  {
+  /*{
     id: "7",
+    title: "MediStore-GE",
+    slug: "medistore-ge",
+    shortDescription: "Site vitrine pour une entreprise individuelle de matériels et d'équipements pour différents secteurs.",
+    longDescription:
+      "J'ai créé ce site vitrine à la demande du directeur d'une entreprise fournissant du matériel et de l'équipement pour les secteurs du médical, des centres de beauté, de l'hôtellerie et de la restauration. J'ai utilisé Next.js pour le développement du site, TypeScript pour la sécurité du code, et Tailwind CSS pour le design responsive et moderne.",
+    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
+    liveUrl: "https://example.com",
+    githubUrl: "https://github.com/MacFly-99/MediStoreGE",
+    imageUrl: "/images/medistore-ge.webp",
+    status: "completed",
+  },
+
+  {
+    id: "8",
     title: "Buns-N-Sugar",
     slug: "buns-n-sugar",
     shortDescription:
@@ -118,7 +132,8 @@ export const projects: Project[] = [
     ],
     liveUrl: "https://example.com",
     githubUrl: "https://github.com/MacFly-99/Buns-N-Sugar",
-    // imageUrl: "/images/buns-n-sugar.webp",
+    imageUrl: "/images/buns-n-sugar.webp",
     status: "in-progress",
   },
+];*/
 ];
