@@ -7,6 +7,7 @@ export function proxy(request: NextRequest) {
   const csp = [
     `default-src 'self'`,
     `script-src 'self' 'nonce-${nonce}' 'strict-dynamic'${isDev ? " 'unsafe-eval'" : ""}`,
+    // 'unsafe-inline' uniquement en dev (le HMR de Next injecte des styles)
     `style-src 'self' 'nonce-${nonce}'${isDev ? " 'unsafe-inline'" : ""}`,
     `img-src 'self' blob: data:`,
     `font-src 'self'`,

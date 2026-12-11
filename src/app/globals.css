@@ -25,6 +25,24 @@
   --font-mono: var(--font-geist-mono);
 }
 
+/*
+ * Grille de fond avec masque radial (utilisée par PageBackground).
+ * Définie ici plutôt qu'en style={{...}} : la CSP n'autorise pas les
+ * attributs style inline.
+ */
+@utility bg-grid {
+  background-image:
+    linear-gradient(to right, var(--accent) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--accent) 1px, transparent 1px);
+  background-size: 40px 40px;
+  -webkit-mask-image: radial-gradient(
+    ellipse at center,
+    black 40%,
+    transparent 80%
+  );
+  mask-image: radial-gradient(ellipse at center, black 40%, transparent 80%);
+}
+
 * {
   box-sizing: border-box;
 }
