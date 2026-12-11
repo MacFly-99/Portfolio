@@ -20,7 +20,7 @@ Bienvenue sur le dépôt de mon portfolio personnel. Ce projet est une vitrine d
 
 ## 🚀 Démo en ligne
 
-Le site est actuellement déployé et accessible à l'adresse suivante : **[https://matteo-devweb-portfolio.vercel.app/](https://matteo-devweb-portfolio.vercel.app/)**
+Le site est actuellement déployé et accessible à l'adresse suivante : **[https://portfolio-matteo-devweb.vercel.app/](https://portfolio.matteo.devweb.vercel.app/)**
 
 ## ✨ Fonctionnalités clés
 
