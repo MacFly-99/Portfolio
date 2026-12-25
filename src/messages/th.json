@@ -1,0 +1,25 @@
+{
+  "Navigation": {
+    "brand": "Matteo DevWeb",
+    "home": "หน้าแรก",
+    "projets": "ผลงาน",
+    "services": "บริการ",
+    "aPropos": "เกี่ยวกับฉัน",
+    "contact": "ติดต่อ",
+    "cv": "เรซูเม่",
+    "openMenu": "เปิดเมนู",
+    "closeMenu": "ปิดเมนู",
+    "languageSwitcherLabel": "เปลี่ยนภาษา"
+  },
+  "Footer": {
+    "rights": "สงวนลิขสิทธิ์",
+    "legal": "ข้อกำหนดทางกฎหมาย",
+    "privacy": "นโยบายความเป็นส่วนตัว",
+    "github": "GitHub"
+  },
+  "NotFound": {
+    "title": "ไม่พบหน้า",
+    "description": "ขออภัย หน้าที่คุณกำลังค้นหาไม่มีอยู่ ถูกลบ หรือไม่สามารถใช้งานได้ชั่วคราว",
+    "backHome": "กลับหน้าแรก"
+  }
+}

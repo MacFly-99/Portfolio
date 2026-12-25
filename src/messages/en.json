@@ -1,0 +1,25 @@
+{
+  "Navigation": {
+    "brand": "Matteo DevWeb",
+    "home": "Home",
+    "projets": "Projects",
+    "services": "Services",
+    "aPropos": "About",
+    "contact": "Contact",
+    "cv": "Resume",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "languageSwitcherLabel": "Change language"
+  },
+  "Footer": {
+    "rights": "All rights reserved.",
+    "legal": "Legal notice",
+    "privacy": "Privacy policy",
+    "github": "GitHub"
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "description": "Sorry, the page you are looking for does not exist, has been removed, or is temporarily unavailable.",
+    "backHome": "Back to home"
+  }
+}

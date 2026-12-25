@@ -1,0 +1,25 @@
+{
+  "Navigation": {
+    "brand": "Matteo DevWeb",
+    "home": "Home",
+    "projets": "Progetti",
+    "services": "Servizi",
+    "aPropos": "Chi sono",
+    "contact": "Contatti",
+    "cv": "CV",
+    "openMenu": "Apri menu",
+    "closeMenu": "Chiudi menu",
+    "languageSwitcherLabel": "Cambia lingua"
+  },
+  "Footer": {
+    "rights": "Tutti i diritti riservati.",
+    "legal": "Note legali",
+    "privacy": "Informativa sulla privacy",
+    "github": "GitHub"
+  },
+  "NotFound": {
+    "title": "Pagina non trovata",
+    "description": "Spiacenti, la pagina che stai cercando non esiste, è stata rimossa o non è temporaneamente disponibile.",
+    "backHome": "Torna alla home"
+  }
+}

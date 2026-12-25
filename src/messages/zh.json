@@ -1,0 +1,25 @@
+{
+  "Navigation": {
+    "brand": "Matteo DevWeb",
+    "home": "首页",
+    "projets": "项目",
+    "services": "服务",
+    "aPropos": "关于我",
+    "contact": "联系",
+    "cv": "简历",
+    "openMenu": "打开菜单",
+    "closeMenu": "关闭菜单",
+    "languageSwitcherLabel": "切换语言"
+  },
+  "Footer": {
+    "rights": "保留所有权利。",
+    "legal": "法律声明",
+    "privacy": "隐私政策",
+    "github": "GitHub"
+  },
+  "NotFound": {
+    "title": "页面未找到",
+    "description": "抱歉，您要查找的页面不存在、已被删除或暂时不可用。",
+    "backHome": "返回首页"
+  }
+}

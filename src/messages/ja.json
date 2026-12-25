@@ -1,0 +1,25 @@
+{
+  "Navigation": {
+    "brand": "Matteo DevWeb",
+    "home": "ホーム",
+    "projets": "プロジェクト",
+    "services": "サービス",
+    "aPropos": "自己紹介",
+    "contact": "お問い合わせ",
+    "cv": "履歴書",
+    "openMenu": "メニューを開く",
+    "closeMenu": "メニューを閉じる",
+    "languageSwitcherLabel": "言語を変更"
+  },
+  "Footer": {
+    "rights": "無断転載を禁じます。",
+    "legal": "法的通知",
+    "privacy": "プライバシーポリシー",
+    "github": "GitHub"
+  },
+  "NotFound": {
+    "title": "ページが見つかりません",
+    "description": "申し訳ありませんが、お探しのページは存在しないか、削除されたか、一時的に利用できません。",
+    "backHome": "ホームに戻る"
+  }
+}

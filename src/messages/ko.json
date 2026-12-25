@@ -1,0 +1,25 @@
+{
+  "Navigation": {
+    "brand": "Matteo DevWeb",
+    "home": "홈",
+    "projets": "프로젝트",
+    "services": "서비스",
+    "aPropos": "소개",
+    "contact": "연락처",
+    "cv": "이력서",
+    "openMenu": "메뉴 열기",
+    "closeMenu": "메뉴 닫기",
+    "languageSwitcherLabel": "언어 변경"
+  },
+  "Footer": {
+    "rights": "모든 권리 보유.",
+    "legal": "법적 고지",
+    "privacy": "개인정보 처리방침",
+    "github": "GitHub"
+  },
+  "NotFound": {
+    "title": "페이지를 찾을 수 없습니다",
+    "description": "죄송합니다. 찾으시는 페이지가 존재하지 않거나 삭제되었거나 일시적으로 사용할 수 없습니다.",
+    "backHome": "홈으로 돌아가기"
+  }
+}

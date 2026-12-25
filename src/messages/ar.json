@@ -1,0 +1,25 @@
+{
+  "Navigation": {
+    "brand": "Matteo DevWeb",
+    "home": "الرئيسية",
+    "projets": "المشاريع",
+    "services": "الخدمات",
+    "aPropos": "نبذة عني",
+    "contact": "اتصل بي",
+    "cv": "السيرة الذاتية",
+    "openMenu": "فتح القائمة",
+    "closeMenu": "إغلاق القائمة",
+    "languageSwitcherLabel": "تغيير اللغة"
+  },
+  "Footer": {
+    "rights": "جميع الحقوق محفوظة.",
+    "legal": "الإشعارات القانونية",
+    "privacy": "سياسة الخصوصية",
+    "github": "GitHub"
+  },
+  "NotFound": {
+    "title": "الصفحة غير موجودة",
+    "description": "عذراً، الصفحة التي تبحث عنها غير موجودة أو تم حذفها أو غير متاحة مؤقتاً.",
+    "backHome": "العودة إلى الرئيسية"
+  }
+}
