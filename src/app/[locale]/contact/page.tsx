@@ -1,27 +1,39 @@
 import type { Metadata } from "next";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Mail, MapPin, ArrowRight } from "lucide-react";
 import { GithubIcon, InstagramIcon } from "@/components/social-icons";
 
-export const metadata: Metadata = {
-  title: "Contact",
-  description:
-    "Un projet en tête ? Contactez-moi directement par e-mail ou retrouvez-moi sur mes réseaux sociaux.",
-};
+interface Props {
+  params: Promise<{ locale: string }>;
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "Metadata.Contact" });
+
+  return {
+    title: t("title"),
+    description: t("description"),
+  };
+}
 
 const MY_EMAIL = "contact.matteo.devweb@gmail.com";
 
-export default function ContactPage() {
-  const mailtoLink = `mailto:${MY_EMAIL}?subject=${encodeURIComponent("Prise de contact - Portfolio")}`;
+export default async function ContactPage({ params }: Props) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+
+  const t = await getTranslations("Contact");
+  const mailtoLink = `mailto:${MY_EMAIL}?subject=${encodeURIComponent(t("mailtoSubject"))}`;
 
   return (
     <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 max-w-5xl">
-      <div className="mb-12 md:mb-16 text-center lg:text-left">
+      <div className="mb-12 md:mb-16 text-center lg:text-start">
         <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight mb-4">
-          Discutons de votre projet
+          {t("heroTitle")}
         </h1>
         <p className="text-lg text-foreground/70 max-w-2xl">
-          Que vous ayez une idée précise, une question, ou juste une envie de
-          collaborer, ma boîte de réception est toujours ouverte.
+          {t("heroSubtitle")}
         </p>
       </div>
 
@@ -37,18 +49,17 @@ export default function ContactPage() {
           </div>
 
           <h2 className="text-2xl md:text-3xl font-bold mb-4 relative z-10">
-            Envoyez-moi un e-mail
+            {t("cardTitle")}
           </h2>
           <p className="text-foreground/80 mb-8 relative z-10">
-            Cliquez sur le bouton ci-dessous. Cela ouvrira votre application de
-            messagerie par défaut avec mon adresse déjà pré-remplie.
+            {t("cardDescription")}
           </p>
 
           <a
             href={mailtoLink}
             className="inline-flex items-center justify-between w-full bg-accent text-white px-6 py-4 rounded-xl font-semibold text-lg hover:bg-accent/90 transition-all hover:shadow-[0_0_20px_rgba(59,130,246,0.4)] hover:scale-[1.02] active:scale-95 relative z-10 cursor-pointer"
           >
-            <span>M&apos;écrire un message</span>
+            <span>{t("cardButton")}</span>
             <ArrowRight className="w-5 h-5" />
           </a>
 
@@ -64,19 +75,19 @@ export default function ContactPage() {
               <MapPin size={24} />
             </div>
             <div>
-              <h3 className="text-lg font-bold mb-1">Localisation</h3>
+              <h3 className="text-lg font-bold mb-1">{t("locationTitle")}</h3>
               <p className="text-foreground/70">
-                Annemasse, France
+                {t("locationCity")}
                 <br />
                 <span className="text-sm text-foreground/50">
-                  Disponible pour du télétravail
+                  {t("locationRemote")}
                 </span>
               </p>
             </div>
           </div>
 
           <div className="rounded-xl border border-white/10 bg-background/40 backdrop-blur-md p-6 md:p-8">
-            <h3 className="text-lg font-bold mb-6">Retrouvez-moi sur</h3>
+            <h3 className="text-lg font-bold mb-6">{t("socialTitle")}</h3>
             <div className="flex flex-col gap-3">
               <a
                 href="https://github.com/MacFly-99"
@@ -86,7 +97,7 @@ export default function ContactPage() {
               >
                 <div className="flex items-center gap-3">
                   <GithubIcon className="h-5 w-5 text-foreground/70 group-hover:text-foreground transition-colors" />
-                  <span className="font-medium">GitHub</span>
+                  <span className="font-medium">{t("socialGithub")}</span>
                 </div>
                 <ArrowRight className="w-4 h-4 text-foreground/30 group-hover:text-accent transition-colors -translate-x-2 group-hover:translate-x-0" />
               </a>
@@ -100,7 +111,7 @@ export default function ContactPage() {
               >
                 <div className="flex items-center gap-3">
                   <InstagramIcon className="h-5 w-5 text-foreground/70 group-hover:text-foreground transition-colors" />
-                  <span className="font-medium">Instagram</span>
+                  <span className="font-medium">{t("socialInstagram")}</span>
                 </div>
                 <ArrowRight className="w-4 h-4 text-foreground/30 group-hover:text-accent transition-colors -translate-x-2 group-hover:translate-x-0" />
               </a>

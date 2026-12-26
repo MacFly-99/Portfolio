@@ -31,6 +31,14 @@
     "About": {
       "title": "Sobre mí",
       "description": "Descubre mi trayectoria, mi filosofía de desarrollo y las tecnologías que utilizo a diario para crear aplicaciones web de alto rendimiento."
+    },
+    "Services": {
+      "title": "Mis Servicios",
+      "description": "Descubre mis servicios de desarrollo web: creación de sitios corporativos, MVP, aplicaciones web a medida, mantenimiento y optimización SEO. Presupuesto gratuito."
+    },
+    "Contact": {
+      "title": "Contacto",
+      "description": "¿Tienes un proyecto en mente? Contáctame directamente por correo electrónico o encuéntrame en mis redes sociales."
     }
   },
   "Home": {
@@ -53,5 +61,55 @@
     "skillsTitle": "Mis Competencias",
     "skillsSubtitle": "Las tecnologías y herramientas que utilizo para dar vida a proyectos web.",
     "jsonLdJobTitle": "Desarrollador Web"
+  },
+  "Services": {
+    "jsonLdName": "Matteo Ventura - Desarrollador Web",
+    "jsonLdDescription": "Servicios de desarrollo web full stack: sitios web, aplicaciones web, mantenimiento y optimización.",
+    "jsonLdCatalogName": "Servicios de desarrollo web",
+    "jsonLdOffer1": "Creación de Sitio Web",
+    "jsonLdOffer2": "Desarrollo de MVP / Aplicación Web",
+    "jsonLdOffer3": "Mantenimiento y Soporte",
+    "heroTitlePrefix": "Mis ",
+    "heroTitleAccent": "Servicios",
+    "heroSubtitle": "Ya sea que necesites un sitio web sencillo para desarrollar tu actividad o una aplicación web compleja, te acompaño desde el diseño hasta la puesta en producción.",
+    "offersTitle": "Mis Ofertas",
+    "offer1Title": "Sitio Web",
+    "offer1Description": "Perfecto para presentar tu actividad, tus servicios y generar contactos. Diseño a medida, rápido y optimizado para posicionamiento (SEO).",
+    "offer2Title": "MVP / Aplicación Web",
+    "offer2Description": "Desarrollo de soluciones a medida: áreas de miembros, paneles de control, SaaS, comercio electrónico. Arquitectura robusta y escalable.",
+    "offer3Title": "Mantenimiento y Soporte",
+    "offer3Description": "Actualizaciones de seguridad, corrección de errores, mejoras continuas y soporte técnico para garantizar la continuidad de tu proyecto.",
+    "budgetTitle": "¡Presupuesto gratuito y tarifas adaptadas a tu presupuesto!",
+    "budgetDescription": "Cada proyecto es único. Hablemos de tus necesidades para encontrar la solución más adecuada.",
+    "commitmentsTitle": "Mis Compromisos",
+    "commitment1Title": "Rendimiento y Optimización (SEO)",
+    "commitment1Description": "Puntuaciones de posicionamiento óptimas (Lighthouse) y una experiencia de usuario fluida y agradable.",
+    "commitment2Title": "Accesibilidad",
+    "commitment2Description": "Sitios diseñados para ser utilizables por todos, cumpliendo las normas WCAG.",
+    "commitment3Title": "Auditoría y Seguridad Web",
+    "commitment3Description": "Protección de tus datos y de los de tus usuarios (RGPD, vulnerabilidades XSS, CSRF).",
+    "commitment4Title": "Arquitectura Cloud y Despliegue",
+    "commitment4Description": "Implementación de infraestructuras modernas (Vercel, CI/CD) para despliegues sin interrupciones.",
+    "commitment5Title": "Diseño Responsive y UI/UX",
+    "commitment5Description": "Una experiencia perfecta en móvil, tableta y ordenador, con un diseño moderno e intuitivo.",
+    "guaranteeTitle": "Respuesta garantizada en 24h",
+    "guaranteeDescription": "¿Necesitas un presupuesto o una simple información? Me comprometo a responderte en un plazo de 24 horas laborables.",
+    "ctaTitle": "¿Listo para dar vida a tu proyecto?",
+    "ctaDescription": "Hablemos de tus ideas, tus necesidades y la mejor forma de hacerlas realidad juntos.",
+    "ctaButton": "Iniciar un proyecto"
+  },
+  "Contact": {
+    "mailtoSubject": "Toma de contacto - Portafolio",
+    "heroTitle": "Hablemos de tu proyecto",
+    "heroSubtitle": "Tanto si tienes una idea precisa, una pregunta o simplemente ganas de colaborar, mi bandeja de entrada siempre está abierta.",
+    "cardTitle": "Envíame un correo electrónico",
+    "cardDescription": "Haz clic en el botón de abajo. Se abrirá tu aplicación de correo predeterminada con mi dirección ya rellenada.",
+    "cardButton": "Escribirme un mensaje",
+    "locationTitle": "Ubicación",
+    "locationCity": "Annemasse, Francia",
+    "locationRemote": "Disponible para teletrabajo",
+    "socialTitle": "Encuéntrame en",
+    "socialGithub": "GitHub",
+    "socialInstagram": "Instagram"
   }
 }

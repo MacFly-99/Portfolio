@@ -31,6 +31,14 @@
     "About": {
       "title": "自己紹介",
       "description": "私の経歴、開発哲学、そして高性能な Web アプリケーションを作るために日常的に使っている技術をご紹介します。"
+    },
+    "Services": {
+      "title": "サービス",
+      "description": "Web開発サービスをご紹介：コーポレートサイト制作、MVP、カスタムWebアプリケーション、保守、SEO最適化。無料見積もり。"
+    },
+    "Contact": {
+      "title": "お問い合わせ",
+      "description": "プロジェクトのご相談はありますか？メールで直接ご連絡いただくか、SNSでお気軽にお声がけください。"
     }
   },
   "Home": {
@@ -53,5 +61,55 @@
     "skillsTitle": "スキル",
     "skillsSubtitle": "Webプロジェクトを形にするために使っている技術とツールです。",
     "jsonLdJobTitle": "Web 開発者"
+  },
+  "Services": {
+    "jsonLdName": "Matteo Ventura - Web 開発者",
+    "jsonLdDescription": "フルスタックWeb開発サービス：コーポレートサイト、Webアプリケーション、保守および最適化。",
+    "jsonLdCatalogName": "Web開発サービス",
+    "jsonLdOffer1": "コーポレートサイト制作",
+    "jsonLdOffer2": "MVP / Webアプリケーション開発",
+    "jsonLdOffer3": "保守・サポート",
+    "heroTitlePrefix": "私の",
+    "heroTitleAccent": "サービス",
+    "heroSubtitle": "ビジネス拡大のためのシンプルなサイトから複雑なWebアプリケーションまで、企画・設計から本番公開まで一貫してサポートします。",
+    "offersTitle": "提供プラン",
+    "offer1Title": "コーポレートサイト",
+    "offer1Description": "事業内容やサービスを紹介し、問い合わせを増やすのに最適。オーダーメイドのデザイン、高速、SEO最適化済み。",
+    "offer2Title": "MVP / Webアプリケーション",
+    "offer2Description": "オーダーメイド開発：会員機能、ダッシュボード、SaaS、ECサイト。堅牢で拡張性の高いアーキテクチャ。",
+    "offer3Title": "保守・サポート",
+    "offer3Description": "セキュリティ更新、バグ修正、継続的改善、技術サポートでプロジェクトの持続性を確保します。",
+    "budgetTitle": "無料お見積もり・ご予算に合わせた料金体系！",
+    "budgetDescription": "プロジェクトは一つひとつ異なります。ご要望を伺い、最適な解決策をご提案します。",
+    "commitmentsTitle": "私の約束",
+    "commitment1Title": "パフォーマンスと最適化（SEO）",
+    "commitment1Description": "高いSEOスコア（Lighthouse）と、スムーズで快適なユーザー体験。",
+    "commitment2Title": "アクセシビリティ",
+    "commitment2Description": "誰もが使えるようWCAG基準に準拠したサイト設計。",
+    "commitment3Title": "Web監査とセキュリティ",
+    "commitment3Description": "お客様とユーザーのデータを保護（GDPR、XSS、CSRF対策）。",
+    "commitment4Title": "クラウド設計とデプロイ",
+    "commitment4Description": "モダンなインフラ（Vercel、CI/CD）を構築し、無停止デプロイを実現。",
+    "commitment5Title": "レスポンシブデザインとUI/UX",
+    "commitment5Description": "スマホ・タブレット・PCすべてで快適な体験を提供するモダンで直感的なデザイン。",
+    "guaranteeTitle": "24時間以内の返信保証",
+    "guaranteeDescription": "お見積もりや簡単なご質問でも？営業時間24時間以内に必ずご返信いたします。",
+    "ctaTitle": "プロジェクトを形にしませんか？",
+    "ctaDescription": "アイデアやご要望、実現への最適な進め方を一緒に話し合いましょう。",
+    "ctaButton": "プロジェクトを始める"
+  },
+  "Contact": {
+    "mailtoSubject": "プロジェクトのご相談 - ポートフォリオ",
+    "heroTitle": "プロジェクトについて話しましょう",
+    "heroSubtitle": "具体的なアイデア、ご質問、またはコラボレーションのご希望など、いつでもお気軽にご連絡ください。",
+    "cardTitle": "メールを送る",
+    "cardDescription": "下のボタンをクリックすると、既定のメールアプリが開き、私のアドレスが入力された状態になります。",
+    "cardButton": "メッセージを送る",
+    "locationTitle": "所在地",
+    "locationCity": "フランス・アンマス",
+    "locationRemote": "リモートワーク対応可",
+    "socialTitle": "SNSで見つける",
+    "socialGithub": "GitHub",
+    "socialInstagram": "Instagram"
   }
 }

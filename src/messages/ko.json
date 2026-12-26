@@ -31,6 +31,14 @@
     "About": {
       "title": "소개",
       "description": "제 경력과 개발 철학, 그리고 고성능 웹 애플리케이션을 만들기 위해 매일 사용하는 기술을 소개합니다."
+    },
+    "Services": {
+      "title": "제공 서비스",
+      "description": "웹 개발 서비스 살펴보기: 기업 홈페이지 제작, MVP, 맞춤형 웹 애플리케이션, 유지보수 및 SEO 최적화. 무료 견적."
+    },
+    "Contact": {
+      "title": "연락처",
+      "description": "구상 중인 프로젝트가 있으신가요? 이메일로 직접 연락하시거나 소셜 네트워크에서 찾아주세요."
     }
   },
   "Home": {
@@ -53,5 +61,55 @@
     "skillsTitle": "보유 기술",
     "skillsSubtitle": "웹 프로젝트를 구현하기 위해 사용하는 기술과 도구입니다.",
     "jsonLdJobTitle": "웹 개발자"
+  },
+  "Services": {
+    "jsonLdName": "Matteo Ventura - 웹 개발자",
+    "jsonLdDescription": "풀스택 웹 개발 서비스: 기업 홈페이지, 웹 애플리케이션, 유지보수 및 최적화.",
+    "jsonLdCatalogName": "웹 개발 서비스",
+    "jsonLdOffer1": "기업 홈페이지 제작",
+    "jsonLdOffer2": "MVP / 웹 애플리케이션 개발",
+    "jsonLdOffer3": "유지보수 및 기술 지원",
+    "heroTitlePrefix": "제 ",
+    "heroTitleAccent": "서비스",
+    "heroSubtitle": "비즈니스 성장을 위한 간단한 홈페이지든 복잡한 웹 애플리케이션이든, 설계부터 운영 배포까지 함께합니다.",
+    "offersTitle": "제공 항목",
+    "offer1Title": "기업 홈페이지",
+    "offer1Description": "비즈니스와 서비스를 소개하고 문의를 유도하기에 완벽합니다. 맞춤 디자인, 빠른 속도, SEO 최적화.",
+    "offer2Title": "MVP / 웹 애플리케이션",
+    "offer2Description": "맞춤형 솔루션 개발: 회원 공간, 대시보드, SaaS, 이커머스. 견고하고 확장 가능한 아키텍처.",
+    "offer3Title": "유지보수 및 기술 지원",
+    "offer3Description": "보안 업데이트, 버그 수정, 지속적인 개선 및 기술 지원으로 프로젝트의 지속성을 보장합니다.",
+    "budgetTitle": "무료 견적 및 예산에 맞춘 합리적인 가격!",
+    "budgetDescription": "모든 프로젝트는 고유합니다. 요구사항을 함께 논의하여 가장 적합한 해결책을 찾아드립니다.",
+    "commitmentsTitle": "제 약속",
+    "commitment1Title": "성능 및 최적화 (SEO)",
+    "commitment1Description": "최적의 SEO 점수(Lighthouse)와 매끄럽고 쾌적한 사용자 경험.",
+    "commitment2Title": "접근성",
+    "commitment2Description": "모든 사람이 사용할 수 있도록 WCAG 표준을 준수하여 설계된 웹사이트.",
+    "commitment3Title": "웹 감사 및 보안",
+    "commitment3Description": "고객과 사용자의 데이터 보호 (GDPR, XSS, CSRF 취약점 대응).",
+    "commitment4Title": "클라우드 아키텍처 및 배포",
+    "commitment4Description": "현대적인 인프라(Vercel, CI/CD) 구축으로 무중단 배포 실현.",
+    "commitment5Title": "반응형 디자인 및 UI/UX",
+    "commitment5Description": "모바일, 태블릿, 데스크톱에서 완벽한 경험을 제공하는 현대적이고 직관적인 디자인.",
+    "guaranteeTitle": "24시간 이내 답변 보장",
+    "guaranteeDescription": "견적이나 간단한 문의가 필요하신가요? 영업일 기준 24시간 이내에 답변드리겠습니다.",
+    "ctaTitle": "프로젝트를 현실로 만들 준비가 되셨나요?",
+    "ctaDescription": "아이디어와 요구사항, 그리고 함께 실현할 최선의 방법을 논의해 봅시다.",
+    "ctaButton": "프로젝트 시작하기"
+  },
+  "Contact": {
+    "mailtoSubject": "프로젝트 문의 - 포트폴리오",
+    "heroTitle": "프로젝트에 대해 이야기해 봅시다",
+    "heroSubtitle": "구체적인 아이디어, 질문, 또는 협업 제안이 있으시다면 언제든 편하게 연락해 주세요.",
+    "cardTitle": "이메일 보내기",
+    "cardDescription": "아래 버튼을 클릭하면 기본 이메일 앱이 열리며 제 주소가 미리 입력됩니다.",
+    "cardButton": "메시지 보내기",
+    "locationTitle": "위치",
+    "locationCity": "프랑스 안마스",
+    "locationRemote": "원격 근무 가능",
+    "socialTitle": "소셜 네트워크",
+    "socialGithub": "GitHub",
+    "socialInstagram": "Instagram"
   }
 }

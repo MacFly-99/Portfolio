@@ -31,6 +31,14 @@
     "About": {
       "title": "About",
       "description": "Discover my background, my development philosophy, and the technologies I use daily to build high-performance web applications."
+    },
+    "Services": {
+      "title": "My Services",
+      "description": "Explore my web development services: showcase websites, MVPs, custom web applications, maintenance, and SEO optimization. Free quote."
+    },
+    "Contact": {
+      "title": "Contact",
+      "description": "Have a project in mind? Contact me directly by email or find me on my social networks."
     }
   },
   "Home": {
@@ -53,5 +61,55 @@
     "skillsTitle": "My Skills",
     "skillsSubtitle": "The technologies and tools I use to bring web projects to life.",
     "jsonLdJobTitle": "Web Developer"
+  },
+  "Services": {
+    "jsonLdName": "Matteo Ventura - Web Developer",
+    "jsonLdDescription": "Full stack web development services: showcase websites, web applications, maintenance and optimization.",
+    "jsonLdCatalogName": "Web development services",
+    "jsonLdOffer1": "Showcase Website Creation",
+    "jsonLdOffer2": "MVP / Web Application Development",
+    "jsonLdOffer3": "Maintenance & Support",
+    "heroTitlePrefix": "My ",
+    "heroTitleAccent": "Services",
+    "heroSubtitle": "Whether you need a simple showcase website to grow your business or a complex web application, I support you from design to production deployment.",
+    "offersTitle": "My Offers",
+    "offer1Title": "Showcase Website",
+    "offer1Description": "Perfect for presenting your business, services, and generating leads. Custom design, fast and SEO-optimized.",
+    "offer2Title": "MVP / Web Application",
+    "offer2Description": "Custom solution development: member areas, dashboards, SaaS, e-commerce. Robust and scalable architecture.",
+    "offer3Title": "Maintenance & Support",
+    "offer3Description": "Security updates, bug fixes, continuous improvements, and technical support to sustain your project.",
+    "budgetTitle": "Free quote and pricing tailored to your budget!",
+    "budgetDescription": "Every project is unique. Let's discuss your needs together to find the most suitable solution.",
+    "commitmentsTitle": "My Commitments",
+    "commitment1Title": "Performance & Optimization (SEO)",
+    "commitment1Description": "Top SEO scores (Lighthouse) and a smooth, enjoyable user experience.",
+    "commitment2Title": "Accessibility",
+    "commitment2Description": "Websites designed to be usable by everyone, complying with WCAG standards.",
+    "commitment3Title": "Web Audit & Security",
+    "commitment3Description": "Protecting your data and your users' data (GDPR, XSS, CSRF vulnerabilities).",
+    "commitment4Title": "Cloud Architecture & Deployment",
+    "commitment4Description": "Setting up modern infrastructures (Vercel, CI/CD) for zero-downtime deployments.",
+    "commitment5Title": "Responsive Design & UI/UX",
+    "commitment5Description": "A flawless experience on mobile, tablet, and desktop, with a modern and intuitive design.",
+    "guaranteeTitle": "Guaranteed response within 24h",
+    "guaranteeDescription": "Need a quote or simple information? I commit to replying within 24 business hours.",
+    "ctaTitle": "Ready to bring your project to life?",
+    "ctaDescription": "Let's discuss your ideas, your needs, and the best way to make them happen together.",
+    "ctaButton": "Start a project"
+  },
+  "Contact": {
+    "mailtoSubject": "Project Inquiry - Portfolio",
+    "heroTitle": "Let's discuss your project",
+    "heroSubtitle": "Whether you have a specific idea, a question, or just want to collaborate, my inbox is always open.",
+    "cardTitle": "Send me an email",
+    "cardDescription": "Click the button below. It will open your default email app with my address pre-filled.",
+    "cardButton": "Write me a message",
+    "locationTitle": "Location",
+    "locationCity": "Annemasse, France",
+    "locationRemote": "Available for remote work",
+    "socialTitle": "Find me on",
+    "socialGithub": "GitHub",
+    "socialInstagram": "Instagram"
   }
 }

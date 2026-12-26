@@ -31,6 +31,14 @@
     "About": {
       "title": "关于我",
       "description": "了解我的经历、开发理念，以及我日常用于打造高性能 Web 应用的技术。"
+    },
+    "Services": {
+      "title": "我的服务",
+      "description": "了解我的 Web 开发服务：企业展示网站、MVP、定制 Web 应用、维护与 SEO 优化。免费报价。"
+    },
+    "Contact": {
+      "title": "联系",
+      "description": "有项目想法？直接通过电子邮件联系我，或在社交网络上找到我。"
     }
   },
   "Home": {
@@ -53,5 +61,55 @@
     "skillsTitle": "我的技能",
     "skillsSubtitle": "我用于实现 Web 项目的技术与工具。",
     "jsonLdJobTitle": "Web 开发者"
+  },
+  "Services": {
+    "jsonLdName": "Matteo Ventura - Web 开发者",
+    "jsonLdDescription": "全栈 Web 开发服务：展示网站、Web 应用、维护与优化。",
+    "jsonLdCatalogName": "Web 开发服务",
+    "jsonLdOffer1": "展示网站建设",
+    "jsonLdOffer2": "MVP / Web 应用开发",
+    "jsonLdOffer3": "维护与技术支持",
+    "heroTitlePrefix": "我的",
+    "heroTitleAccent": "服务",
+    "heroSubtitle": "无论您需要简单的展示网站来推广业务，还是复杂的 Web 应用程序，我都会从设计到上线全程为您保驾护航。",
+    "offersTitle": "我的方案",
+    "offer1Title": "展示网站",
+    "offer1Description": "非常适合展示您的业务、服务并获取潜在客户。定制设计、快速且针对 SEO 优化。",
+    "offer2Title": "MVP / Web 应用",
+    "offer2Description": "定制解决方案开发：会员区、仪表盘、SaaS、电子商务。稳健且可扩展的架构。",
+    "offer3Title": "维护与技术支持",
+    "offer3Description": "安全更新、错误修复、持续改进和技术支持，保障项目长期稳定运行。",
+    "budgetTitle": "免费报价，价格贴合您的预算！",
+    "budgetDescription": "每个项目都是独一无二的。让我们共同讨论您的需求，找到最合适的解决方案。",
+    "commitmentsTitle": "我的承诺",
+    "commitment1Title": "性能与优化（SEO）",
+    "commitment1Description": "优异的 SEO 评分（Lighthouse），以及流畅愉悦的用户体验。",
+    "commitment2Title": "无障碍访问",
+    "commitment2Description": "网站设计人人可用，符合 WCAG 标准。",
+    "commitment3Title": "Web 审计与安全",
+    "commitment3Description": "保护您和用户的数据（GDPR、XSS、CSRF 漏洞防护）。",
+    "commitment4Title": "云架构与部署",
+    "commitment4Description": "搭建现代化基础设施（Vercel、CI/CD），实现零停机部署。",
+    "commitment5Title": "响应式设计与 UI/UX",
+    "commitment5Description": "在手机、平板和电脑上均拥有完美体验，设计现代且直观。",
+    "guaranteeTitle": "24 小时内保证回复",
+    "guaranteeDescription": "需要报价或简单咨询？我承诺在 24 个工作小时内回复您。",
+    "ctaTitle": "准备好让您的项目变为现实了吗？",
+    "ctaDescription": "让我们讨论您的想法、需求，以及共同实现的最佳方式。",
+    "ctaButton": "启动项目"
+  },
+  "Contact": {
+    "mailtoSubject": "项目咨询 - 作品集",
+    "heroTitle": "聊聊您的项目",
+    "heroSubtitle": "无论您有明确的想法、疑问，还是只想合作，我的收件箱始终开放。",
+    "cardTitle": "给我发送电子邮件",
+    "cardDescription": "点击下方按钮，将打开您的默认邮件应用，并已预填我的地址。",
+    "cardButton": "写信给我",
+    "locationTitle": "位置",
+    "locationCity": "法国 阿讷马斯",
+    "locationRemote": "可远程工作",
+    "socialTitle": "在以下平台找到我",
+    "socialGithub": "GitHub",
+    "socialInstagram": "Instagram"
   }
 }

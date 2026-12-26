@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { headers } from "next/headers";
-import Link from "next/link";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { Link } from "@/i18n/navigation";
 import {
   CheckCircle2,
   AlertTriangle,
@@ -14,54 +15,64 @@ import {
   LayoutTemplate,
 } from "lucide-react";
 
-// SEO spécifique à la page Services
-export const metadata: Metadata = {
-  title: "Mes Services",
-  description:
-    "Découvrez mes prestations de développement web : création de sites vitrines, MVP, applications web sur mesure, maintenance et optimisation SEO. Devis gratuit.",
-  openGraph: {
-    title: "Mes Services | Matteo Ventura",
-    description:
-      "Création de sites web, applications sur mesure et maintenance. Performance, sécurité et design au rendez-vous.",
-  },
-};
+interface Props {
+  params: Promise<{ locale: string }>;
+}
 
-export default async function ServicesPage() {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "Metadata.Services" });
+
+  return {
+    title: t("title"),
+    description: t("description"),
+    openGraph: {
+      title: `${t("title")} | Matteo Ventura`,
+      description: t("description"),
+    },
+  };
+}
+
+export default async function ServicesPage({ params }: Props) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+
+  const t = await getTranslations("Services");
   const nonce = (await headers()).get("x-nonce") ?? undefined;
+  const localePath = locale === "fr" ? "" : `/${locale}`;
 
   // JSON-LD pour le SEO (Référencement des services)
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
-    name: "Matteo Ventura - Développeur Web",
-    description:
-      "Services de développement web full stack : sites vitrines, applications web, maintenance et optimisation.",
-    url: "https://matteo-ventura-portfolio.vercel.app/services",
+    name: t("jsonLdName"),
+    description: t("jsonLdDescription"),
+    url: `https://matteo-devweb-portfolio.vercel.app${localePath}/services`,
     priceRange: "€€",
     areaServed: "France",
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: "Services de développement web",
+      name: t("jsonLdCatalogName"),
       itemListElement: [
         {
           "@type": "Offer",
           itemOffered: {
             "@type": "Service",
-            name: "Création de Site Vitrine",
+            name: t("jsonLdOffer1"),
           },
         },
         {
           "@type": "Offer",
           itemOffered: {
             "@type": "Service",
-            name: "Développement MVP / Application Web",
+            name: t("jsonLdOffer2"),
           },
         },
         {
           "@type": "Offer",
           itemOffered: {
             "@type": "Service",
-            name: "Maintenance & TMA",
+            name: t("jsonLdOffer3"),
           },
         },
       ],
@@ -80,12 +91,11 @@ export default async function ServicesPage() {
         {/* HERO SECTION */}
         <section className="text-center max-w-3xl mx-auto mb-20">
           <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight mb-6">
-            Mes <span className="text-accent">Services</span>
+            {t("heroTitlePrefix")}
+            <span className="text-accent">{t("heroTitleAccent")}</span>
           </h1>
           <p className="text-lg md:text-xl text-foreground/70 leading-relaxed">
-            Que vous ayez besoin d&apos;une simple vitrine pour développer votre
-            activité ou d&apos;une application web complexe, je vous accompagne
-            de la conception à la mise en production.
+            {t("heroSubtitle")}
           </p>
         </section>
 
@@ -97,7 +107,7 @@ export default async function ServicesPage() {
                 <Code2 size={28} />
               </div>
               <h2 className="text-2xl md:text-3xl font-bold tracking-tight">
-                Mes Offres
+                {t("offersTitle")}
               </h2>
             </div>
 
@@ -108,12 +118,10 @@ export default async function ServicesPage() {
                   <CheckCircle2 className="w-6 h-6 text-green-500 shrink-0 mt-0.5" />
                   <div>
                     <h3 className="text-xl font-bold mb-2 group-hover:text-accent transition-colors">
-                      Site Vitrine
+                      {t("offer1Title")}
                     </h3>
                     <p className="text-foreground/70 text-sm">
-                      Parfait pour présenter votre activité, vos services et
-                      générer des contacts. Design sur mesure, rapide et
-                      optimisé pour le référencement (SEO).
+                      {t("offer1Description")}
                     </p>
                   </div>
                 </div>
@@ -125,12 +133,10 @@ export default async function ServicesPage() {
                   <CheckCircle2 className="w-6 h-6 text-green-500 shrink-0 mt-0.5" />
                   <div>
                     <h3 className="text-xl font-bold mb-2 group-hover:text-accent transition-colors">
-                      MVP / Application Web
+                      {t("offer2Title")}
                     </h3>
                     <p className="text-foreground/70 text-sm">
-                      Développement de solutions sur mesure : espaces membres,
-                      tableaux de bord, SaaS, e-commerce. Architecture robuste
-                      et évolutive.
+                      {t("offer2Description")}
                     </p>
                   </div>
                 </div>
@@ -142,12 +148,10 @@ export default async function ServicesPage() {
                   <CheckCircle2 className="w-6 h-6 text-green-500 shrink-0 mt-0.5" />
                   <div>
                     <h3 className="text-xl font-bold mb-2 group-hover:text-accent transition-colors">
-                      Maintenance & TMA
+                      {t("offer3Title")}
                     </h3>
                     <p className="text-foreground/70 text-sm">
-                      Mises à jour de sécurité, corrections de bugs,
-                      améliorations continues et support technique pour
-                      pérenniser votre projet.
+                      {t("offer3Description")}
                     </p>
                   </div>
                 </div>
@@ -160,11 +164,10 @@ export default async function ServicesPage() {
                   <AlertTriangle className="w-6 h-6 text-accent shrink-0 mt-0.5" />
                   <div>
                     <h3 className="text-lg font-bold text-accent mb-1 uppercase tracking-wide">
-                      Devis gratuit et tarifs adaptés à votre budget !
+                      {t("budgetTitle")}
                     </h3>
                     <p className="text-foreground/80 text-sm">
-                      Chaque projet est unique. Discutons ensemble de vos
-                      besoins pour trouver la solution la plus adaptée.
+                      {t("budgetDescription")}
                     </p>
                   </div>
                 </div>
@@ -179,7 +182,7 @@ export default async function ServicesPage() {
                 <ShieldCheck size={28} />
               </div>
               <h2 className="text-2xl md:text-3xl font-bold tracking-tight">
-                Mes Engagements
+                {t("commitmentsTitle")}
               </h2>
             </div>
 
@@ -191,11 +194,10 @@ export default async function ServicesPage() {
                 </div>
                 <div>
                   <h3 className="text-lg font-bold mb-1">
-                    Performance & Optimisation (SEO)
+                    {t("commitment1Title")}
                   </h3>
                   <p className="text-foreground/70 text-sm">
-                    Des scores de référencement optimaux (Lighthouse), et une
-                    expérience utilisateur fluide et agréable.
+                    {t("commitment1Description")}
                   </p>
                 </div>
               </div>
@@ -206,10 +208,11 @@ export default async function ServicesPage() {
                   <Accessibility size={20} />
                 </div>
                 <div>
-                  <h3 className="text-lg font-bold mb-1">Accessibilité</h3>
+                  <h3 className="text-lg font-bold mb-1">
+                    {t("commitment2Title")}
+                  </h3>
                   <p className="text-foreground/70 text-sm">
-                    Des sites conçus pour être utilisables par tous, respectant
-                    les normes WCAG.
+                    {t("commitment2Description")}
                   </p>
                 </div>
               </div>
@@ -221,11 +224,10 @@ export default async function ServicesPage() {
                 </div>
                 <div>
                   <h3 className="text-lg font-bold mb-1">
-                    Audit & Sécurisation Web
+                    {t("commitment3Title")}
                   </h3>
                   <p className="text-foreground/70 text-sm">
-                    Protection de vos données et de celles de vos utilisateurs
-                    (RGPD, failles XSS, CSRF).
+                    {t("commitment3Description")}
                   </p>
                 </div>
               </div>
@@ -237,11 +239,10 @@ export default async function ServicesPage() {
                 </div>
                 <div>
                   <h3 className="text-lg font-bold mb-1">
-                    Architecture Cloud & Déploiement
+                    {t("commitment4Title")}
                   </h3>
                   <p className="text-foreground/70 text-sm">
-                    Mise en place d&apos;infrastructures modernes (Vercel,
-                    CI/CD) pour des déploiements sans interruption.
+                    {t("commitment4Description")}
                   </p>
                 </div>
               </div>
@@ -253,11 +254,10 @@ export default async function ServicesPage() {
                 </div>
                 <div>
                   <h3 className="text-lg font-bold mb-1">
-                    Design Responsive & UI/UX
+                    {t("commitment5Title")}
                   </h3>
                   <p className="text-foreground/70 text-sm">
-                    Une expérience parfaite sur mobile, tablette et ordinateur,
-                    avec un design moderne et intuitif.
+                    {t("commitment5Description")}
                   </p>
                 </div>
               </div>
@@ -274,11 +274,10 @@ export default async function ServicesPage() {
                 <Clock className="w-8 h-8 text-accent" />
               </div>
               <h2 className="text-2xl md:text-3xl font-extrabold text-foreground uppercase tracking-wide">
-                Réponse garantie sous 24h
+                {t("guaranteeTitle")}
               </h2>
               <p className="text-foreground/70 max-w-xl text-center">
-                Besoin d&apos;un devis ou d&apos;une simple information ? Je
-                m&apos;engage à vous répondre dans les 24 heures ouvrées.
+                {t("guaranteeDescription")}
               </p>
             </div>
           </div>
@@ -287,17 +286,16 @@ export default async function ServicesPage() {
         {/* CALL TO ACTION FINAL */}
         <section className="text-center">
           <h2 className="text-3xl font-bold tracking-tight mb-6">
-            Prêt à donner vie à votre projet ?
+            {t("ctaTitle")}
           </h2>
           <p className="text-foreground/70 mb-8 max-w-2xl mx-auto">
-            Discutons de vos idées, de vos besoins et de la meilleure façon de
-            les concrétiser ensemble.
+            {t("ctaDescription")}
           </p>
           <Link
             href="/contact"
             className="inline-flex items-center justify-center gap-2 bg-accent text-white px-8 py-4 rounded-xl font-semibold text-lg hover:bg-accent/90 transition-all hover:shadow-[0_0_20px_rgba(59,130,246,0.4)] hover:scale-105 active:scale-95 cursor-pointer"
           >
-            Démarrer un projet
+            {t("ctaButton")}
             <ArrowRight className="w-5 h-5" />
           </Link>
         </section>
