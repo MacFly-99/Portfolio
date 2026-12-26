@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useTranslations } from "next-intl";
 import { Project } from "@/types";
 import { ProjectCard } from "./project-card";
 
@@ -9,6 +10,7 @@ interface ProjectCarouselProps {
 }
 
 export function ProjectCarousel({ projects }: ProjectCarouselProps) {
+  const t = useTranslations("Projects");
   const [currentIndex, setCurrentIndex] = useState(0);
 
   const nextProject = () => {
@@ -25,9 +27,10 @@ export function ProjectCarousel({ projects }: ProjectCarouselProps) {
     <div className="relative w-full max-w-4xl mx-auto flex flex-col items-center">
       <div className="relative w-full overflow-hidden px-4 sm:px-12 py-8">
         <button
+          type="button"
           onClick={prevProject}
           className="absolute left-0 top-1/2 -translate-y-1/2 z-20 flex h-10 w-10 sm:h-12 sm:w-12 items-center justify-center rounded-full bg-background/80 backdrop-blur-md border border-white/10 text-foreground hover:bg-accent hover:text-white transition-all shadow-lg cursor-pointer"
-          aria-label="Projet précédent"
+          aria-label={t("carousel.previous")}
         >
           <svg
             width="20"
@@ -55,9 +58,10 @@ export function ProjectCarousel({ projects }: ProjectCarouselProps) {
         </div>
 
         <button
+          type="button"
           onClick={nextProject}
           className="absolute right-0 top-1/2 -translate-y-1/2 z-20 flex h-10 w-10 sm:h-12 sm:w-12 items-center justify-center rounded-full bg-background/80 backdrop-blur-md border border-white/10 text-foreground hover:bg-accent hover:text-white transition-all shadow-lg cursor-pointer"
-          aria-label="Projet suivant"
+          aria-label={t("carousel.next")}
         >
           <svg
             width="20"
@@ -77,6 +81,7 @@ export function ProjectCarousel({ projects }: ProjectCarouselProps) {
       <div className="flex items-center gap-2 mt-4">
         {projects.map((_, index) => (
           <button
+            type="button"
             key={index}
             onClick={() => setCurrentIndex(index)}
             className={`h-2.5 rounded-full transition-all duration-300 cursor-pointer ${
@@ -84,7 +89,7 @@ export function ProjectCarousel({ projects }: ProjectCarouselProps) {
                 ? "w-8 bg-accent"
                 : "w-2.5 bg-white/20 hover:bg-white/40"
             }`}
-            aria-label={`Aller au projet ${index + 1}`}
+            aria-label={t("carousel.goToProject", { index: index + 1 })}
           />
         ))}
       </div>

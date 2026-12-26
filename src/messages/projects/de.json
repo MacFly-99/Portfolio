@@ -1,0 +1,68 @@
+{
+  "Metadata": {
+    "Projects": {
+      "title": "Meine Projekte",
+      "description": "Entdecken Sie mein Projektportfolio. Moderne, leistungsstarke und sichere Webanwendungen, entwickelt mit den neuesten Technologien."
+    },
+    "ProjectDetail": {
+      "notFoundTitle": "Projekt nicht gefunden"
+    }
+  },
+  "Projects": {
+    "pageTitle": "Alle meine Projekte",
+    "pageSubtitle": "Eine Auswahl meiner neuesten Arbeiten. Wischen Sie oder nutzen Sie die Pfeile, um jedes Projekt im Detail zu entdecken.",
+    "card": {
+      "details": "Projektdetails",
+      "liveSite": "Live-Website",
+      "inProgress": "In Arbeit",
+      "imageComingSoon": "Bild folgt...",
+      "viewDetailsAria": "Details zum Projekt {title} ansehen",
+      "previewAlt": "Vorschau des Projekts {title}"
+    },
+    "carousel": {
+      "previous": "Vorheriges Projekt",
+      "next": "Nächstes Projekt",
+      "goToProject": "Zum Projekt {index} springen"
+    },
+    "detail": {
+      "backToProjects": "Zurück zu den Projekten",
+      "inProgress": "In Entwicklung",
+      "viewLive": "Live-Website ansehen",
+      "sourceCode": "Quellcode",
+      "loadingPreview": "Vorschau wird geladen...",
+      "aboutProject": "Über dieses Projekt"
+    },
+    "items": {
+      "devfact-flow": {
+        "title": "DevFact-Flow",
+        "shortDescription": "SaaS-Anwendung zur Erstellung von Angeboten, Rechnungen und zur Ausgabenverwaltung.",
+        "longDescription": "Ich habe diese SaaS-Anwendung entwickelt, um Unternehmen und Privatpersonen bei der effizienten und intuitiven Erstellung von Angeboten, Rechnungen und der Ausgabenverwaltung zu helfen. Ich nutzte Next.js für die Entwicklung, TypeScript für die Codesicherheit, Tailwind CSS für ein modernes und responsives Design, Prisma für die PostgreSQL-Datenbankverwaltung, Docker für die Containerisierung, Redis für das Caching und Vercel für das Deployment."
+      },
+      "car-palace": {
+        "title": "Car Palace",
+        "shortDescription": "E-Commerce-Plattform für den Kauf und Verkauf von Kfz-Ersatzteilen.",
+        "longDescription": "Ich habe diese E-Commerce-Plattform für den Kauf und Weiterverkauf von Kfz-Ersatzteilen zwischen Privatpersonen erstellt, um Transaktionen in diesem Markt zu vereinfachen. Ich habe die Anwendung mit Blick auf hohe Traffic-Lasten und mögliche Cyberangriffe konzipiert. Im Frontend nutzte ich Next.js mit TypeScript für robusten und sicheren Code sowie Tailwind CSS für ein modernes responsives Design. Im Backend setzte ich auf Python für die Rollenverwaltung, FastAPI für Flexibilität und reibungslosen Client-Server-Austausch sowie SQLAlchemy für optimale Datensicherheit und -integrität."
+      },
+      "flyer-devweb": {
+        "title": "Flyer DevWeb",
+        "shortDescription": "Ein einfacher Leistungs-Flyer, vollständig programmiert mit Mobile-First-Ansatz.",
+        "longDescription": "Ich habe diesen Flyer als virtuelle Visitenkarte erstellt, die sich einfach exportieren und auf Computer, Smartphone oder Tablet teilen lässt. Für dieses Projekt wählte ich einen Ansatz, der zuerst für Smartphones und insbesondere soziale Netzwerke gedacht ist. Der Flyer präsentiert die angebotenen Leistungen, Kontaktmöglichkeiten und Öffnungszeiten. Ich nutzte Next.js, TypeScript und Tailwind CSS."
+      },
+      "l-association-claie-des-sens": {
+        "title": "L'Association Claie des Sens",
+        "shortDescription": "Website für einen Verein für Begleitung sowie körperliches und spirituelles Wohlbefinden.",
+        "longDescription": "Ich habe diese Website für einen Verein erstellt, der Menschen jeden Alters und jeder Herkunft dabei begleitet, sich in Körper und Geist wohler zu fühlen. Die Seite zeigt die Geschichte des Vereins sowie einige Worte der Präsidentin zu Mission, Zielen und Engagement. Zudem können Besucher dem Verein beitreten und an Workshops, Behandlungen und Veranstaltungen teilnehmen. Ich nutzte Next.js, TypeScript und Tailwind CSS."
+      },
+      "les-nuances-du-plaisir": {
+        "title": "Les Nuances du Plaisir",
+        "shortDescription": "Website für einen Sexualtherapeuten.",
+        "longDescription": "Ich habe diese Website für einen Sexualtherapeuten erstellt. Die Seite präsentiert die Leistungen und Kompetenzen sowie Informationen zu Erfahrung und Philosophie. Ich nutzte Next.js, TypeScript und Tailwind CSS."
+      },
+      "touche-pas-au-klaxon": {
+        "title": "Touche Pas au Klaxon",
+        "shortDescription": "Intranet-Anwendung für Fahrgemeinschaften.",
+        "longDescription": "Ich habe diese Intranet-Anwendung zur Verwaltung von Fahrgemeinschaften in einem Unternehmen entwickelt. Mitarbeitende können Fahrten anbieten und finden, Buchungen verwalten und sich über Angebote austauschen. Ich nutzte PHP im Backend, Bootstrap im Frontend, PostgreSQL als Datenbank und Render für das Deployment."
+      }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "Metadata": {
+    "Projects": {
+      "title": "我的项目",
+      "description": "查看我的项目作品集。使用最新技术打造的现代、高性能且安全的 Web 应用程序。"
+    },
+    "ProjectDetail": {
+      "notFoundTitle": "未找到项目"
+    }
+  },
+  "Projects": {
+    "pageTitle": "我的全部项目",
+    "pageSubtitle": "精选我近期的作品。滑动或使用箭头详细了解每个项目。",
+    "card": {
+      "details": "项目详情",
+      "liveSite": "在线网站",
+      "inProgress": "进行中",
+      "imageComingSoon": "图片即将上线...",
+      "viewDetailsAria": "查看项目 {title} 的详情",
+      "previewAlt": "项目 {title} 预览"
+    },
+    "carousel": {
+      "previous": "上一个项目",
+      "next": "下一个项目",
+      "goToProject": "跳转到第 {index} 个项目"
+    },
+    "detail": {
+      "backToProjects": "返回项目列表",
+      "inProgress": "开发中",
+      "viewLive": "查看在线网站",
+      "sourceCode": "源代码",
+      "loadingPreview": "预览加载中...",
+      "aboutProject": "关于该项目"
+    },
+    "items": {
+      "devfact-flow": {
+        "title": "DevFact-Flow",
+        "shortDescription": "用于创建报价单、发票和费用管理的 SaaS 应用。",
+        "longDescription": "我开发这款 SaaS 应用，旨在帮助企业和个人高效、直观地管理报价单、发票和费用。我使用 Next.js 进行应用开发，TypeScript 保障代码安全，Tailwind CSS 打造现代响应式设计，Prisma 管理 PostgreSQL 数据库，Docker 实现容器化，Redis 用于缓存，Vercel 进行部署。"
+      },
+      "car-palace": {
+        "title": "Car Palace",
+        "shortDescription": "汽车零配件买卖电子商务平台。",
+        "longDescription": "我创建了这个个人之间汽车零配件买卖的电商平台，以简化并提升该市场的交易效率。我在构建应用时充分考虑了高流量负载和潜在网络攻击的挑战。前端使用 Next.js 和 TypeScript 确保代码稳健安全，Tailwind CSS 实现现代响应式设计。后端使用 Python 管理角色，FastAPI 提供灵活的客户端-服务器交互，SQLAlchemy 保证数据安全与完整性。"
+      },
+      "flyer-devweb": {
+        "title": "Flyer DevWeb",
+        "shortDescription": "完全通过代码实现的简洁服务宣传单，采用移动优先设计。",
+        "longDescription": "我创建这份宣传单作为虚拟名片，可在电脑、手机或平板上轻松导出和分享。项目采用优先面向手机尤其是社交媒体的设计思路。宣传单展示所提供的服务、联系方式和营业时间。我使用 Next.js、TypeScript 和 Tailwind CSS 完成开发。"
+      },
+      "l-association-claie-des-sens": {
+        "title": "L'Association Claie des Sens",
+        "shortDescription": "为身心陪伴与健康协会打造的展示网站。",
+        "longDescription": "我为一家帮助各年龄和各背景人群改善身心健康的协会创建了展示网站。网站介绍协会历史，并附有主席关于使命、目标和承诺的寄语，同时支持加入协会以及参加工作坊、疗愈和活动。我使用 Next.js、TypeScript 和 Tailwind CSS 完成开发。"
+      },
+      "les-nuances-du-plaisir": {
+        "title": "Les Nuances du Plaisir",
+        "shortDescription": "为性治疗师打造的展示网站。",
+        "longDescription": "我为一位性治疗师创建了展示网站。网站介绍其服务与专业能力，以及经验和理念。我使用 Next.js、TypeScript 和 Tailwind CSS 完成开发。"
+      },
+      "touche-pas-au-klaxon": {
+        "title": "Touche Pas au Klaxon",
+        "shortDescription": "拼车内网应用。",
+        "longDescription": "我开发这款内网应用用于管理企业内部的拼车。员工可以发布和查找行程、管理预订并交流信息。后端使用 PHP，前端使用 Bootstrap，数据库使用 PostgreSQL，并部署在 Render 上。"
+      }
+    }
+  }
+}

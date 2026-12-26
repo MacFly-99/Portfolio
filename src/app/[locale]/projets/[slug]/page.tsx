@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { Link } from "@/i18n/navigation";
 import Image from "next/image";
 import { headers } from "next/headers";
-import { setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { projects } from "@/lib/projects";
 
 interface Props {
@@ -17,19 +17,27 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { slug } = await params;
+  const { locale, slug } = await params;
   const project = projects.find((p) => p.slug === slug);
+  const t = await getTranslations({ locale, namespace: "Projects" });
+  const tMeta = await getTranslations({
+    locale,
+    namespace: "Metadata.ProjectDetail",
+  });
 
   if (!project) {
-    return { title: "Projet introuvable" };
+    return { title: tMeta("notFoundTitle") };
   }
 
+  const title = t(`items.${slug}.title`);
+  const shortDescription = t(`items.${slug}.shortDescription`);
+
   return {
-    title: project.title,
-    description: project.shortDescription,
+    title,
+    description: shortDescription,
     openGraph: {
-      title: project.title,
-      description: project.shortDescription,
+      title,
+      description: shortDescription,
       images: project.imageUrl ? [{ url: project.imageUrl }] : [],
     },
   };
@@ -41,16 +49,21 @@ export default async function ProjectDetailPage({ params }: Props) {
 
   const project = projects.find((p) => p.slug === slug);
   const nonce = (await headers()).get("x-nonce") ?? undefined;
+  const t = await getTranslations("Projects");
 
   if (!project) {
     notFound();
   }
 
+  const title = t(`items.${slug}.title`);
+  const shortDescription = t(`items.${slug}.shortDescription`);
+  const longDescription = t(`items.${slug}.longDescription`);
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    name: project.title,
-    description: project.longDescription || project.shortDescription,
+    name: title,
+    description: longDescription || shortDescription,
     applicationCategory: "WebApplication",
     operatingSystem: "Any",
     offers: {
@@ -85,17 +98,17 @@ export default async function ProjectDetailPage({ params }: Props) {
           >
             <path d="m15 18-6-6 6-6" />
           </svg>
-          Retour aux projets
+          {t("detail.backToProjects")}
         </Link>
 
         <div className="mb-10">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">
-              {project.title}
+              {title}
             </h1>
             {project.status === "in-progress" && (
               <span className="rounded-full bg-accent/10 px-3 py-1 text-sm font-medium text-accent border border-accent/20">
-                En cours de développement
+                {t("detail.inProgress")}
               </span>
             )}
           </div>
@@ -119,7 +132,7 @@ export default async function ProjectDetailPage({ params }: Props) {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-accent text-white px-5 py-2.5 rounded-lg font-medium hover:bg-accent/90 transition-colors cursor-pointer"
               >
-                Voir le site en ligne
+                {t("detail.viewLive")}
                 <svg
                   width="16"
                   height="16"
@@ -143,7 +156,7 @@ export default async function ProjectDetailPage({ params }: Props) {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-white/5 border border-white/10 text-foreground px-5 py-2.5 rounded-lg font-medium hover:bg-white/10 transition-colors cursor-pointer"
               >
-                Code source
+                {t("detail.sourceCode")}
                 <svg
                   width="16"
                   height="16"
@@ -166,7 +179,7 @@ export default async function ProjectDetailPage({ params }: Props) {
           {project.imageUrl ? (
             <Image
               src={project.imageUrl}
-              alt={`Aperçu du projet ${project.title}`}
+              alt={t("card.previewAlt", { title })}
               fill
               preload
               className="object-cover"
@@ -189,7 +202,7 @@ export default async function ProjectDetailPage({ params }: Props) {
                   <polyline points="21 15 16 10 5 21"></polyline>
                 </svg>
                 <span className="text-sm font-mono tracking-wider">
-                  Aperçu en cours de chargement...
+                  {t("detail.loadingPreview")}
                 </span>
               </div>
             </div>
@@ -198,9 +211,9 @@ export default async function ProjectDetailPage({ params }: Props) {
 
         <div className="prose prose-invert prose-lg max-w-none text-foreground/80 leading-relaxed">
           <h2 className="text-2xl font-bold text-foreground mb-4">
-            À propos de ce projet
+            {t("detail.aboutProject")}
           </h2>
-          <p>{project.longDescription || project.shortDescription}</p>
+          <p>{longDescription || shortDescription}</p>
         </div>
       </div>
     </>

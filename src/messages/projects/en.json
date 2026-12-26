@@ -1,0 +1,68 @@
+{
+  "Metadata": {
+    "Projects": {
+      "title": "My Projects",
+      "description": "Discover my project portfolio. Modern, high-performance, and secure web applications built with the latest technologies."
+    },
+    "ProjectDetail": {
+      "notFoundTitle": "Project not found"
+    }
+  },
+  "Projects": {
+    "pageTitle": "All my projects",
+    "pageSubtitle": "A selection of my most recent work. Swipe or use the arrows to explore each project in detail.",
+    "card": {
+      "details": "Project details",
+      "liveSite": "Live site",
+      "inProgress": "In progress",
+      "imageComingSoon": "Image coming soon...",
+      "viewDetailsAria": "View details for project {title}",
+      "previewAlt": "Preview of project {title}"
+    },
+    "carousel": {
+      "previous": "Previous project",
+      "next": "Next project",
+      "goToProject": "Go to project {index}"
+    },
+    "detail": {
+      "backToProjects": "Back to projects",
+      "inProgress": "In development",
+      "viewLive": "View live site",
+      "sourceCode": "Source code",
+      "loadingPreview": "Preview loading...",
+      "aboutProject": "About this project"
+    },
+    "items": {
+      "devfact-flow": {
+        "title": "DevFact-Flow",
+        "shortDescription": "SaaS application for creating quotes, invoices, and managing expenses.",
+        "longDescription": "I built this SaaS application to help businesses and individuals manage quote creation, invoicing, and expense tracking efficiently and intuitively. I used Next.js for application development, TypeScript for code safety, Tailwind CSS for a modern and responsive design, Prisma for PostgreSQL database management, Docker for containerization, Redis for caching, and Vercel for deployment."
+      },
+      "car-palace": {
+        "title": "Car Palace",
+        "shortDescription": "E-commerce platform for buying and selling automotive spare parts.",
+        "longDescription": "I created this e-commerce platform for buying and reselling automotive spare parts between individuals to simplify and streamline transactions in this market. I built this application while anticipating challenges related to high traffic loads or potential cyberattacks. For the frontend, I used Next.js with TypeScript to ensure robust and secure code, and Tailwind CSS for a modern and responsive design. On the backend, Python was chosen for role management, FastAPI for its flexibility and smooth client-server exchanges, and SQLAlchemy to ensure optimal data security and integrity."
+      },
+      "flyer-devweb": {
+        "title": "Flyer DevWeb",
+        "shortDescription": "A simple services flyer entirely coded with a mobile-first approach.",
+        "longDescription": "I created this flyer as a virtual business card that can be easily exported and shared on desktop, phone, or tablet. For this project, I chose a phone-first approach, specifically designed for social media. The flyer presents the offered services, contact methods, and opening hours. I used Next.js for site development, TypeScript for code safety, and Tailwind CSS for a modern and responsive design."
+      },
+      "l-association-claie-des-sens": {
+        "title": "L'Association Claie des Sens",
+        "shortDescription": "Showcase website for an association focused on physical and spiritual well-being and support.",
+        "longDescription": "I created this showcase website for an association that supports people of all ages and backgrounds in feeling better in body and mind. The site presents the association's history, along with a few words from the president about its missions, goals, and commitments. The site also allows visitors to join the association and participate in workshops, treatments, and community events. I used Next.js for site development, TypeScript for code safety, and Tailwind CSS for a modern and responsive design."
+      },
+      "les-nuances-du-plaisir": {
+        "title": "Les Nuances du Plaisir",
+        "shortDescription": "Showcase website for a sex therapist.",
+        "longDescription": "I created this showcase website for a sex therapist. The site presents the professional's services and skills, along with information about their experience and philosophy. I used Next.js for site development, TypeScript for code safety, and Tailwind CSS for a modern and responsive design."
+      },
+      "touche-pas-au-klaxon": {
+        "title": "Touche Pas au Klaxon",
+        "shortDescription": "Carpooling intranet application.",
+        "longDescription": "I created this intranet application to manage carpooling within a company. The application allows employees to offer and find rides, manage bookings, and communicate about listings. I used PHP for backend development, Bootstrap for frontend design, PostgreSQL for the database, and Render for deployment."
+      }
+    }
+  }
+}
