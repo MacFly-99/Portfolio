@@ -5,8 +5,10 @@ const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 
 const nextConfig: NextConfig = {
   experimental: {
-    // Optimise les imports de lucide-react (tree-shaking)
     optimizePackageImports: ["lucide-react"],
+  },
+  outputFileTracingIncludes: {
+    "/api/cv": ["./public/fonts/**/*"],
   },
   async headers() {
     return [
