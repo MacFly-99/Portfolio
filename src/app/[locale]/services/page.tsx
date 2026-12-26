@@ -14,6 +14,7 @@ import {
   Cloud,
   LayoutTemplate,
 } from "lucide-react";
+import { buildAlternates, SITE_URL } from "@/lib/seo";
 
 interface Props {
   params: Promise<{ locale: string }>;
@@ -22,13 +23,16 @@ interface Props {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "Metadata.Services" });
+  const alternates = buildAlternates(locale, "/services");
 
   return {
     title: t("title"),
     description: t("description"),
+    alternates,
     openGraph: {
       title: `${t("title")} | Matteo Ventura`,
       description: t("description"),
+      url: alternates.canonical,
     },
   };
 }
@@ -47,7 +51,7 @@ export default async function ServicesPage({ params }: Props) {
     "@type": "ProfessionalService",
     name: t("jsonLdName"),
     description: t("jsonLdDescription"),
-    url: `https://matteo-devweb-portfolio.vercel.app${localePath}/services`,
+    url: `${SITE_URL}${localePath}/services`,
     priceRange: "€€",
     areaServed: "France",
     hasOfferCatalog: {

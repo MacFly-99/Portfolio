@@ -10,6 +10,7 @@ import { Footer } from "@/components/layout/footer";
 import { PageBackground } from "@/components/layout/page-background";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { routing, rtlLocales, type Locale } from "@/i18n/routing";
+import { SITE_URL } from "@/lib/seo";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -58,7 +59,7 @@ export async function generateMetadata({
   const ogLocale = OG_LOCALES[locale as Locale] ?? "fr_FR";
 
   return {
-    metadataBase: new URL("https://matteo-devweb-portfolio.vercel.app/"),
+    metadataBase: new URL(SITE_URL),
 
     title: {
       default: "Matteo DevWeb — Développeur Web Full Stack",
@@ -92,7 +93,7 @@ export async function generateMetadata({
     openGraph: {
       type: "website",
       locale: ogLocale,
-      url: "https://matteo-devweb-portfolio.vercel.app/",
+      url: SITE_URL,
       siteName: "Matteo DevWeb - Portfolio",
       title: "Matteo DevWeb - Développeur Web Full Stack",
       description: "Portfolio de Matteo DevWeb, développeur web full stack.",
@@ -111,21 +112,6 @@ export async function generateMetadata({
       title: "Matteo DevWeb - Développeur Web Full Stack",
       description: "Portfolio de Matteo DevWeb, développeur web full stack.",
       images: ["/images/og-image.png"],
-    },
-
-    alternates: {
-      languages: {
-        fr: "/",
-        en: "/en",
-        es: "/es",
-        it: "/it",
-        de: "/de",
-        zh: "/zh",
-        th: "/th",
-        ko: "/ko",
-        ja: "/ja",
-        ar: "/ar",
-      },
     },
 
     robots: {

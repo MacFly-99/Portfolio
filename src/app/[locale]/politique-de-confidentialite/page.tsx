@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { buildAlternates } from "@/lib/seo";
 
 interface Props {
   params: Promise<{ locale: string }>;
@@ -8,10 +9,12 @@ interface Props {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "Metadata.Privacy" });
+  const alternates = buildAlternates(locale, "/politique-de-confidentialite");
 
   return {
     title: t("title"),
     description: t("description"),
+    alternates,
     robots: {
       index: true,
       follow: true,

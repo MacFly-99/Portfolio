@@ -5,6 +5,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { FileText, Mail } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { skillsData } from "@/lib/skills";
+import { buildAlternates, SITE_URL } from "@/lib/seo";
 
 interface Props {
   params: Promise<{ locale: string }>;
@@ -13,13 +14,16 @@ interface Props {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "Metadata.About" });
+  const alternates = buildAlternates(locale, "/a-propos");
 
   return {
     title: t("title"),
     description: t("description"),
+    alternates,
     openGraph: {
       title: `${t("title")} | Matteo Ventura`,
       description: t("description"),
+      url: alternates.canonical,
     },
   };
 }
@@ -34,12 +38,13 @@ export default async function AboutPage({ params }: Props) {
 
   const localePath = locale === "fr" ? "" : `/${locale}`;
 
+  // JSON-LD pour le SEO : Identité et compétences pour les moteurs de recherche
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Person",
     name: "Matteo DevWeb",
     jobTitle: t("jsonLdJobTitle"),
-    url: `https://matteo-devweb-portfolio.vercel.app${localePath}/a-propos`,
+    url: `${SITE_URL}${localePath}/a-propos`,
     sameAs: [
       "https://github.com/MacFly-99",
       "https://www.instagram.com/matteo.devweb",

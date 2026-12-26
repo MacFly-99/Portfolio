@@ -1,56 +1,65 @@
 import type { MetadataRoute } from "next";
+import { routing } from "@/i18n/routing";
+import { projects } from "@/lib/projects";
+import { getAbsoluteUrl } from "@/lib/seo";
+
+type ChangeFrequency =
+  | "always"
+  | "hourly"
+  | "daily"
+  | "weekly"
+  | "monthly"
+  | "yearly"
+  | "never";
+
+interface SitemapPage {
+  path: string;
+  changeFrequency: ChangeFrequency;
+  priority: number;
+}
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://matteo-ventura-portfolio.vercel.app/";
-
-  return [
+  const staticPages: SitemapPage[] = [
+    { path: "", changeFrequency: "monthly", priority: 1 },
+    { path: "/projets", changeFrequency: "weekly", priority: 0.9 },
+    { path: "/services", changeFrequency: "monthly", priority: 0.9 },
+    { path: "/a-propos", changeFrequency: "monthly", priority: 0.8 },
+    { path: "/cv", changeFrequency: "monthly", priority: 0.8 },
+    { path: "/contact", changeFrequency: "yearly", priority: 0.7 },
+    { path: "/mentions-legales", changeFrequency: "yearly", priority: 0.3 },
     {
-      url: baseUrl,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 1,
-    },
-    {
-      url: `${baseUrl}/projets`,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/services`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/a-propos`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/cv`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/contact`,
-      lastModified: new Date(),
-      changeFrequency: "yearly",
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/mentions-legales`,
-      lastModified: new Date(),
-      changeFrequency: "yearly",
-      priority: 0.3,
-    },
-    {
-      url: `${baseUrl}/politique-de-confidentialite`,
-      lastModified: new Date(),
+      path: "/politique-de-confidentialite",
       changeFrequency: "yearly",
       priority: 0.3,
     },
   ];
+
+  const projectPages: SitemapPage[] = projects.map((project) => ({
+    path: `/projets/${project.slug}`,
+    changeFrequency: "monthly",
+    priority: 0.7,
+  }));
+
+  const pages = [...staticPages, ...projectPages];
+  const entries: MetadataRoute.Sitemap = [];
+
+  for (const page of pages) {
+    const languages: Record<string, string> = {};
+
+    for (const locale of routing.locales) {
+      languages[locale] = getAbsoluteUrl(locale, page.path);
+    }
+
+    for (const locale of routing.locales) {
+      entries.push({
+        url: getAbsoluteUrl(locale, page.path),
+        lastModified: new Date(),
+        changeFrequency: page.changeFrequency,
+        priority: page.priority,
+        alternates: { languages },
+      });
+    }
+  }
+
+  return entries;
 }

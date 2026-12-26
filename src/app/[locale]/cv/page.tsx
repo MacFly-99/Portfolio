@@ -4,6 +4,7 @@ import { Link } from "@/i18n/navigation";
 import { Download, Mail, MapPin, Briefcase, GraduationCap } from "lucide-react";
 import { GithubIcon, InstagramIcon } from "@/components/social-icons";
 import { skillsData } from "@/lib/skills";
+import { buildAlternates } from "@/lib/seo";
 
 interface Props {
   params: Promise<{ locale: string }>;
@@ -24,10 +25,12 @@ interface CvLang {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "Metadata.CV" });
+  const alternates = buildAlternates(locale, "/cv");
 
   return {
     title: t("title"),
     description: t("description"),
+    alternates,
   };
 }
 

@@ -5,6 +5,7 @@ import Image from "next/image";
 import { headers } from "next/headers";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { projects } from "@/lib/projects";
+import { buildAlternates } from "@/lib/seo";
 
 interface Props {
   params: Promise<{ locale: string; slug: string }>;
@@ -31,13 +32,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const title = t(`items.${slug}.title`);
   const shortDescription = t(`items.${slug}.shortDescription`);
+  const alternates = buildAlternates(locale, `/projets/${slug}`);
 
   return {
     title,
     description: shortDescription,
+    alternates,
     openGraph: {
       title,
       description: shortDescription,
+      url: alternates.canonical,
       images: project.imageUrl ? [{ url: project.imageUrl }] : [],
     },
   };

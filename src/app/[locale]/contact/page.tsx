@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Mail, MapPin, ArrowRight } from "lucide-react";
 import { GithubIcon, InstagramIcon } from "@/components/social-icons";
+import { buildAlternates } from "@/lib/seo";
 
 interface Props {
   params: Promise<{ locale: string }>;
@@ -10,10 +11,12 @@ interface Props {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "Metadata.Contact" });
+  const alternates = buildAlternates(locale, "/contact");
 
   return {
     title: t("title"),
     description: t("description"),
+    alternates,
   };
 }
 

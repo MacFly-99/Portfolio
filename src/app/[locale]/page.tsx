@@ -4,6 +4,7 @@ import { ArrowRight, Mail } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { projects } from "@/lib/projects";
 import { ProjectCard } from "@/components/ui/project-card";
+import { buildAlternates } from "@/lib/seo";
 
 export async function generateMetadata({
   params,
@@ -12,10 +13,12 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "Metadata.Home" });
+  const alternates = buildAlternates(locale, "");
 
   return {
     title: { absolute: t("title") },
     description: t("description"),
+    alternates,
   };
 }
 
