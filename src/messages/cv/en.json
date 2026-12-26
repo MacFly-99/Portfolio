@@ -1,0 +1,103 @@
+{
+  "Metadata": {
+    "CV": {
+      "title": "My Resume",
+      "description": "Explore my professional background, experience, and education. Download my resume in PDF format."
+    }
+  },
+  "CV": {
+    "title": "My Resume",
+    "subtitle": "Find my detailed background below. The PDF version is ready to download and share.",
+    "downloadPdf": "Download PDF",
+    "role": "Full Stack Web Developer",
+    "contactTitle": "Contact",
+    "location": "Annemasse, France",
+    "skillsTitle": "Skills",
+    "languagesTitle": "Languages",
+    "profileTitle": "Profile",
+    "profileText": "Passionate developer with 2 years of experience building modern, high-performance, and secure web applications. Particularly fond of frontend development with React and Next.js, as well as backend development with PHP/Symfony and Java Spring: I can manage a project from A to Z, from architecture design to production deployment.",
+    "experienceTitle": "Professional Experience",
+    "projectsTitle": "Professional & Personal Projects",
+    "educationTitle": "Education",
+    "langs": {
+      "fr": { "name": "French", "level": "Native" },
+      "en": { "name": "English", "level": "Pro" },
+      "it": { "name": "Italian", "level": "Intermediate" },
+      "th": { "name": "Thai", "level": "Basic" }
+    },
+    "exp": [
+      {
+        "role": "Frontend Web Developer (Freelance)",
+        "company": "L'Association Claie des Sens - Showcase website",
+        "date": "2026",
+        "bullets": [
+          "Developed a showcase website with Next.js and Tailwind CSS.",
+          "Implemented the association presentation, events, and membership system.",
+          "Optimized performance (Core Web Vitals) and local SEO.",
+          "Responsive and accessible design for all ages."
+        ]
+      },
+      {
+        "role": "Frontend Web Developer (Freelance)",
+        "company": "Les Nuances du Plaisir - Showcase website",
+        "date": "2026",
+        "bullets": [
+          "Developed a showcase website with Next.js and Tailwind CSS.",
+          "Highlighted the professional's services and philosophy.",
+          "Optimized performance (Core Web Vitals) and SEO.",
+          "Implemented robust security (GDPR, CSP)."
+        ]
+      }
+    ],
+    "proj": [
+      {
+        "role": "Full Stack Web Developer",
+        "company": "DevFact-Flow - SaaS Application (Quotes, invoices)",
+        "date": "2026 - Present",
+        "bullets": [
+          "Developed a SaaS application with Next.js, TypeScript, and Prisma.",
+          "Managed PostgreSQL database and containerized with Docker.",
+          "Integrated Redis for caching and Resend for emails.",
+          "Implemented unit, integration, and robust security tests."
+        ]
+      },
+      {
+        "role": "Full Stack Web Developer",
+        "company": "Car Palace - E-commerce Platform",
+        "date": "2026",
+        "bullets": [
+          "Developed an e-commerce platform with Next.js and Tailwind CSS.",
+          "Python backend (FastAPI) for flexibility and smooth exchanges.",
+          "Used SQLAlchemy for database security.",
+          "Architecture designed for high load and resilience to cyberattacks."
+        ]
+      },
+      {
+        "role": "Backend Web Developer",
+        "company": "Touche Pas au Klaxon - Intranet Application",
+        "date": "2026",
+        "bullets": [
+          "Developed a carpooling intranet application with PHP.",
+          "Frontend design with Bootstrap and SCSS.",
+          "Managed PostgreSQL database and deployed on Render.",
+          "Implemented testing and CI/CD."
+        ]
+      },
+      {
+        "role": "Frontend Web Developer",
+        "company": "Flyer DevWeb - Virtual business card",
+        "date": "2026",
+        "bullets": [
+          "Created a services flyer coded with Next.js and Tailwind CSS.",
+          "Mobile-first approach designed for social media sharing.",
+          "Optimized for easy export and sharing across all devices."
+        ]
+      }
+    ],
+    "edu": {
+      "degree": "Bachelor's Degree in Web Development",
+      "school": "Centre Européen de Formation (CEF)",
+      "date": "2025 - 2027"
+    }
+  }
+}

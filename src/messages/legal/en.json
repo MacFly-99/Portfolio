@@ -1,0 +1,71 @@
+{
+  "Metadata": {
+    "Legal": {
+      "title": "Legal Notice",
+      "description": "Legal notice for Matteo Ventura's portfolio. Information about the publisher, hosting provider, and intellectual property."
+    },
+    "Privacy": {
+      "title": "Privacy Policy",
+      "description": "Privacy policy and personal data protection (GDPR) for Matteo Ventura's portfolio."
+    }
+  },
+  "Legal": {
+    "mentions": {
+      "title": "Legal Notice",
+      "lastUpdated": "Last updated:",
+      "s1Title": "1. Website Publisher",
+      "s1Intro": "This website is a personal portfolio published by:",
+      "nameLabel": "Name:",
+      "nameVal": "Matteo DevWeb",
+      "statusLabel": "Status:",
+      "statusVal": "Freelance / Full Stack Web Developer",
+      "addressLabel": "Address:",
+      "addressVal": "Annemasse, France",
+      "emailLabel": "Email:",
+      "s2Title": "2. Hosting",
+      "s2Intro": "This website is hosted by:",
+      "hostLabel": "Host:",
+      "hostVal": "Vercel Inc.",
+      "hostAddressLabel": "Address:",
+      "hostAddressVal": "440 N Barranca Ave #4133 Covina, CA 91723, United States",
+      "websiteLabel": "Website:",
+      "s3Title": "3. Intellectual Property",
+      "s3P1": "The entire website (structure, texts, images, source code, logo) is the exclusive property of Matteo DevWeb, unless otherwise stated. Any reproduction, representation, modification, publication, or adaptation of all or part of the website's elements, by any means or process, is prohibited without prior written permission from the author.",
+      "s3P2": "Project illustration images are provided for demonstration purposes and remain the property of their respective authors.",
+      "s4Title": "4. Limitation of Liability",
+      "s4P1": "Matteo DevWeb strives to provide information on this website that is as accurate and honest as possible. However, he cannot be held liable for omissions, inaccuracies, or failures in updating, whether caused by himself or by third-party partners providing such information.",
+      "s5Title": "5. Hyperlinks",
+      "s5P1": "This website may contain hyperlinks to other sites. Matteo DevWeb has no control over these sites and declines any responsibility regarding their content or data protection practices."
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "lastUpdated": "Last updated:",
+      "s1Title": "1. Introduction",
+      "s1P1": "Protecting your privacy is a priority. This privacy policy explains how Matteo DevWeb processes your personal data when you visit this website, in accordance with the General Data Protection Regulation (GDPR).",
+      "s2Title": "2. Data Collection",
+      "s2Strong": "This website does not collect any personal data without your knowledge.",
+      "s2P1": "There is no contact form, no advertising cookies, and no intrusive tracking (analytics) tools.",
+      "s2Li1Strong": "Browsing:",
+      "s2Li1Text": "No identifiable personal data is recorded during your browsing.",
+      "s2Li2Strong": "Theme preference:",
+      "s2Li2Text": "The choice between dark or light mode is stored locally in your browser (via",
+      "s2Li2Code": "localStorage",
+      "s2Li2TextAfter": ") and is never sent to a server.",
+      "s2Li3Strong": "Contact:",
+      "s2Li3Text": "If you choose to send me an email via the contact button, your details (name, email) and the content of your message will only be used to reply to you.",
+      "s3Title": "3. Use of Data",
+      "s3P1": "Data you may voluntarily transmit by email is strictly confidential. It will never be sold, exchanged, or transferred to third parties without your consent, unless required by law.",
+      "s4Title": "4. Your Rights (GDPR)",
+      "s4P1": "In accordance with European regulations, you have the following rights regarding your personal data:",
+      "s4Li1": "Right of access and rectification",
+      "s4Li2": "Right to erasure (right to be forgotten)",
+      "s4Li3": "Right to restriction of processing",
+      "s4Li4": "Right to object",
+      "s4P2": "To exercise these rights, you can contact me by email at:",
+      "s5Title": "5. Security",
+      "s5P1": "This website is designed with a \"Security by Design\" approach. Strict technical measures (HTTPS protocols, strict Content Security Policy, protection against XSS vulnerabilities) are implemented to ensure the integrity of your browsing.",
+      "s6Title": "6. Contact",
+      "s6P1": "For any questions regarding this privacy policy, you can contact me at:"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "Metadata": {
+    "Legal": {
+      "title": "Note Legali",
+      "description": "Note legali del portfolio di Matteo Ventura. Informazioni sull'editore, il fornitore di hosting e la proprietà intellettuale."
+    },
+    "Privacy": {
+      "title": "Informativa sulla Privacy",
+      "description": "Informativa sulla privacy e protezione dei dati personali (GDPR) del portfolio di Matteo Ventura."
+    }
+  },
+  "Legal": {
+    "mentions": {
+      "title": "Note Legali",
+      "lastUpdated": "Ultimo aggiornamento:",
+      "s1Title": "1. Editore del sito",
+      "s1Intro": "Il presente sito è un portfolio personale curato da:",
+      "nameLabel": "Nome:",
+      "nameVal": "Matteo DevWeb",
+      "statusLabel": "Stato:",
+      "statusVal": "Freelance / Sviluppatore Web Full Stack",
+      "addressLabel": "Indirizzo:",
+      "addressVal": "Annemasse, Francia",
+      "emailLabel": "Email:",
+      "s2Title": "2. Hosting",
+      "s2Intro": "Questo sito è ospitato da:",
+      "hostLabel": "Hosting:",
+      "hostVal": "Vercel Inc.",
+      "hostAddressLabel": "Indirizzo:",
+      "hostAddressVal": "440 N Barranca Ave #4133 Covina, CA 91723, Stati Uniti",
+      "websiteLabel": "Sito web:",
+      "s3Title": "3. Proprietà intellettuale",
+      "s3P1": "L'intero sito (struttura, testi, immagini, codice sorgente, logo) è di proprietà esclusiva di Matteo DevWeb, salvo diversa indicazione. Qualsiasi riproduzione, rappresentazione, modifica, pubblicazione o adattamento di tutto o parte degli elementi del sito, con qualsiasi mezzo o procedimento, è vietata senza preventiva autorizzazione scritta dell'autore.",
+      "s3P2": "Le immagini illustrative dei progetti sono fornite a titolo dimostrativo e restano di proprietà dei rispettivi autori.",
+      "s4Title": "4. Limitazione di responsabilità",
+      "s4P1": "Matteo DevWeb si impegna a fornire su questo sito informazioni il più precise e oneste possibile. Tuttavia, non potrà essere ritenuto responsabile per omissioni, inesattezze o carenze negli aggiornamenti, siano essi dovuti a lui o a terzi partner che gli forniscono tali informazioni.",
+      "s5Title": "5. Collegamenti ipertestuali",
+      "s5P1": "Questo sito può contenere collegamenti ipertestuali verso altri siti. Matteo DevWeb non esercita alcun controllo su tali siti e declina ogni responsabilità riguardo ai loro contenuti o alle loro pratiche di protezione dei dati."
+    },
+    "privacy": {
+      "title": "Informativa sulla Privacy",
+      "lastUpdated": "Ultimo aggiornamento:",
+      "s1Title": "1. Introduzione",
+      "s1P1": "La protezione della tua privacy è una priorità. Questa informativa sulla privacy spiega come Matteo DevWeb tratta i tuoi dati personali quando visiti questo sito web, in conformità con il Regolamento Generale sulla Protezione dei Dati (GDPR).",
+      "s2Title": "2. Raccolta dei dati",
+      "s2Strong": "Questo sito non raccoglie alcun dato personale a tua insaputa.",
+      "s2P1": "Non ci sono moduli di contatto, cookie pubblicitari né strumenti di tracciamento (analytics) intrusivi.",
+      "s2Li1Strong": "Navigazione:",
+      "s2Li1Text": "Nessun dato personale identificabile viene registrato durante la tua navigazione.",
+      "s2Li2Strong": "Preferenza tema:",
+      "s2Li2Text": "La scelta della modalità scura o chiara è memorizzata localmente nel tuo browser (tramite",
+      "s2Li2Code": "localStorage",
+      "s2Li2TextAfter": ") e non viene mai inviata a un server.",
+      "s2Li3Strong": "Contatto:",
+      "s2Li3Text": "Se scegli di inviarmi un'e-mail tramite il pulsante di contatto, i tuoi dati (nome, e-mail) e il contenuto del tuo messaggio saranno utilizzati solo per risponderti.",
+      "s3Title": "3. Utilizzo dei dati",
+      "s3P1": "I dati che potresti trasmettere volontariamente via e-mail sono strettamente confidenziali. Non saranno mai venduti, scambiati o trasferiti a terzi senza il tuo consenso, salvo se richiesto dalla legge.",
+      "s4Title": "4. I tuoi diritti (GDPR)",
+      "s4P1": "In conformità con la normativa europea, hai i seguenti diritti riguardo ai tuoi dati personali:",
+      "s4Li1": "Diritto di accesso e rettifica",
+      "s4Li2": "Diritto alla cancellazione (diritto all'oblio)",
+      "s4Li3": "Diritto alla limitazione del trattamento",
+      "s4Li4": "Diritto di opposizione",
+      "s4P2": "Per esercitare questi diritti, puoi contattarmi via e-mail al seguente indirizzo:",
+      "s5Title": "5. Sicurezza",
+      "s5P1": "Questo sito è progettato con un approccio \"Security by Design\". Misure tecniche rigorose (protocolli HTTPS, Content Security Policy rigorosa, protezione contro vulnerabilità XSS) sono implementate per garantire l'integrità della tua navigazione.",
+      "s6Title": "6. Contatti",
+      "s6P1": "Per qualsiasi domanda relativa a questa informativa sulla privacy, puoi contattarmi a:"
+    }
+  }
+}

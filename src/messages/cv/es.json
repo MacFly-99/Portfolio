@@ -1,0 +1,103 @@
+{
+  "Metadata": {
+    "CV": {
+      "title": "Mi CV",
+      "description": "Consulta mi trayectoria profesional, experiencia y formación. Descarga mi CV en formato PDF."
+    }
+  },
+  "CV": {
+    "title": "Mi CV",
+    "subtitle": "Encuentra mi trayectoria detallada a continuación. La versión PDF está lista para descargar y compartir.",
+    "downloadPdf": "Descargar en PDF",
+    "role": "Desarrollador Web Full Stack",
+    "contactTitle": "Contacto",
+    "location": "Annemasse, Francia",
+    "skillsTitle": "Competencias",
+    "languagesTitle": "Idiomas",
+    "profileTitle": "Perfil",
+    "profileText": "Desarrollador apasionado con 2 años de experiencia en la creación de aplicaciones web modernas, eficientes y seguras. Especialmente aficionado al desarrollo frontend con React y Next.js, así como al desarrollo backend con PHP/Symfony y Java Spring: soy capaz de gestionar un proyecto de principio a fin, desde el diseño de la arquitectura hasta la puesta en producción.",
+    "experienceTitle": "Experiencias Profesionales",
+    "projectsTitle": "Proyectos Profesionales y Personales",
+    "educationTitle": "Formación",
+    "langs": {
+      "fr": { "name": "Francés", "level": "Nativo" },
+      "en": { "name": "Inglés", "level": "Profesional" },
+      "it": { "name": "Italiano", "level": "Intermedio" },
+      "th": { "name": "Tailandés", "level": "Básico" }
+    },
+    "exp": [
+      {
+        "role": "Desarrollador Web Frontend (Freelance)",
+        "company": "L'Association Claie des Sens - Sitio web",
+        "date": "2026",
+        "bullets": [
+          "Desarrollo de un sitio web con Next.js y Tailwind CSS.",
+          "Implementación de la presentación de la asociación, eventos y sistema de membresía.",
+          "Optimización del rendimiento (Core Web Vitals) y SEO local.",
+          "Diseño responsive y accesible para todas las edades."
+        ]
+      },
+      {
+        "role": "Desarrollador Web Frontend (Freelance)",
+        "company": "Les Nuances du Plaisir - Sitio web",
+        "date": "2026",
+        "bullets": [
+          "Desarrollo de un sitio web con Next.js y Tailwind CSS.",
+          "Destacar los servicios y la filosofía del profesional.",
+          "Optimización del rendimiento (Core Web Vitals) y SEO.",
+          "Implementación de seguridad robusta (RGPD, CSP)."
+        ]
+      }
+    ],
+    "proj": [
+      {
+        "role": "Desarrollador Web Full Stack",
+        "company": "DevFact-Flow - Aplicación SaaS (Presupuestos, facturas)",
+        "date": "2026 - Presente",
+        "bullets": [
+          "Desarrollo de una aplicación SaaS con Next.js, TypeScript y Prisma.",
+          "Gestión de base de datos PostgreSQL, contenedorización con Docker.",
+          "Integración de Redis para caché y Resend para correos electrónicos.",
+          "Implementación de pruebas unitarias, de integración y seguridad robusta."
+        ]
+      },
+      {
+        "role": "Desarrollador Web Full Stack",
+        "company": "Car Palace - Plataforma E-commerce",
+        "date": "2026",
+        "bullets": [
+          "Desarrollo de una plataforma e-commerce con Next.js y Tailwind CSS.",
+          "Backend Python (FastAPI) para flexibilidad y fluidez en los intercambios.",
+          "Uso de SQLAlchemy para la seguridad de la base de datos.",
+          "Arquitectura pensada para alta carga y resiliencia ante ciberataques."
+        ]
+      },
+      {
+        "role": "Desarrollador Web Backend",
+        "company": "Touche Pas au Klaxon - Aplicación Intranet",
+        "date": "2026",
+        "bullets": [
+          "Desarrollo de una aplicación intranet de coche compartido con PHP.",
+          "Diseño frontend con Bootstrap y SCSS.",
+          "Gestión de base de datos PostgreSQL y despliegue en Render.",
+          "Implementación de pruebas y CI/CD."
+        ]
+      },
+      {
+        "role": "Desarrollador Web Frontend",
+        "company": "Flyer DevWeb - Tarjeta de visita virtual",
+        "date": "2026",
+        "bullets": [
+          "Creación de un flyer de servicios codificado con Next.js y Tailwind CSS.",
+          "Enfoque \"Mobile-First\" pensado para compartir en redes sociales.",
+          "Optimización para exportar y compartir fácilmente en todos los dispositivos."
+        ]
+      }
+    ],
+    "edu": {
+      "degree": "Licenciatura en Desarrollo Web",
+      "school": "Centre Européen de Formation (CEF)",
+      "date": "2025 - 2027"
+    }
+  }
+}

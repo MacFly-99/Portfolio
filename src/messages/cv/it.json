@@ -1,0 +1,103 @@
+{
+  "Metadata": {
+    "CV": {
+      "title": "Il mio CV",
+      "description": "Consulta il mio percorso professionale, le esperienze e la formazione. Scarica il mio CV in formato PDF."
+    }
+  },
+  "CV": {
+    "title": "Il mio CV",
+    "subtitle": "Trovi il mio percorso dettagliato qui sotto. La versione PDF è pronta per essere scaricata e condivisa.",
+    "downloadPdf": "Scarica in PDF",
+    "role": "Sviluppatore Web Full Stack",
+    "contactTitle": "Contatti",
+    "location": "Annemasse, Francia",
+    "skillsTitle": "Competenze",
+    "languagesTitle": "Lingue",
+    "profileTitle": "Profilo",
+    "profileText": "Sviluppatore appassionato con 2 anni di esperienza nella creazione di applicazioni web moderne, performanti e sicure. Particolarmente dedito allo sviluppo frontend con React e Next.js, oltre allo sviluppo backend con PHP/Symfony e Java Spring: sono in grado di gestire un progetto dall'inizio alla fine, dalla progettazione dell'architettura alla messa in produzione.",
+    "experienceTitle": "Esperienze Professionali",
+    "projectsTitle": "Progetti Professionali e Personali",
+    "educationTitle": "Formazione",
+    "langs": {
+      "fr": { "name": "Francese", "level": "Madrelingua" },
+      "en": { "name": "Inglese", "level": "Professionale" },
+      "it": { "name": "Italiano", "level": "Intermedio" },
+      "th": { "name": "Thailandese", "level": "Base" }
+    },
+    "exp": [
+      {
+        "role": "Sviluppatore Web Frontend (Freelance)",
+        "company": "L'Association Claie des Sens - Sito vetrina",
+        "date": "2026",
+        "bullets": [
+          "Sviluppo di un sito vetrina con Next.js e Tailwind CSS.",
+          "Implementazione della presentazione dell'associazione, degli eventi e del sistema di adesione.",
+          "Ottimizzazione delle prestazioni (Core Web Vitals) e SEO locale.",
+          "Design responsive e accessibile per tutte le età."
+        ]
+      },
+      {
+        "role": "Sviluppatore Web Frontend (Freelance)",
+        "company": "Les Nuances du Plaisir - Sito vetrina",
+        "date": "2026",
+        "bullets": [
+          "Sviluppo di un sito vetrina con Next.js e Tailwind CSS.",
+          "Valorizzazione dei servizi e della filosofia del professionista.",
+          "Ottimizzazione delle prestazioni (Core Web Vitals) e SEO.",
+          "Implementazione di una sicurezza robusta (GDPR, CSP)."
+        ]
+      }
+    ],
+    "proj": [
+      {
+        "role": "Sviluppatore Web Full Stack",
+        "company": "DevFact-Flow - Applicazione SaaS (Preventivi, fatture)",
+        "date": "2026 - Presente",
+        "bullets": [
+          "Sviluppo di un'applicazione SaaS con Next.js, TypeScript e Prisma.",
+          "Gestione del database PostgreSQL, containerizzazione con Docker.",
+          "Integrazione di Redis per la cache e Resend per le e-mail.",
+          "Implementazione di test unitari, di integrazione e sicurezza robusta."
+        ]
+      },
+      {
+        "role": "Sviluppatore Web Full Stack",
+        "company": "Car Palace - Piattaforma E-commerce",
+        "date": "2026",
+        "bullets": [
+          "Sviluppo di una piattaforma e-commerce con Next.js e Tailwind CSS.",
+          "Backend Python (FastAPI) per flessibilità e fluidità degli scambi.",
+          "Utilizzo di SQLAlchemy per la sicurezza del database.",
+          "Architettura pensata per carichi elevati e resilienza agli attacchi informatici."
+        ]
+      },
+      {
+        "role": "Sviluppatore Web Backend",
+        "company": "Touche Pas au Klaxon - Applicazione Intranet",
+        "date": "2026",
+        "bullets": [
+          "Sviluppo di un'applicazione intranet di carpooling con PHP.",
+          "Design frontend con Bootstrap e SCSS.",
+          "Gestione del database PostgreSQL e deployment su Render.",
+          "Implementazione di test e CI/CD."
+        ]
+      },
+      {
+        "role": "Sviluppatore Web Frontend",
+        "company": "Flyer DevWeb - Biglietto da visita virtuale",
+        "date": "2026",
+        "bullets": [
+          "Creazione di un volantino di servizi codificato con Next.js e Tailwind CSS.",
+          "Approccio \"Mobile-First\" pensato per la condivisione sui social.",
+          "Ottimizzazione per l'esportazione e la condivisione facile su tutti i dispositivi."
+        ]
+      }
+    ],
+    "edu": {
+      "degree": "Laurea in Sviluppo Web",
+      "school": "Centre Européen de Formation (CEF)",
+      "date": "2025 - 2027"
+    }
+  }
+}

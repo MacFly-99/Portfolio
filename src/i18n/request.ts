@@ -13,6 +13,9 @@ export default getRequestConfig(async ({ requestLocale }) => {
     .default;
   const skillMessages = (await import(`../messages/skills/${locale}.json`))
     .default;
+  const cvMessages = (await import(`../messages/cv/${locale}.json`)).default;
+  const legalMessages = (await import(`../messages/legal/${locale}.json`))
+    .default;
 
   return {
     locale,
@@ -20,9 +23,13 @@ export default getRequestConfig(async ({ requestLocale }) => {
       ...baseMessages,
       ...projectMessages,
       ...skillMessages,
+      ...cvMessages,
+      ...legalMessages,
       Metadata: {
         ...baseMessages.Metadata,
         ...projectMessages.Metadata,
+        ...cvMessages.Metadata,
+        ...legalMessages.Metadata,
       },
     },
   };

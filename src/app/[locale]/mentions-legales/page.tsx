@@ -1,45 +1,60 @@
 import type { Metadata } from "next";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 
-export const metadata: Metadata = {
-  title: "Mentions Légales",
-  description:
-    "Mentions légales du portfolio de Matteo Ventura. Informations sur l'éditeur, l'hébergeur et la propriété intellectuelle.",
-  robots: {
-    index: true,
-    follow: true,
-  },
-};
+interface Props {
+  params: Promise<{ locale: string }>;
+}
 
-export default function MentionsLegalesPage() {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "Metadata.Legal" });
+
+  return {
+    title: t("title"),
+    description: t("description"),
+    robots: {
+      index: true,
+      follow: true,
+    },
+  };
+}
+
+export default async function MentionsLegalesPage({ params }: Props) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+
+  const t = await getTranslations("Legal.mentions");
+  const formattedDate = new Intl.DateTimeFormat(locale, {
+    month: "long",
+    year: "numeric",
+  }).format(new Date());
+
   return (
     <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 max-w-4xl">
       <div className="mb-12">
         <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight mb-4">
-          Mentions Légales
+          {t("title")}
         </h1>
         <p className="text-foreground/60">
-          Dernière mise à jour :{" "}
-          {new Date().toLocaleDateString("fr-FR", {
-            month: "long",
-            year: "numeric",
-          })}
+          {t("lastUpdated")} {formattedDate}
         </p>
       </div>
 
       <div className="prose prose-invert prose-lg max-w-none text-foreground/80">
         <section className="mb-10">
           <h2 className="text-2xl font-bold text-foreground mb-4">
-            1. Éditeur du site
+            {t("s1Title")}
           </h2>
           <p>
-            Le présent site est un portfolio personnel édité par :<br />
-            <strong>Nom :</strong> Matteo DevWeb
+            {t("s1Intro")}
             <br />
-            <strong>Statut :</strong> Freelance / Développeur Web Full Stack
+            <strong>{t("nameLabel")}</strong> {t("nameVal")}
             <br />
-            <strong>Adresse :</strong> Annemasse,France
+            <strong>{t("statusLabel")}</strong> {t("statusVal")}
             <br />
-            <strong>Email :</strong>{" "}
+            <strong>{t("addressLabel")}</strong> {t("addressVal")}
+            <br />
+            <strong>{t("emailLabel")}</strong>{" "}
             <a
               href="mailto:matteo.ventura1999@gmail.com"
               className="text-accent hover:underline"
@@ -52,16 +67,16 @@ export default function MentionsLegalesPage() {
 
         <section className="mb-10">
           <h2 className="text-2xl font-bold text-foreground mb-4">
-            2. Hébergement
+            {t("s2Title")}
           </h2>
           <p>
-            Ce site est hébergé par :<br />
-            <strong>Hébergeur :</strong> Vercel Inc.
+            {t("s2Intro")}
             <br />
-            <strong>Adresse :</strong> 440 N Barranca Ave #4133 Covina, CA
-            91723, États-Unis
+            <strong>{t("hostLabel")}</strong> {t("hostVal")}
             <br />
-            <strong>Site web :</strong>{" "}
+            <strong>{t("hostAddressLabel")}</strong> {t("hostAddressVal")}
+            <br />
+            <strong>{t("websiteLabel")}</strong>{" "}
             <a
               href="https://vercel.com"
               target="_blank"
@@ -75,45 +90,24 @@ export default function MentionsLegalesPage() {
 
         <section className="mb-10">
           <h2 className="text-2xl font-bold text-foreground mb-4">
-            3. Propriété intellectuelle
+            {t("s3Title")}
           </h2>
-          <p>
-            L&apos;ensemble de ce site (structure, textes, images, code source,
-            logo) est la propriété exclusive de Matteo DevWeb, sauf mention
-            contraire. Toute reproduction, représentation, modification,
-            publication, adaptation de tout ou partie des éléments du site, quel
-            que soit le moyen ou le procédé utilisé, est interdite, sauf
-            autorisation écrite préalable de l&apos;auteur.
-          </p>
-          <p>
-            Les images d&apos;illustration des projets sont fournies à titre de
-            démonstration et restent la propriété de leurs auteurs respectifs.
-          </p>
+          <p>{t("s3P1")}</p>
+          <p>{t("s3P2")}</p>
         </section>
 
         <section className="mb-10">
           <h2 className="text-2xl font-bold text-foreground mb-4">
-            4. Limitation de responsabilité
+            {t("s4Title")}
           </h2>
-          <p>
-            Matteo DevWeb s&apos;efforce de fournir sur ce site des informations
-            aussi précises et honnêtes que possible. Toutefois, il ne pourra
-            être tenu responsable des omissions, des inexactitudes et des
-            carences dans la mise à jour, qu&apos;elles soient de son fait ou du
-            fait des tiers partenaires qui lui fournissent ces informations.
-          </p>
+          <p>{t("s4P1")}</p>
         </section>
 
         <section className="mb-10">
           <h2 className="text-2xl font-bold text-foreground mb-4">
-            5. Liens hypertextes
+            {t("s5Title")}
           </h2>
-          <p>
-            Ce site peut contenir des liens hypertextes vers d&apos;autres
-            sites. Matteo DevWeb n&apos;exerce aucun contrôle sur ces sites et
-            décline toute responsabilité quant à leur contenu ou leurs pratiques
-            en matière de protection des données.
-          </p>
+          <p>{t("s5P1")}</p>
         </section>
       </div>
     </div>

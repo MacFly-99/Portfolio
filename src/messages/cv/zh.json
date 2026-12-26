@@ -1,0 +1,103 @@
+{
+  "Metadata": {
+    "CV": {
+      "title": "我的简历",
+      "description": "查看我的职业经历、工作经验与教育背景。下载 PDF 格式简历。"
+    }
+  },
+  "CV": {
+    "title": "我的简历",
+    "subtitle": "以下是我的详细经历。PDF 版本可供下载与分享。",
+    "downloadPdf": "下载 PDF",
+    "role": "全栈 Web 开发者",
+    "contactTitle": "联系方式",
+    "location": "法国 阿讷马斯",
+    "skillsTitle": "技能",
+    "languagesTitle": "语言",
+    "profileTitle": "个人简介",
+    "profileText": "充满热情的开发者，拥有 2 年构建现代、高性能且安全的 Web 应用经验。尤其擅长使用 React 和 Next.js 进行前端开发，以及使用 PHP/Symfony 和 Java Spring 进行后端开发：能够独立管理项目全流程，从架构设计到生产上线。",
+    "experienceTitle": "工作经历",
+    "projectsTitle": "专业与个人项目",
+    "educationTitle": "教育背景",
+    "langs": {
+      "fr": { "name": "法语", "level": "母语" },
+      "en": { "name": "英语", "level": "专业" },
+      "it": { "name": "意大利语", "level": "中级" },
+      "th": { "name": "泰语", "level": "基础" }
+    },
+    "exp": [
+      {
+        "role": "前端 Web 开发者（自由职业）",
+        "company": "L'Association Claie des Sens - 展示网站",
+        "date": "2026",
+        "bullets": [
+          "使用 Next.js 和 Tailwind CSS 开发展示网站。",
+          "实现协会介绍、活动及会员系统。",
+          "优化性能（Core Web Vitals）与本地 SEO。",
+          "面向全年龄段的响应式与无障碍设计。"
+        ]
+      },
+      {
+        "role": "前端 Web 开发者（自由职业）",
+        "company": "Les Nuances du Plaisir - 展示网站",
+        "date": "2026",
+        "bullets": [
+          "使用 Next.js 和 Tailwind CSS 开发展示网站。",
+          "突出专业人士的服务与理念。",
+          "优化性能（Core Web Vitals）与 SEO。",
+          "实施稳健的安全性（GDPR、CSP）。"
+        ]
+      }
+    ],
+    "proj": [
+      {
+        "role": "全栈 Web 开发者",
+        "company": "DevFact-Flow - SaaS 应用（报价单、发票）",
+        "date": "2026 - 至今",
+        "bullets": [
+          "使用 Next.js、TypeScript 和 Prisma 开发 SaaS 应用。",
+          "管理 PostgreSQL 数据库，使用 Docker 容器化。",
+          "集成 Redis 缓存与 Resend 邮件服务。",
+          "实施单元测试、集成测试与稳健的安全防护。"
+        ]
+      },
+      {
+        "role": "全栈 Web 开发者",
+        "company": "Car Palace - 电子商务平台",
+        "date": "2026",
+        "bullets": [
+          "使用 Next.js 和 Tailwind CSS 开发电商平台。",
+          "Python 后端（FastAPI）保证交互的灵活与流畅。",
+          "使用 SQLAlchemy 保障数据库安全。",
+          "架构设计面向高并发与抵御网络攻击。"
+        ]
+      },
+      {
+        "role": "后端 Web 开发者",
+        "company": "Touche Pas au Klaxon - 内网应用",
+        "date": "2026",
+        "bullets": [
+          "使用 PHP 开发拼车内网应用。",
+          "使用 Bootstrap 和 SCSS 进行前端设计。",
+          "管理 PostgreSQL 数据库并部署至 Render。",
+          "实施测试与 CI/CD。"
+        ]
+      },
+      {
+        "role": "前端 Web 开发者",
+        "company": "Flyer DevWeb - 虚拟名片",
+        "date": "2026",
+        "bullets": [
+          "使用 Next.js 和 Tailwind CSS 编写服务宣传单。",
+          "采用移动优先（Mobile-First）理念，适合社交分享。",
+          "优化导出与跨设备便捷分享。"
+        ]
+      }
+    ],
+    "edu": {
+      "degree": "Web 开发学士学位",
+      "school": "Centre Européen de Formation (CEF)",
+      "date": "2025 - 2027"
+    }
+  }
+}

@@ -1,106 +1,96 @@
 import type { Metadata } from "next";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 
-export const metadata: Metadata = {
-  title: "Politique de Confidentialité",
-  description:
-    "Politique de confidentialité et de protection des données personnelles (RGPD) du portfolio de Matteo Ventura.",
-  robots: {
-    index: true,
-    follow: true,
-  },
-};
+interface Props {
+  params: Promise<{ locale: string }>;
+}
 
-export default function PolitiqueConfidentialitePage() {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "Metadata.Privacy" });
+
+  return {
+    title: t("title"),
+    description: t("description"),
+    robots: {
+      index: true,
+      follow: true,
+    },
+  };
+}
+
+export default async function PolitiqueConfidentialitePage({ params }: Props) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+
+  const t = await getTranslations("Legal.privacy");
+  const formattedDate = new Intl.DateTimeFormat(locale, {
+    month: "long",
+    year: "numeric",
+  }).format(new Date());
+
   return (
     <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 max-w-4xl">
       <div className="mb-12">
         <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight mb-4">
-          Politique de Confidentialité
+          {t("title")}
         </h1>
         <p className="text-foreground/60">
-          Dernière mise à jour :{" "}
-          {new Date().toLocaleDateString("fr-FR", {
-            month: "long",
-            year: "numeric",
-          })}
+          {t("lastUpdated")} {formattedDate}
         </p>
       </div>
 
       <div className="prose prose-invert prose-lg max-w-none text-foreground/80">
         <section className="mb-10">
           <h2 className="text-2xl font-bold text-foreground mb-4">
-            1. Introduction
+            {t("s1Title")}
           </h2>
-          <p>
-            La protection de votre vie privée est une priorité. Cette politique
-            de confidentialité explique comment Matteo DevWeb traite vos données
-            personnelles lorsque vous visitez ce site web, conformément au
-            Règlement Général sur la Protection des Données (RGPD).
-          </p>
+          <p>{t("s1P1")}</p>
         </section>
 
         <section className="mb-10">
           <h2 className="text-2xl font-bold text-foreground mb-4">
-            2. Collecte des données
+            {t("s2Title")}
           </h2>
           <p>
-            <strong>
-              Ce site ne collecte aucune donnée personnelle à votre insu.
-            </strong>
+            <strong>{t("s2Strong")}</strong>
           </p>
-          <p>
-            Il n&apos;y a pas de formulaire de contact, pas de cookies
-            publicitaires et pas d&apos;outils de suivi (analytics) intrusifs.
-          </p>
+          <p>{t("s2P1")}</p>
           <ul>
             <li>
-              <strong>Navigation :</strong> Aucune donnée personnelle
-              identifiable n&apos;est enregistrée lors de votre navigation.
+              <strong>{t("s2Li1Strong")}</strong> {t("s2Li1Text")}
             </li>
             <li>
-              <strong>Préférence de thème :</strong> Le choix du mode sombre ou
-              clair est stocké localement dans votre navigateur (via{" "}
-              <code>localStorage</code>) et n&apos;est jamais envoyé à un
-              serveur.
+              <strong>{t("s2Li2Strong")}</strong> {t("s2Li2Text")}{" "}
+              <code>{t("s2Li2Code")}</code>
+              {t("s2Li2TextAfter")}
             </li>
             <li>
-              <strong>Contact :</strong> Si vous choisissez de m&apos;envoyer un
-              e-mail via le bouton de contact, vos coordonnées (nom, e-mail) et
-              le contenu de votre message seront uniquement utilisés pour vous
-              répondre.
+              <strong>{t("s2Li3Strong")}</strong> {t("s2Li3Text")}
             </li>
           </ul>
         </section>
 
         <section className="mb-10">
           <h2 className="text-2xl font-bold text-foreground mb-4">
-            3. Utilisation des données
+            {t("s3Title")}
           </h2>
-          <p>
-            Les données que vous pourriez transmettre volontairement par e-mail
-            sont strictement confidentielles. Elles ne seront en aucun cas
-            vendues, échangées ou transférées à des tiers sans votre
-            consentement, sauf si la loi l&apos;exige.
-          </p>
+          <p>{t("s3P1")}</p>
         </section>
 
         <section className="mb-10">
           <h2 className="text-2xl font-bold text-foreground mb-4">
-            4. Vos droits (RGPD)
+            {t("s4Title")}
           </h2>
-          <p>
-            Conformément à la réglementation européenne, vous disposez des
-            droits suivants concernant vos données personnelles :
-          </p>
+          <p>{t("s4P1")}</p>
           <ul>
-            <li>Droit d&apos;accès et de rectification</li>
-            <li>Droit à l&apos;effacement (droit à l&apos;oubli)</li>
-            <li>Droit à la limitation du traitement</li>
-            <li>Droit d&apos;opposition</li>
+            <li>{t("s4Li1")}</li>
+            <li>{t("s4Li2")}</li>
+            <li>{t("s4Li3")}</li>
+            <li>{t("s4Li4")}</li>
           </ul>
           <p>
-            Pour exercer ces droits, vous pouvez me contacter par e-mail à
-            l&apos;adresse suivante :{" "}
+            {t("s4P2")}{" "}
             <a
               href="mailto:contact.matteo.devweb@gmail.com"
               className="text-accent hover:underline"
@@ -113,23 +103,17 @@ export default function PolitiqueConfidentialitePage() {
 
         <section className="mb-10">
           <h2 className="text-2xl font-bold text-foreground mb-4">
-            5. Sécurité
+            {t("s5Title")}
           </h2>
-          <p>
-            Ce site est conçu avec une approche &quot;Security by Design&quot;.
-            Des mesures techniques strictes (protocoles HTTPS, Content Security
-            Policy stricte, protection contre les failles XSS) sont mises en
-            place pour garantir l&apos;intégrité de votre navigation.
-          </p>
+          <p>{t("s5P1")}</p>
         </section>
 
         <section className="mb-10">
           <h2 className="text-2xl font-bold text-foreground mb-4">
-            6. Contact
+            {t("s6Title")}
           </h2>
           <p>
-            Pour toute question relative à cette politique de confidentialité,
-            vous pouvez me contacter à :{" "}
+            {t("s6P1")}{" "}
             <a
               href="mailto:contact.matteo.devweb@gmail.com"
               className="text-accent hover:underline"

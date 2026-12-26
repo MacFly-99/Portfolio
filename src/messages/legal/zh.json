@@ -1,0 +1,71 @@
+{
+  "Metadata": {
+    "Legal": {
+      "title": "法律声明",
+      "description": "Matteo Ventura 作品集的法律声明。关于发布者、托管服务商及知识产权的信息。"
+    },
+    "Privacy": {
+      "title": "隐私政策",
+      "description": "Matteo Ventura 作品集的隐私政策与个人数据保护（GDPR）说明。"
+    }
+  },
+  "Legal": {
+    "mentions": {
+      "title": "法律声明",
+      "lastUpdated": "最后更新：",
+      "s1Title": "1. 网站发布者",
+      "s1Intro": "本网站为个人作品集，由以下主体发布：",
+      "nameLabel": "姓名：",
+      "nameVal": "Matteo DevWeb",
+      "statusLabel": "身份：",
+      "statusVal": "自由职业者 / 全栈 Web 开发者",
+      "addressLabel": "地址：",
+      "addressVal": "法国 阿讷马斯",
+      "emailLabel": "电子邮件：",
+      "s2Title": "2. 托管服务",
+      "s2Intro": "本网站由以下服务商托管：",
+      "hostLabel": "托管商：",
+      "hostVal": "Vercel Inc.",
+      "hostAddressLabel": "地址：",
+      "hostAddressVal": "440 N Barranca Ave #4133 Covina, CA 91723, 美国",
+      "websiteLabel": "网站：",
+      "s3Title": "3. 知识产权",
+      "s3P1": "除非另有说明，本网站的全部内容（结构、文本、图片、源代码、徽标）均为 Matteo DevWeb 的专有财产。未经作者事先书面许可，禁止以任何方式或手段对网站全部或部分元素进行复制、展示、修改、发布或改编。",
+      "s3P2": "项目展示图片仅供演示之用，其所有权仍归各自作者所有。",
+      "s4Title": "4. 责任限制",
+      "s4P1": "Matteo DevWeb 致力于在本网站上提供尽可能准确和诚实的信息。但对于因本人或提供信息的第三方合作伙伴造成的遗漏、不准确或更新滞后，概不承担责任。",
+      "s5Title": "5. 超链接",
+      "s5P1": "本网站可能包含指向其他网站的超链接。Matteo DevWeb 对这些网站没有任何控制权，对其内容或数据保护实践不承担任何责任。"
+    },
+    "privacy": {
+      "title": "隐私政策",
+      "lastUpdated": "最后更新：",
+      "s1Title": "1. 简介",
+      "s1P1": "保护您的隐私是我们的首要任务。本隐私政策说明 Matteo DevWeb 在您访问本网站时如何根据《通用数据保护条例》（GDPR）处理您的个人数据。",
+      "s2Title": "2. 数据收集",
+      "s2Strong": "本网站在未经您知情的情况下不会收集任何个人数据。",
+      "s2P1": "本网站没有联系表单、没有广告 Cookie，也没有侵入性的跟踪（分析）工具。",
+      "s2Li1Strong": "浏览：",
+      "s2Li1Text": "浏览过程中不会记录任何可识别的个人数据。",
+      "s2Li2Strong": "主题偏好：",
+      "s2Li2Text": "深色或浅色模式的选择仅存储在您的浏览器本地（通过",
+      "s2Li2Code": "localStorage",
+      "s2Li2TextAfter": "），绝不会发送到服务器。",
+      "s2Li3Strong": "联系：",
+      "s2Li3Text": "如果您通过联系按钮向我发送电子邮件，您的信息（姓名、邮箱）及消息内容仅用于回复您。",
+      "s3Title": "3. 数据使用",
+      "s3P1": "您自愿通过电子邮件发送的数据将严格保密。除非法律要求，否则绝不会在未经您同意的情况下出售、交换或转让给第三方。",
+      "s4Title": "4. 您的权利（GDPR）",
+      "s4P1": "根据欧洲法规，您对自己的个人数据享有以下权利：",
+      "s4Li1": "访问权和更正权",
+      "s4Li2": "删除权（被遗忘权）",
+      "s4Li3": "限制处理权",
+      "s4Li4": "反对权",
+      "s4P2": "如需行使这些权利，您可以通过以下邮箱联系我：",
+      "s5Title": "5. 安全",
+      "s5P1": "本网站采用“安全设计（Security by Design）”理念构建。实施严格的技术措施（HTTPS 协议、严格的 Content Security Policy、防范 XSS 漏洞）以保障您的浏览完整性。",
+      "s6Title": "6. 联系",
+      "s6P1": "如对本隐私政策有任何疑问，您可以通过以下方式联系我："
+    }
+  }
+}

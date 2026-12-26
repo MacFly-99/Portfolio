@@ -1,0 +1,71 @@
+{
+  "Metadata": {
+    "Legal": {
+      "title": "Impressum",
+      "description": "Impressum des Portfolios von Matteo Ventura. Informationen zum Herausgeber, Hosting-Anbieter und geistigen Eigentum."
+    },
+    "Privacy": {
+      "title": "Datenschutzerklärung",
+      "description": "Datenschutzerklärung und Schutz personenbezogener Daten (DSGVO) des Portfolios von Matteo Ventura."
+    }
+  },
+  "Legal": {
+    "mentions": {
+      "title": "Impressum",
+      "lastUpdated": "Letzte Aktualisierung:",
+      "s1Title": "1. Herausgeber der Website",
+      "s1Intro": "Diese Website ist ein persönliches Portfolio, herausgegeben von:",
+      "nameLabel": "Name:",
+      "nameVal": "Matteo DevWeb",
+      "statusLabel": "Status:",
+      "statusVal": "Freelance / Full-Stack-Webentwickler",
+      "addressLabel": "Adresse:",
+      "addressVal": "Annemasse, Frankreich",
+      "emailLabel": "E-Mail:",
+      "s2Title": "2. Hosting",
+      "s2Intro": "Diese Website wird gehostet von:",
+      "hostLabel": "Hosting-Anbieter:",
+      "hostVal": "Vercel Inc.",
+      "hostAddressLabel": "Adresse:",
+      "hostAddressVal": "440 N Barranca Ave #4133 Covina, CA 91723, USA",
+      "websiteLabel": "Website:",
+      "s3Title": "3. Geistiges Eigentum",
+      "s3P1": "Die gesamte Website (Struktur, Texte, Bilder, Quellcode, Logo) ist ausschließliches Eigentum von Matteo DevWeb, sofern nicht anders angegeben. Jede Vervielfältigung, Darstellung, Änderung, Veröffentlichung oder Anpassung aller oder eines Teils der Elemente der Website, mit welchen Mitteln oder Verfahren auch immer, ist ohne vorherige schriftliche Genehmigung des Autors untersagt.",
+      "s3P2": "Die Abbildungen der Projekte dienen Demonstrationszwecken und bleiben Eigentum ihrer jeweiligen Urheber.",
+      "s4Title": "4. Haftungsbeschränkung",
+      "s4P1": "Matteo DevWeb bemüht sich, auf dieser Website möglichst genaue und ehrliche Informationen bereitzustellen. Für Auslassungen, Ungenauigkeiten oder Mängel bei der Aktualisierung, sei es durch ihn selbst oder durch Drittpartner, die ihm diese Informationen liefern, kann er jedoch nicht haftbar gemacht werden.",
+      "s5Title": "5. Hyperlinks",
+      "s5P1": "Diese Website kann Hyperlinks zu anderen Websites enthalten. Matteo DevWeb hat keine Kontrolle über diese Websites und lehnt jede Verantwortung für deren Inhalte oder Datenschutzpraktiken ab."
+    },
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "lastUpdated": "Letzte Aktualisierung:",
+      "s1Title": "1. Einleitung",
+      "s1P1": "Der Schutz Ihrer Privatsphäre ist uns ein Anliegen. Diese Datenschutzerklärung erläutert, wie Matteo DevWeb Ihre personenbezogenen Daten beim Besuch dieser Website gemäß der Datenschutz-Grundverordnung (DSGVO) verarbeitet.",
+      "s2Title": "2. Datenerhebung",
+      "s2Strong": "Diese Website erhebt keine personenbezogenen Daten ohne Ihr Wissen.",
+      "s2P1": "Es gibt kein Kontaktformular, keine Werbe-Cookies und keine aufdringlichen Tracking-Tools (Analytics).",
+      "s2Li1Strong": "Navigation:",
+      "s2Li1Text": "Beim Surfen werden keine identifizierbaren personenbezogenen Daten gespeichert.",
+      "s2Li2Strong": "Design-Präferenz:",
+      "s2Li2Text": "Die Wahl zwischen dunklem und hellem Modus wird lokal in Ihrem Browser gespeichert (über",
+      "s2Li2Code": "localStorage",
+      "s2Li2TextAfter": ") und niemals an einen Server gesendet.",
+      "s2Li3Strong": "Kontakt:",
+      "s2Li3Text": "Wenn Sie mir über die Kontaktschaltfläche eine E-Mail senden, werden Ihre Angaben (Name, E-Mail) und der Inhalt Ihrer Nachricht ausschließlich zur Beantwortung verwendet.",
+      "s3Title": "3. Datennutzung",
+      "s3P1": "Daten, die Sie freiwillig per E-Mail übermitteln, werden streng vertraulich behandelt. Sie werden niemals ohne Ihre Einwilligung an Dritte verkauft, ausgetauscht oder weitergegeben, es sei denn, dies ist gesetzlich vorgeschrieben.",
+      "s4Title": "4. Ihre Rechte (DSGVO)",
+      "s4P1": "Gemäß den europäischen Vorschriften haben Sie folgende Rechte bezüglich Ihrer personenbezogenen Daten:",
+      "s4Li1": "Recht auf Auskunft und Berichtigung",
+      "s4Li2": "Recht auf Löschung (Recht auf Vergessenwerden)",
+      "s4Li3": "Recht auf Einschränkung der Verarbeitung",
+      "s4Li4": "Widerspruchsrecht",
+      "s4P2": "Zur Ausübung dieser Rechte können Sie mich per E-Mail unter folgender Adresse kontaktieren:",
+      "s5Title": "5. Sicherheit",
+      "s5P1": "Diese Website wurde nach dem Prinzip \"Security by Design\" konzipiert. Strenge technische Maßnahmen (HTTPS-Protokolle, strikte Content Security Policy, Schutz vor XSS-Schwachstellen) werden eingesetzt, um die Integrität Ihres Surfens zu gewährleisten.",
+      "s6Title": "6. Kontakt",
+      "s6P1": "Bei Fragen zu dieser Datenschutzerklärung können Sie mich unter folgender Adresse kontaktieren:"
+    }
+  }
+}
