@@ -58,7 +58,7 @@ export default async function CVPage({ params }: Props) {
         </div>
 
         <a
-          href="/api/cv"
+          href={`/api/cv?locale=${locale}`}
           download
           className="shrink-0 inline-flex items-center gap-2 bg-accent text-white px-6 py-3 rounded-xl font-semibold hover:bg-accent/90 transition-all hover:shadow-[0_0_20px_rgba(59,130,246,0.3)] hover:scale-105 active:scale-95 cursor-pointer"
         >
