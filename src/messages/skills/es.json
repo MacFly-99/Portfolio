@@ -1,0 +1,22 @@
+{
+  "Skills": {
+    "categories": {
+      "frontend": {
+        "title": "Frontend",
+        "description": "Creación de interfaces modernas, reactivas y accesibles."
+      },
+      "backend": {
+        "title": "Backend",
+        "description": "Desarrollo de API robustas, seguras y eficientes."
+      },
+      "tools": {
+        "title": "Herramientas y DevOps",
+        "description": "Gestión del ciclo de vida de las aplicaciones y despliegue."
+      },
+      "concepts": {
+        "title": "Conceptos y Calidad",
+        "description": "Buenas prácticas para aplicaciones eficientes y seguras."
+      }
+    }
+  }
+}

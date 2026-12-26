@@ -1,13 +1,13 @@
+export type SkillCategoryId = "frontend" | "backend" | "tools" | "concepts";
+
 export interface SkillCategory {
-  title: string;
-  description: string;
+  id: SkillCategoryId;
   skills: string[];
 }
 
 export const skillsData: SkillCategory[] = [
   {
-    title: "Frontend",
-    description: "Création d'interfaces modernes, réactives et accessibles.",
+    id: "frontend",
     skills: [
       "React",
       "Next.js",
@@ -26,8 +26,7 @@ export const skillsData: SkillCategory[] = [
     ],
   },
   {
-    title: "Backend",
-    description: "Développement d'API robustes, sécurisées et performantes.",
+    id: "backend",
     skills: [
       "Node.js",
       "Express.js",
@@ -48,8 +47,7 @@ export const skillsData: SkillCategory[] = [
     ],
   },
   {
-    title: "Outils & DevOps",
-    description: "Gestion du cycle de vie des applications et déploiement.",
+    id: "tools",
     skills: [
       "Git / GitHub",
       "Vercel",
@@ -64,9 +62,7 @@ export const skillsData: SkillCategory[] = [
     ],
   },
   {
-    title: "Concepts & Qualité",
-    description:
-      "Bonnes pratiques pour des applications performantes et sûres.",
+    id: "concepts",
     skills: [
       "SEO",
       "Performance Web (Core Web Vitals)",

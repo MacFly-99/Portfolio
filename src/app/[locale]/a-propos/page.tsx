@@ -29,6 +29,7 @@ export default async function AboutPage({ params }: Props) {
   setRequestLocale(locale);
 
   const t = await getTranslations("About");
+  const tSkills = await getTranslations("Skills");
   const nonce = (await headers()).get("x-nonce") ?? undefined;
 
   const localePath = locale === "fr" ? "" : `/${locale}`;
@@ -117,30 +118,37 @@ export default async function AboutPage({ params }: Props) {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
-            {skillsData.map((category) => (
-              <div
-                key={category.title}
-                className="rounded-xl border border-white/10 bg-background/40 backdrop-blur-md p-6 transition-all duration-300 hover:border-accent/50 hover:shadow-[0_0_30px_rgba(59,130,246,0.1)] group"
-              >
-                <h3 className="text-xl font-bold tracking-tight mb-2 group-hover:text-accent transition-colors">
-                  {category.title}
-                </h3>
-                <p className="text-sm text-foreground/60 mb-6">
-                  {category.description}
-                </p>
+            {skillsData.map((category) => {
+              const title = tSkills(`categories.${category.id}.title`);
+              const description = tSkills(
+                `categories.${category.id}.description`,
+              );
 
-                <div className="flex flex-wrap gap-2">
-                  {category.skills.map((skill) => (
-                    <span
-                      key={skill}
-                      className="rounded-md bg-white/5 px-2.5 py-1 text-xs font-medium text-foreground/80 border border-white/10 group-hover:border-accent/20 transition-colors"
-                    >
-                      {skill}
-                    </span>
-                  ))}
+              return (
+                <div
+                  key={category.id}
+                  className="rounded-xl border border-white/10 bg-background/40 backdrop-blur-md p-6 transition-all duration-300 hover:border-accent/50 hover:shadow-[0_0_30px_rgba(59,130,246,0.1)] group"
+                >
+                  <h3 className="text-xl font-bold tracking-tight mb-2 group-hover:text-accent transition-colors">
+                    {title}
+                  </h3>
+                  <p className="text-sm text-foreground/60 mb-6">
+                    {description}
+                  </p>
+
+                  <div className="flex flex-wrap gap-2">
+                    {category.skills.map((skill) => (
+                      <span
+                        key={skill}
+                        className="rounded-md bg-white/5 px-2.5 py-1 text-xs font-medium text-foreground/80 border border-white/10 group-hover:border-accent/20 transition-colors"
+                      >
+                        {skill}
+                      </span>
+                    ))}
+                  </div>
                 </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </section>
       </div>

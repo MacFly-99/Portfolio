@@ -9,15 +9,17 @@ export default getRequestConfig(async ({ requestLocale }) => {
     : routing.defaultLocale;
 
   const baseMessages = (await import(`../messages/${locale}.json`)).default;
-  const projectMessages = (
-    await import(`../messages/projects/${locale}.json`)
-  ).default;
+  const projectMessages = (await import(`../messages/projects/${locale}.json`))
+    .default;
+  const skillMessages = (await import(`../messages/skills/${locale}.json`))
+    .default;
 
   return {
     locale,
     messages: {
       ...baseMessages,
       ...projectMessages,
+      ...skillMessages,
       Metadata: {
         ...baseMessages.Metadata,
         ...projectMessages.Metadata,

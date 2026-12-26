@@ -1,0 +1,22 @@
+{
+  "Skills": {
+    "categories": {
+      "frontend": {
+        "title": "フロントエンド",
+        "description": "モダンでレスポンシブ、アクセシブルなインターフェースの構築。"
+      },
+      "backend": {
+        "title": "バックエンド",
+        "description": "堅牢で安全、高性能なAPIの開発。"
+      },
+      "tools": {
+        "title": "ツール & DevOps",
+        "description": "アプリケーションのライフサイクル管理とデプロイ。"
+      },
+      "concepts": {
+        "title": "コンセプト & 品質",
+        "description": "高性能で安全なアプリケーションのためのベストプラクティス。"
+      }
+    }
+  }
+}
