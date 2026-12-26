@@ -22,5 +22,36 @@
     "title": "Page not found",
     "description": "Sorry, the page you are looking for does not exist, has been removed, or is temporarily unavailable.",
     "backHome": "Back to home"
+  },
+  "Metadata": {
+    "Home": {
+      "title": "Matteo DevWeb — Full Stack Web Developer",
+      "description": "Portfolio of Matteo DevWeb, full stack web developer specialized in modern frontend and backend frameworks. Discover my projects, background, and get in touch."
+    },
+    "About": {
+      "title": "About",
+      "description": "Discover my background, my development philosophy, and the technologies I use daily to build high-performance web applications."
+    }
+  },
+  "Home": {
+    "badge": "Available for new projects",
+    "greetingPrefix": "Hi, I'm ",
+    "greetingName": "Matteo DevWeb",
+    "intro": "I'm a passionate full stack web developer who loves building modern, high-performance, and secure experiences, applications, and websites.",
+    "ctaServices": "Discover my services",
+    "ctaContact": "Contact me",
+    "projectsTitle": "My Recent Projects"
+  },
+  "About": {
+    "greetingPrefix": "Nice to meet you, I'm ",
+    "greetingName": "Matteo DevWeb",
+    "bio1": "Coming from several educational backgrounds, including logistics, retail, and then hospitality, I retrained in web development about two years ago. Computing has always been a passion of mine, but I had never had the opportunity to dedicate myself fully to it beyond hobbies or pastimes. When I decided to change careers because I was never truly happy in the jobs I held, I chose to turn to web development. I experienced a genuine rebirth and can now say I have found my calling. I turned my passion into an ever-evolving profession in which I thrive.",
+    "bio2": "I still have a lot to learn and explore in web development, but I improve day by day because I deeply love what I do now, and I currently see no other professional field where I would be as happy to grow, offer my services, share my knowledge, and use my experience.",
+    "bio3": "I'd be delighted to tell you about my journey, my passion for coding, and what drives me every day.",
+    "ctaCv": "View my resume",
+    "ctaContact": "Contact me",
+    "skillsTitle": "My Skills",
+    "skillsSubtitle": "The technologies and tools I use to bring web projects to life.",
+    "jsonLdJobTitle": "Web Developer"
   }
 }

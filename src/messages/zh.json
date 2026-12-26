@@ -22,5 +22,36 @@
     "title": "页面未找到",
     "description": "抱歉，您要查找的页面不存在、已被删除或暂时不可用。",
     "backHome": "返回首页"
+  },
+  "Metadata": {
+    "Home": {
+      "title": "Matteo DevWeb — 全栈 Web 开发者",
+      "description": "Matteo DevWeb 的作品集，专注于现代前端与后端框架的全栈 Web 开发者。查看我的项目、经历并与我联系。"
+    },
+    "About": {
+      "title": "关于我",
+      "description": "了解我的经历、开发理念，以及我日常用于打造高性能 Web 应用的技术。"
+    }
+  },
+  "Home": {
+    "badge": "可承接新项目",
+    "greetingPrefix": "你好，我是 ",
+    "greetingName": "Matteo DevWeb",
+    "intro": "我是一名充满热情的全栈 Web 开发者，热衷于打造现代、高性能且安全的体验、应用与网站。",
+    "ctaServices": "了解我的服务",
+    "ctaContact": "联系我",
+    "projectsTitle": "我的近期项目"
+  },
+  "About": {
+    "greetingPrefix": "很高兴认识你，我是 ",
+    "greetingName": "Matteo DevWeb",
+    "bio1": "我此前接受过物流、零售以及餐饮等多个领域的培训，大约两年前转行进入 Web 开发。计算机一直是我的热情所在，但此前除了业余爱好之外，一直没有机会全身心投入。当我决定职业转型，因为过去从事的工作从未让我真正快乐时，我选择了 Web 开发。我经历了一次真正的重生，如今可以说找到了属于自己的道路。我把热情变成了一份不断发展的职业，并乐在其中。",
+    "bio2": "在 Web 开发领域，我还有很多东西要学、要探索，但我每天都在进步，因为我深爱现在所做的事。目前我看不到还有哪个职业领域能让我如此快乐地前进、提供服务、分享知识并运用经验。",
+    "bio3": "很高兴与您分享我的经历、我对代码的热情，以及每天激励我前进的动力。",
+    "ctaCv": "查看我的简历",
+    "ctaContact": "联系我",
+    "skillsTitle": "我的技能",
+    "skillsSubtitle": "我用于实现 Web 项目的技术与工具。",
+    "jsonLdJobTitle": "Web 开发者"
   }
 }

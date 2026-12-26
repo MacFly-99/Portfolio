@@ -22,5 +22,36 @@
     "title": "Page introuvable",
     "description": "Désolé, la page que vous cherchez n'existe pas, a été supprimée ou est temporairement indisponible.",
     "backHome": "Retour à l'accueil"
+  },
+  "Metadata": {
+    "Home": {
+      "title": "Matteo DevWeb — Développeur Web Full Stack",
+      "description": "Portfolio de Matteo DevWeb, développeur web full stack spécialisé en frameworks modernes tant frontend que backend. Découvrez mes projets, mon parcours et contactez-moi."
+    },
+    "About": {
+      "title": "À propos",
+      "description": "Découvrez mon parcours, ma philosophie de développement et les technologies que j'utilise au quotidien pour créer des applications web performantes."
+    }
+  },
+  "Home": {
+    "badge": "Disponible pour de nouveaux projets",
+    "greetingPrefix": "Salut, je suis ",
+    "greetingName": "Matteo DevWeb",
+    "intro": "Je suis un développeur web full stack passionné qui aime créer des expériences, applications et sites web modernes, performants et sécurisés.",
+    "ctaServices": "Découvrir mes services",
+    "ctaContact": "Me contacter",
+    "projectsTitle": "Mes Projets Récents"
+  },
+  "About": {
+    "greetingPrefix": "Enchanté, je suis ",
+    "greetingName": "Matteo DevWeb",
+    "bio1": "Issu de plusieurs formations notamment en logistique, puis dans le commerce de détail et enfin dans la restauration, je me suis reconverti dans le développement web il y a 2 ans environ. L'informatique a toujours été une passion pour moi mais je n'avais jamais eu l'opportunité de m'y consacrer pleinement hors loisir ou passe-temps. Lorsque j'ai décidé de me reconvertir professionnellement car je n'étais jamais vraiment heureux dans les métiers que j'exerçais, j'ai choisi de me tourner vers le développement web. J'ai vécu une véritable renaissance et je peux désormais dire que j'ai trouvé ma voie. J'ai transformé ma passion en un métier en constante évolution dans lequel je m'épanouis.",
+    "bio2": "J'ai encore beaucoup à apprendre et à explorer dans le domaine du développement web mais je me perfectionne de jour en jour car j'aime profondément ce que je fais aujourd'hui et je ne vois actuellement aucun autre secteur professionnel dans lequel je serai aussi heureux d'avancer, de proposer mes services, de partager mes connaissances et d'utiliser mon expérience.",
+    "bio3": "C'est avec plaisir que je vous raconte mon parcours, ma passion pour le code, et ce qui me motive au quotidien.",
+    "ctaCv": "Voir mon CV",
+    "ctaContact": "Me contacter",
+    "skillsTitle": "Mes Compétences",
+    "skillsSubtitle": "Les technologies et outils que j'utilise pour donner vie à des projets web.",
+    "jsonLdJobTitle": "Développeur Web"
   }
 }

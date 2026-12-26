@@ -22,5 +22,36 @@
     "title": "Seite nicht gefunden",
     "description": "Entschuldigung, die gesuchte Seite existiert nicht, wurde entfernt oder ist vorübergehend nicht verfügbar.",
     "backHome": "Zurück zur Startseite"
+  },
+  "Metadata": {
+    "Home": {
+      "title": "Matteo DevWeb — Full-Stack-Webentwickler",
+      "description": "Portfolio von Matteo DevWeb, Full-Stack-Webentwickler mit Spezialisierung auf moderne Frontend- und Backend-Frameworks. Entdecken Sie meine Projekte, meinen Werdegang und kontaktieren Sie mich."
+    },
+    "About": {
+      "title": "Über mich",
+      "description": "Entdecken Sie meinen Werdegang, meine Entwicklungsphilosophie und die Technologien, die ich täglich nutze, um leistungsstarke Webanwendungen zu erstellen."
+    }
+  },
+  "Home": {
+    "badge": "Verfügbar für neue Projekte",
+    "greetingPrefix": "Hallo, ich bin ",
+    "greetingName": "Matteo DevWeb",
+    "intro": "Ich bin ein leidenschaftlicher Full-Stack-Webentwickler, der gerne moderne, leistungsstarke und sichere Erlebnisse, Anwendungen und Websites schafft.",
+    "ctaServices": "Meine Leistungen entdecken",
+    "ctaContact": "Kontakt aufnehmen",
+    "projectsTitle": "Meine neuesten Projekte"
+  },
+  "About": {
+    "greetingPrefix": "Freut mich, ich bin ",
+    "greetingName": "Matteo DevWeb",
+    "bio1": "Nach mehreren Ausbildungen – unter anderem in der Logistik, dann im Einzelhandel und schließlich in der Gastronomie – habe ich vor etwa zwei Jahren in die Webentwicklung umgeschult. Informatik war schon immer eine Leidenschaft für mich, aber ich hatte nie die Gelegenheit, mich ihr außerhalb von Hobbys oder Freizeitbeschäftigungen voll und ganz zu widmen. Als ich mich entschied, beruflich umzusatteln, weil ich in den Berufen, die ich ausübte, nie wirklich glücklich war, wandte ich mich der Webentwicklung zu. Ich erlebte eine wahre Wiedergeburt und kann heute sagen, dass ich meinen Weg gefunden habe. Ich habe meine Leidenschaft in einen sich ständig weiterentwickelnden Beruf verwandelt, in dem ich aufblühe.",
+    "bio2": "In der Webentwicklung gibt es noch viel zu lernen und zu entdecken, aber ich verbessere mich von Tag zu Tag, weil ich das, was ich heute tue, von Herzen liebe und derzeit keinen anderen Berufsbereich sehe, in dem ich so glücklich dabei wäre, voranzukommen, meine Dienste anzubieten, mein Wissen zu teilen und meine Erfahrung einzubringen.",
+    "bio3": "Gerne erzähle ich Ihnen von meinem Werdegang, meiner Leidenschaft fürs Programmieren und dem, was mich täglich antreibt.",
+    "ctaCv": "Meinen Lebenslauf ansehen",
+    "ctaContact": "Kontakt aufnehmen",
+    "skillsTitle": "Meine Fähigkeiten",
+    "skillsSubtitle": "Die Technologien und Werkzeuge, mit denen ich Webprojekte zum Leben erwecke.",
+    "jsonLdJobTitle": "Webentwickler"
   }
 }
