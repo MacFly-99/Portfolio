@@ -1,0 +1,71 @@
+{
+  "Metadata": {
+    "Legal": {
+      "title": "Aviso Legal",
+      "description": "Aviso legal del portafolio de Matteo Ventura. Información sobre el editor, el proveedor de alojamiento y la propiedad intelectual."
+    },
+    "Privacy": {
+      "title": "Política de Privacidad",
+      "description": "Política de privacidad y protección de datos personales (RGPD) del portafolio de Matteo Ventura."
+    }
+  },
+  "Legal": {
+    "mentions": {
+      "title": "Aviso Legal",
+      "lastUpdated": "Última actualización:",
+      "s1Title": "1. Editor del sitio",
+      "s1Intro": "El presente sitio es un portafolio personal editado por:",
+      "nameLabel": "Nombre:",
+      "nameVal": "Matteo DevWeb",
+      "statusLabel": "Estado:",
+      "statusVal": "Freelance / Desarrollador Web Full Stack",
+      "addressLabel": "Dirección:",
+      "addressVal": "Annemasse, Francia",
+      "emailLabel": "Correo electrónico:",
+      "s2Title": "2. Alojamiento",
+      "s2Intro": "Este sitio está alojado por:",
+      "hostLabel": "Proveedor:",
+      "hostVal": "Vercel Inc.",
+      "hostAddressLabel": "Dirección:",
+      "hostAddressVal": "440 N Barranca Ave #4133 Covina, CA 91723, Estados Unidos",
+      "websiteLabel": "Sitio web:",
+      "s3Title": "3. Propiedad intelectual",
+      "s3P1": "Todo el sitio (estructura, textos, imágenes, código fuente, logotipo) es propiedad exclusiva de Matteo DevWeb, salvo indicación contraria. Queda prohibida cualquier reproducción, representación, modificación, publicación o adaptación de todo o parte de los elementos del sitio, por cualquier medio o procedimiento, sin autorización previa por escrito del autor.",
+      "s3P2": "Las imágenes de ilustración de los proyectos se proporcionan a modo de demostración y siguen siendo propiedad de sus respectivos autores.",
+      "s4Title": "4. Limitación de responsabilidad",
+      "s4P1": "Matteo DevWeb se esfuerza por ofrecer en este sitio información lo más precisa y honesta posible. Sin embargo, no podrá ser considerado responsable de omisiones, inexactitudes o carencias en la actualización, ya sean por su parte o por parte de terceros socios que le proporcionen dicha información.",
+      "s5Title": "5. Enlaces hipertextuales",
+      "s5P1": "Este sitio puede contener enlaces hipertextuales a otros sitios. Matteo DevWeb no ejerce ningún control sobre estos sitios y declina toda responsabilidad sobre su contenido o sus prácticas en materia de protección de datos."
+    },
+    "privacy": {
+      "title": "Política de Privacidad",
+      "lastUpdated": "Última actualización:",
+      "s1Title": "1. Introducción",
+      "s1P1": "La protección de su privacidad es una prioridad. Esta política de privacidad explica cómo Matteo DevWeb trata sus datos personales cuando visita este sitio web, de conformidad con el Reglamento General de Protección de Datos (RGPD).",
+      "s2Title": "2. Recogida de datos",
+      "s2Strong": "Este sitio no recoge ningún dato personal sin su conocimiento.",
+      "s2P1": "No hay formulario de contacto, ni cookies publicitarias, ni herramientas de seguimiento (analytics) intrusivas.",
+      "s2Li1Strong": "Navegación:",
+      "s2Li1Text": "No se registra ningún dato personal identificable durante su navegación.",
+      "s2Li2Strong": "Preferencia de tema:",
+      "s2Li2Text": "La elección del modo oscuro o claro se almacena localmente en su navegador (mediante",
+      "s2Li2Code": "localStorage",
+      "s2Li2TextAfter": ") y nunca se envía a un servidor.",
+      "s2Li3Strong": "Contacto:",
+      "s2Li3Text": "Si decide enviarme un correo electrónico a través del botón de contacto, sus datos (nombre, correo electrónico) y el contenido de su mensaje solo se utilizarán para responderle.",
+      "s3Title": "3. Uso de los datos",
+      "s3P1": "Los datos que pueda transmitir voluntariamente por correo electrónico son estrictamente confidenciales. En ningún caso serán vendidos, intercambiados o transferidos a terceros sin su consentimiento, salvo que la ley lo exija.",
+      "s4Title": "4. Sus derechos (RGPD)",
+      "s4P1": "De conformidad con la normativa europea, dispone de los siguientes derechos sobre sus datos personales:",
+      "s4Li1": "Derecho de acceso y rectificación",
+      "s4Li2": "Derecho al olvido (supresión)",
+      "s4Li3": "Derecho a la limitación del tratamiento",
+      "s4Li4": "Derecho de oposición",
+      "s4P2": "Para ejercer estos derechos, puede contactarme por correo electrónico en la siguiente dirección:",
+      "s5Title": "5. Seguridad",
+      "s5P1": "Este sitio está diseñado con un enfoque \"Security by Design\". Se implementan medidas técnicas estrictas (protocolos HTTPS, Content Security Policy estricta, protección contra vulnerabilidades XSS) para garantizar la integridad de su navegación.",
+      "s6Title": "6. Contacto",
+      "s6P1": "Para cualquier pregunta relacionada con esta política de privacidad, puede contactarme en:"
+    }
+  }
+}

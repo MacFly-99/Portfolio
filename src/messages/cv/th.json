@@ -1,0 +1,103 @@
+{
+  "Metadata": {
+    "CV": {
+      "title": "เรซูเม่ของฉัน",
+      "description": "ดูประวัติการทำงาน ประสบการณ์ และการศึกษา ดาวน์โหลดเรซูเม่ในรูปแบบ PDF"
+    }
+  },
+  "CV": {
+    "title": "เรซูเม่ของฉัน",
+    "subtitle": "ดูประวัติโดยละเอียดของฉันด้านล่าง เวอร์ชัน PDF พร้อมให้ดาวน์โหลดและแชร์",
+    "downloadPdf": "ดาวน์โหลด PDF",
+    "role": "นักพัฒนาเว็บ Full Stack",
+    "contactTitle": "ติดต่อ",
+    "location": "Annemasse ฝรั่งเศส",
+    "skillsTitle": "ทักษะ",
+    "languagesTitle": "ภาษา",
+    "profileTitle": "โปรไฟล์",
+    "profileText": "นักพัฒนาที่มีความหลงใหลด้วยประสบการณ์ 2 ปีในการสร้างเว็บแอปพลิเคชันที่ทันสมัย มีประสิทธิภาพ และปลอดภัย โดยเฉพาะการพัฒนา frontend ด้วย React และ Next.js ตลอดจน backend ด้วย PHP/Symfony และ Java Spring สามารถดูแลโปรเจกต์ได้ครบวงจรตั้งแต่ออกแบบสถาปัตยกรรมจนถึงขึ้นระบบจริง",
+    "experienceTitle": "ประสบการณ์ทำงาน",
+    "projectsTitle": "โปรเจกต์ด้านอาชีพและส่วนตัว",
+    "educationTitle": "การศึกษา",
+    "langs": {
+      "fr": { "name": "ฝรั่งเศส", "level": "เจ้าของภาษา" },
+      "en": { "name": "อังกฤษ", "level": "วิชาชีพ" },
+      "it": { "name": "อิตาลี", "level": "ปานกลาง" },
+      "th": { "name": "ไทย", "level": "พื้นฐาน" }
+    },
+    "exp": [
+      {
+        "role": "นักพัฒนาเว็บ Frontend (Freelance)",
+        "company": "L'Association Claie des Sens - เว็บไซต์แนะนำองค์กร",
+        "date": "2026",
+        "bullets": [
+          "พัฒนาเว็บไซต์ด้วย Next.js และ Tailwind CSS",
+          "นำเสนอข้อมูลสมาคม กิจกรรม และระบบสมัครสมาชิก",
+          "ปรับปรุงประสิทธิภาพ (Core Web Vitals) และ SEO ท้องถิ่น",
+          "ดีไซน์ responsive และเข้าถึงได้สำหรับทุกวัย"
+        ]
+      },
+      {
+        "role": "นักพัฒนาเว็บ Frontend (Freelance)",
+        "company": "Les Nuances du Plaisir - เว็บไซต์แนะนำองค์กร",
+        "date": "2026",
+        "bullets": [
+          "พัฒนาเว็บไซต์ด้วย Next.js และ Tailwind CSS",
+          "นำเสนอบริการและปรัชญาของผู้เชี่ยวชาญ",
+          "ปรับปรุงประสิทธิภาพ (Core Web Vitals) และ SEO",
+          "วางระบบความปลอดภัยที่แข็งแกร่ง (GDPR, CSP)"
+        ]
+      }
+    ],
+    "proj": [
+      {
+        "role": "นักพัฒนาเว็บ Full Stack",
+        "company": "DevFact-Flow - แอปพลิเคชัน SaaS (ใบเสนอราคา, ใบแจ้งหนี้)",
+        "date": "2026 - ปัจจุบัน",
+        "bullets": [
+          "พัฒนาแอป SaaS ด้วย Next.js, TypeScript และ Prisma",
+          "จัดการฐานข้อมูล PostgreSQL และคอนเทนเนอร์ด้วย Docker",
+          "ผสาน Redis สำหรับแคช และ Resend สำหรับอีเมล",
+          "เขียนชุดทดสอบ unit, integration และความปลอดภัยที่แข็งแกร่ง"
+        ]
+      },
+      {
+        "role": "นักพัฒนาเว็บ Full Stack",
+        "company": "Car Palace - แพลตฟอร์มอีคอมเมิร์ซ",
+        "date": "2026",
+        "bullets": [
+          "พัฒนาแพลตฟอร์มอีคอมเมิร์ซด้วย Next.js และ Tailwind CSS",
+          "หลังบ้าน Python (FastAPI) เพื่อความยืดหยุ่นและรวดเร็ว",
+          "ใช้ SQLAlchemy เพื่อความปลอดภัยของฐานข้อมูล",
+          "ออกแบบสถาปัตยกรรมรองรับโหลดสูงและต้านทานไซเบอร์โจมตี"
+        ]
+      },
+      {
+        "role": "นักพัฒนาเว็บ Backend",
+        "company": "Touche Pas au Klaxon - แอปพลิเคชันอินทราเน็ต",
+        "date": "2026",
+        "bullets": [
+          "พัฒนาแอปอินทราเน็ตสำหรับรถร่วมทางด้วย PHP",
+          "ออกแบบหน้าบ้านด้วย Bootstrap และ SCSS",
+          "จัดการฐานข้อมูล PostgreSQL และดีพลอยบน Render",
+          "วางระบบทดสอบและ CI/CD"
+        ]
+      },
+      {
+        "role": "นักพัฒนาเว็บ Frontend",
+        "company": "Flyer DevWeb - นามบัตรดิจิทัล",
+        "date": "2026",
+        "bullets": [
+          "สร้างใบปลิวบริการด้วยโค้ด Next.js และ Tailwind CSS",
+          "แนวทาง Mobile-First เหมาะกับการแชร์บนโซเชียลมีเดีย",
+          "ปรับแต่งให้ส่งออกและแชร์ได้ง่ายบนทุกอุปกรณ์"
+        ]
+      }
+    ],
+    "edu": {
+      "degree": "ปริญญาตรีการพัฒนาเว็บ",
+      "school": "Centre Européen de Formation (CEF)",
+      "date": "2025 - 2027"
+    }
+  }
+}

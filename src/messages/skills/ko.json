@@ -1,0 +1,22 @@
+{
+  "Skills": {
+    "categories": {
+      "frontend": {
+        "title": "프런트엔드",
+        "description": "현대적이고 반응형이며 접근 가능한 인터페이스 제작."
+      },
+      "backend": {
+        "title": "백엔드",
+        "description": "견고하고 안전하며 고성능인 API 개발."
+      },
+      "tools": {
+        "title": "도구 및 DevOps",
+        "description": "애플리케이션 수명 주기 관리 및 배포."
+      },
+      "concepts": {
+        "title": "개념 및 품질",
+        "description": "고성능과 안전한 애플리케이션을 위한 모범 사례."
+      }
+    }
+  }
+}

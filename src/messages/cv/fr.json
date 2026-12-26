@@ -1,0 +1,103 @@
+{
+  "Metadata": {
+    "CV": {
+      "title": "Mon CV",
+      "description": "Consultez mon parcours professionnel, mes expériences et mes formations. Téléchargez mon CV au format PDF."
+    }
+  },
+  "CV": {
+    "title": "Mon CV",
+    "subtitle": "Retrouvez mon parcours détaillé ci-dessous. La version PDF est prête à être téléchargée et partagée.",
+    "downloadPdf": "Télécharger en PDF",
+    "role": "Développeur Web Full Stack",
+    "contactTitle": "Contact",
+    "location": "Annemasse, France",
+    "skillsTitle": "Compétences",
+    "languagesTitle": "Langues",
+    "profileTitle": "Profil",
+    "profileText": "Développeur passionné avec 2 années d'expérience dans la création d'applications web modernes, performantes et sécurisées. Particulièrement adepte du développement frontend avec React et Next.js, ainsi que du développement backend avec PHP/Symfony et Java Spring : je suis capable de gérer un projet de A à Z, de la conception de l'architecture à la mise en production.",
+    "experienceTitle": "Expériences Professionnelles",
+    "projectsTitle": "Projets Professionnels & Personnels",
+    "educationTitle": "Formations",
+    "langs": {
+      "fr": { "name": "Français", "level": "Natif" },
+      "en": { "name": "Anglais", "level": "Pro" },
+      "it": { "name": "Italien", "level": "Intermédiaire" },
+      "th": { "name": "Thaïlandais", "level": "Basique" }
+    },
+    "exp": [
+      {
+        "role": "Développeur Web Frontend (Freelance)",
+        "company": "L'Association Claie des Sens - Site vitrine",
+        "date": "2026",
+        "bullets": [
+          "Développement d'un site web vitrine avec Next.js et Tailwind CSS.",
+          "Mise en place de la présentation de l'association, des événements et du système d'adhésion.",
+          "Optimisation des performances (Core Web Vitals) et du SEO local.",
+          "Design responsive et accessible pour tous les âges."
+        ]
+      },
+      {
+        "role": "Développeur Web Frontend (Freelance)",
+        "company": "Les Nuances du Plaisir - Site vitrine",
+        "date": "2026",
+        "bullets": [
+          "Développement d'un site web vitrine avec Next.js et Tailwind CSS.",
+          "Mise en avant des services et de la philosophie du professionnel.",
+          "Optimisation des performances (Core Web Vitals) et du SEO.",
+          "Mise en place d'une sécurité robuste (RGPD, CSP)."
+        ]
+      }
+    ],
+    "proj": [
+      {
+        "role": "Développeur Web Full Stack",
+        "company": "DevFact-Flow - Application SaaS (Devis, factures)",
+        "date": "2026 - Présent",
+        "bullets": [
+          "Développement d'une application SaaS avec Next.js, TypeScript et Prisma.",
+          "Gestion de base de données PostgreSQL, conteneurisation avec Docker.",
+          "Intégration de Redis pour la mise en cache et Resend pour les e-mails.",
+          "Mise en place de tests unitaires, d'intégration et de sécurité robuste."
+        ]
+      },
+      {
+        "role": "Développeur Web Full Stack",
+        "company": "Car Palace - Plateforme E-commerce",
+        "date": "2026",
+        "bullets": [
+          "Développement d'une plateforme e-commerce avec Next.js et Tailwind CSS.",
+          "Backend Python (FastAPI) pour la flexibilité et la fluidité des échanges.",
+          "Utilisation de SQLAlchemy pour la sécurité en base de données.",
+          "Architecture pensée pour la haute charge et la résilience aux cyberattaques."
+        ]
+      },
+      {
+        "role": "Développeur Web Backend",
+        "company": "Touche Pas au Klaxon - Application Intranet",
+        "date": "2026",
+        "bullets": [
+          "Développement d'une application intranet de covoiturage avec PHP.",
+          "Design frontend avec Bootstrap et SCSS.",
+          "Gestion de base de données PostgreSQL et déploiement sur Render.",
+          "Mise en place de tests et de CI/CD."
+        ]
+      },
+      {
+        "role": "Développeur Web Frontend",
+        "company": "Flyer DevWeb - Carte de visite virtuelle",
+        "date": "2026",
+        "bullets": [
+          "Création d'un flyer de prestation codé avec Next.js et Tailwind CSS.",
+          "Approche \"Mobile-First\" pensée pour le partage sur les réseaux sociaux.",
+          "Optimisation pour l'export et le partage facile sur tous les appareils."
+        ]
+      }
+    ],
+    "edu": {
+      "degree": "Licence en Développement Web",
+      "school": "Centre Européen de Formation (CEF)",
+      "date": "2025 - 2027"
+    }
+  }
+}

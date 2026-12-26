@@ -1,0 +1,115 @@
+{
+  "Navigation": {
+    "brand": "Matteo DevWeb",
+    "home": "Home",
+    "projets": "Progetti",
+    "services": "Servizi",
+    "aPropos": "Chi sono",
+    "contact": "Contatti",
+    "cv": "CV",
+    "openMenu": "Apri menu",
+    "closeMenu": "Chiudi menu",
+    "languageSwitcherLabel": "Cambia lingua",
+    "themeToggleLabel": "Cambia tema"
+  },
+  "Footer": {
+    "rights": "Tutti i diritti riservati.",
+    "legal": "Note legali",
+    "privacy": "Informativa sulla privacy",
+    "github": "GitHub"
+  },
+  "NotFound": {
+    "title": "Pagina non trovata",
+    "description": "Spiacenti, la pagina che stai cercando non esiste, è stata rimossa o non è temporaneamente disponibile.",
+    "backHome": "Torna alla home"
+  },
+  "Metadata": {
+    "Home": {
+      "title": "Matteo DevWeb — Sviluppatore Web Full Stack",
+      "description": "Portfolio di Matteo DevWeb, sviluppatore web full stack specializzato in framework moderni sia frontend che backend. Scopri i miei progetti, il mio percorso e contattami."
+    },
+    "About": {
+      "title": "Chi sono",
+      "description": "Scopri il mio percorso, la mia filosofia di sviluppo e le tecnologie che utilizzo quotidianamente per creare applicazioni web performanti."
+    },
+    "Services": {
+      "title": "I Miei Servizi",
+      "description": "Scopri i miei servizi di sviluppo web: creazione di siti vetrina, MVP, applicazioni web su misura, manutenzione e ottimizzazione SEO. Preventivo gratuito."
+    },
+    "Contact": {
+      "title": "Contatti",
+      "description": "Hai un progetto in mente? Contattami direttamente via e-mail o trovami sui miei social network."
+    }
+  },
+  "Home": {
+    "badge": "Disponibile per nuovi progetti",
+    "greetingPrefix": "Ciao, sono ",
+    "greetingName": "Matteo DevWeb",
+    "intro": "Sono uno sviluppatore web full stack appassionato che ama creare esperienze, applicazioni e siti web moderni, performanti e sicuri.",
+    "ctaServices": "Scopri i miei servizi",
+    "ctaContact": "Contattami",
+    "projectsTitle": "I Miei Progetti Recenti"
+  },
+  "About": {
+    "greetingPrefix": "Piacere, sono ",
+    "greetingName": "Matteo DevWeb",
+    "bio1": "Proveniente da diversi percorsi formativi, tra cui logistica, poi commercio al dettaglio e infine ristorazione, mi sono riconvertito allo sviluppo web circa 2 anni fa. L'informatica è sempre stata una passione per me, ma non avevo mai avuto l'opportunità di dedicarmici pienamente al di fuori di hobby o passatempi. Quando ho deciso di riconvertirmi professionalmente perché non ero mai davvero felice nei mestieri che svolgevo, ho scelto di rivolgermi allo sviluppo web. Ho vissuto una vera rinascita e ora posso dire di aver trovato la mia strada. Ho trasformato la mia passione in un mestiere in costante evoluzione in cui mi realizzo.",
+    "bio2": "Ho ancora molto da imparare ed esplorare nel campo dello sviluppo web, ma mi perfeziono giorno dopo giorno perché amo profondamente ciò che faccio oggi e attualmente non vedo nessun altro settore professionale in cui sarei altrettanto felice di avanzare, offrire i miei servizi, condividere le mie conoscenze e usare la mia esperienza.",
+    "bio3": "È un piacere raccontarti il mio percorso, la mia passione per il codice e ciò che mi motiva ogni giorno.",
+    "ctaCv": "Vedi il mio CV",
+    "ctaContact": "Contattami",
+    "skillsTitle": "Le Mie Competenze",
+    "skillsSubtitle": "Le tecnologie e gli strumenti che utilizzo per dare vita a progetti web.",
+    "jsonLdJobTitle": "Sviluppatore Web"
+  },
+  "Services": {
+    "jsonLdName": "Matteo Ventura - Sviluppatore Web",
+    "jsonLdDescription": "Servizi di sviluppo web full stack: siti vetrina, applicazioni web, manutenzione e ottimizzazione.",
+    "jsonLdCatalogName": "Servizi di sviluppo web",
+    "jsonLdOffer1": "Creazione Sito Vetrina",
+    "jsonLdOffer2": "Sviluppo MVP / Applicazione Web",
+    "jsonLdOffer3": "Manutenzione e Assistenza",
+    "heroTitlePrefix": "I Miei ",
+    "heroTitleAccent": "Servizi",
+    "heroSubtitle": "Che tu abbia bisogno di un semplice sito vetrina per sviluppare la tua attività o di un'applicazione web complessa, ti accompagno dalla progettazione alla messa in produzione.",
+    "offersTitle": "Le Mie Offerte",
+    "offer1Title": "Sito Vetrina",
+    "offer1Description": "Perfetto per presentare la tua attività, i tuoi servizi e generare contatti. Design su misura, veloce e ottimizzato per il posizionamento (SEO).",
+    "offer2Title": "MVP / Applicazione Web",
+    "offer2Description": "Sviluppo di soluzioni su misura: aree membri, dashboard, SaaS, e-commerce. Architettura robusta e scalabile.",
+    "offer3Title": "Manutenzione e Assistenza",
+    "offer3Description": "Aggiornamenti di sicurezza, correzioni di bug, miglioramenti continui e supporto tecnico per rendere duraturo il tuo progetto.",
+    "budgetTitle": "Preventivo gratuito e tariffe adattate al tuo budget!",
+    "budgetDescription": "Ogni progetto è unico. Parliamo insieme delle tue esigenze per trovare la soluzione più adatta.",
+    "commitmentsTitle": "I Miei Impegni",
+    "commitment1Title": "Prestazioni e Ottimizzazione (SEO)",
+    "commitment1Description": "Punteggi di posizionamento ottimali (Lighthouse) e un'esperienza utente fluida e piacevole.",
+    "commitment2Title": "Accessibilità",
+    "commitment2Description": "Siti progettati per essere utilizzabili da tutti, nel rispetto delle norme WCAG.",
+    "commitment3Title": "Audit e Sicurezza Web",
+    "commitment3Description": "Protezione dei tuoi dati e di quelli dei tuoi utenti (GDPR, vulnerabilità XSS, CSRF).",
+    "commitment4Title": "Architettura Cloud e Deployment",
+    "commitment4Description": "Implementazione di infrastrutture moderne (Vercel, CI/CD) per deployment senza interruzioni.",
+    "commitment5Title": "Design Responsive e UI/UX",
+    "commitment5Description": "Un'esperienza perfetta su mobile, tablet e computer, con un design moderno e intuitivo.",
+    "guaranteeTitle": "Risposta garantita entro 24h",
+    "guaranteeDescription": "Hai bisogno di un preventivo o di una semplice informazione? Mi impegno a risponderti entro 24 ore lavorative.",
+    "ctaTitle": "Pronto a dare vita al tuo progetto?",
+    "ctaDescription": "Parliamo delle tue idee, delle tue esigenze e del modo migliore per concretizzarle insieme.",
+    "ctaButton": "Avvia un progetto"
+  },
+  "Contact": {
+    "mailtoSubject": "Presa di contatto - Portfolio",
+    "heroTitle": "Parliamo del tuo progetto",
+    "heroSubtitle": "Che tu abbia un'idea precisa, una domanda o semplicemente voglia di collaborare, la mia casella di posta è sempre aperta.",
+    "cardTitle": "Invia un'e-mail",
+    "cardDescription": "Clicca sul pulsante qui sotto. Si aprirà la tua applicazione di posta predefinita con il mio indirizzo già inserito.",
+    "cardButton": "Scrivimi un messaggio",
+    "locationTitle": "Posizione",
+    "locationCity": "Annemasse, Francia",
+    "locationRemote": "Disponibile per lavoro da remoto",
+    "socialTitle": "Trovami su",
+    "socialGithub": "GitHub",
+    "socialInstagram": "Instagram"
+  }
+}

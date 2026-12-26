@@ -1,0 +1,68 @@
+{
+  "Metadata": {
+    "Projects": {
+      "title": "Mis Proyectos",
+      "description": "Descubre mi portafolio de proyectos. Aplicaciones web modernas, eficientes y seguras, creadas con las últimas tecnologías."
+    },
+    "ProjectDetail": {
+      "notFoundTitle": "Proyecto no encontrado"
+    }
+  },
+  "Projects": {
+    "pageTitle": "Todos mis proyectos",
+    "pageSubtitle": "Una selección de mis trabajos más recientes. Desliza o usa las flechas para descubrir cada proyecto en detalle.",
+    "card": {
+      "details": "Detalles del proyecto",
+      "liveSite": "Sitio en línea",
+      "inProgress": "En curso",
+      "imageComingSoon": "Imagen próximamente...",
+      "viewDetailsAria": "Ver los detalles del proyecto {title}",
+      "previewAlt": "Vista previa del proyecto {title}"
+    },
+    "carousel": {
+      "previous": "Proyecto anterior",
+      "next": "Proyecto siguiente",
+      "goToProject": "Ir al proyecto {index}"
+    },
+    "detail": {
+      "backToProjects": "Volver a proyectos",
+      "inProgress": "En desarrollo",
+      "viewLive": "Ver el sitio en línea",
+      "sourceCode": "Código fuente",
+      "loadingPreview": "Cargando vista previa...",
+      "aboutProject": "Acerca de este proyecto"
+    },
+    "items": {
+      "devfact-flow": {
+        "title": "DevFact-Flow",
+        "shortDescription": "Aplicación SaaS para crear presupuestos, facturas y gestionar gastos.",
+        "longDescription": "Creé esta aplicación SaaS para ayudar a empresas y particulares a gestionar la creación de presupuestos, facturas y gastos de forma eficaz e intuitiva. Utilicé Next.js para el desarrollo de la aplicación, TypeScript para la seguridad del código, Tailwind CSS para un diseño responsive y moderno, Prisma para la gestión de la base de datos PostgreSQL, Docker para la contenedorización, Redis para la caché y Vercel para el despliegue."
+      },
+      "car-palace": {
+        "title": "Car Palace",
+        "shortDescription": "Plataforma de comercio electrónico para comprar y vender repuestos de automóvil.",
+        "longDescription": "Creé esta plataforma de comercio electrónico para la compra y reventa de repuestos de automóvil entre particulares con el fin de simplificar y agilizar las transacciones en este mercado. Construí esta aplicación anticipando los retos de alta carga de tráfico o posibles ciberataques. En el frontend utilicé Next.js con TypeScript para garantizar un código robusto y seguro, y Tailwind CSS para un diseño responsive y moderno. En el backend, Python para la gestión de roles, FastAPI por su flexibilidad y fluidez en los intercambios cliente-servidor, y SQLAlchemy para garantizar una seguridad e integridad óptimas de los datos."
+      },
+      "flyer-devweb": {
+        "title": "Flyer DevWeb",
+        "shortDescription": "Un sencillo flyer de servicios realizado íntegramente en código con enfoque mobile-first.",
+        "longDescription": "Creé este flyer como una tarjeta de visita virtual fácilmente exportable y compartible tanto en ordenador como en móvil o tableta. Para este proyecto opté por un enfoque pensado primero en móviles y, concretamente, en redes sociales. El flyer presenta los servicios ofrecidos, medios de contacto y horarios. Utilicé Next.js para el desarrollo, TypeScript para la seguridad del código y Tailwind CSS para el diseño responsive y moderno."
+      },
+      "l-association-claie-des-sens": {
+        "title": "L'Association Claie des Sens",
+        "shortDescription": "Sitio web para una asociación de acompañamiento y bienestar físico y espiritual.",
+        "longDescription": "Creé este sitio web para una asociación que acompaña a personas de todas las edades y orígenes a sentirse mejor en cuerpo y mente. El sitio presenta la historia de la asociación, junto con unas palabras de la presidenta sobre sus misiones, objetivos y compromisos. También permite unirse a la asociación y participar en talleres, tratamientos y eventos. Utilicé Next.js para el desarrollo, TypeScript para la seguridad del código y Tailwind CSS para el diseño responsive y moderno."
+      },
+      "les-nuances-du-plaisir": {
+        "title": "Les Nuances du Plaisir",
+        "shortDescription": "Sitio web para un sexoterapeuta.",
+        "longDescription": "Creé este sitio web para un sexoterapeuta. El sitio presenta los servicios y competencias del profesional, así como información sobre su experiencia y filosofía. Utilicé Next.js para el desarrollo, TypeScript para la seguridad del código y Tailwind CSS para el diseño responsive y moderno."
+      },
+      "touche-pas-au-klaxon": {
+        "title": "Touche Pas au Klaxon",
+        "shortDescription": "Aplicación intranet de coche compartido.",
+        "longDescription": "Creé esta aplicación intranet para gestionar el coche compartido dentro de una empresa. Permite a los empleados ofrecer y encontrar trayectos, gestionar reservas y comunicarse sobre anuncios. Utilicé PHP para el backend, Bootstrap para el diseño frontend, PostgreSQL para la base de datos y Render para el despliegue."
+      }
+    }
+  }
+}

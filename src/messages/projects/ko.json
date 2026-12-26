@@ -1,0 +1,68 @@
+{
+  "Metadata": {
+    "Projects": {
+      "title": "내 프로젝트",
+      "description": "최신 기술로 제작된 현대적이고 고성능이며 안전한 웹 애플리케이션 포트폴리오를 확인하세요."
+    },
+    "ProjectDetail": {
+      "notFoundTitle": "프로젝트를 찾을 수 없습니다"
+    }
+  },
+  "Projects": {
+    "pageTitle": "모든 프로젝트",
+    "pageSubtitle": "최근 작업물을 엄선했습니다. 스와이프하거나 화살표를 사용해 각 프로젝트를 자세히 살펴보세요.",
+    "card": {
+      "details": "프로젝트 상세",
+      "liveSite": "라이브 사이트",
+      "inProgress": "진행 중",
+      "imageComingSoon": "이미지 준비 중...",
+      "viewDetailsAria": "{title} 프로젝트 상세 보기",
+      "previewAlt": "{title} 프로젝트 미리보기"
+    },
+    "carousel": {
+      "previous": "이전 프로젝트",
+      "next": "다음 프로젝트",
+      "goToProject": "{index}번 프로젝트로 이동"
+    },
+    "detail": {
+      "backToProjects": "프로젝트 목록으로",
+      "inProgress": "개발 중",
+      "viewLive": "라이브 사이트 보기",
+      "sourceCode": "소스 코드",
+      "loadingPreview": "미리보기 로딩 중...",
+      "aboutProject": "프로젝트 소개"
+    },
+    "items": {
+      "devfact-flow": {
+        "title": "DevFact-Flow",
+        "shortDescription": "견적서, 인보이스 생성 및 지출 관리를 위한 SaaS 애플리케이션.",
+        "longDescription": "기업과 개인이 견적서, 인보이스 생성 및 지출 관리를 효율적이고 직관적으로 처리할 수 있도록 이 SaaS 애플리케이션을 만들었습니다. Next.js로 개발했고 TypeScript로 코드 안전성을 확보했으며 Tailwind CSS로 현대적이고 반응형인 디자인을 구현했습니다. PostgreSQL 관리는 Prisma, 컨테이너화는 Docker, 캐싱은 Redis, 배포는 Vercel을 사용했습니다."
+      },
+      "car-palace": {
+        "title": "Car Palace",
+        "shortDescription": "자동차 부품 거래를 위한 이커머스 플랫폼.",
+        "longDescription": "개인 간 자동차 부품 매매를 간소화하고 원활하게 하기 위해 이 이커머스 플랫폼을 만들었습니다. 높은 트래픽 부하와 사이버 공격 가능성을 고려해 설계했습니다. 프런트엔드는 Next.js와 TypeScript로 견고하고 안전한 코드를 작성하고 Tailwind CSS로 반응형 디자인을 구현했습니다. 백엔드는 역할 관리를 위해 Python, 유연한 클라이언트-서버 통신을 위해 FastAPI, 데이터 보안과 무결성을 위해 SQLAlchemy를 사용했습니다."
+      },
+      "flyer-devweb": {
+        "title": "Flyer DevWeb",
+        "shortDescription": "모바일 우선 접근 방식으로 전부 코드로 제작한 간단한 서비스 전단지.",
+        "longDescription": "컴퓨터, 휴대폰, 태블릿에서 쉽게 내보내고 공유할 수 있는 가상 명함 형태의 전단지를 만들었습니다. 휴대폰과 소셜 미디어를 우선 고려한 접근 방식을 택했습니다. 제공 서비스, 연락 방법, 운영 시간을 담았으며 Next.js, TypeScript, Tailwind CSS로 제작했습니다."
+      },
+      "l-association-claie-des-sens": {
+        "title": "L'Association Claie des Sens",
+        "shortDescription": "신체적·정신적 웰빙과 동행을 위한 협회 홈페이지.",
+        "longDescription": "모든 연령과 배경의 사람들이 몸과 마음의 건강을 회복하도록 돕는 협회를 위한 홈페이지를 만들었습니다. 협회의 역사와 회장의 사명·목표·약속 메시지, 가입 및 워크숍·치료·행사 참여 기능을 담았습니다. Next.js, TypeScript, Tailwind CSS로 제작했습니다."
+      },
+      "les-nuances-du-plaisir": {
+        "title": "Les Nuances du Plaisir",
+        "shortDescription": "성 치료사를 위한 홈페이지.",
+        "longDescription": "성 치료사를 위한 홈페이지를 만들었습니다. 전문가의 서비스와 역량, 경험과 철학을 소개합니다. Next.js, TypeScript, Tailwind CSS로 제작했습니다."
+      },
+      "touche-pas-au-klaxon": {
+        "title": "Touche Pas au Klaxon",
+        "shortDescription": "카풀 인트라넷 애플리케이션.",
+        "longDescription": "기업 내 카풀을 관리하기 위한 인트라넷 애플리케이션을 만들었습니다. 직원들이 경로를 제안·검색하고 예약을 관리하며 공지를 공유할 수 있습니다. 백엔드는 PHP, 프런트엔드는 Bootstrap, 데이터베이스는 PostgreSQL, 배포는 Render를 사용했습니다."
+      }
+    }
+  }
+}

@@ -1,5 +1,6 @@
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import Image from "next/image";
+import { useTranslations } from "next-intl";
 import { Project } from "@/types";
 
 interface ProjectCardProps {
@@ -13,12 +14,17 @@ export function ProjectCard({
   detailed = false,
   priority = false,
 }: ProjectCardProps) {
+  const t = useTranslations("Projects");
+  const translatedTitle = t(`items.${project.slug}.title`);
+  const shortDescription = t(`items.${project.slug}.shortDescription`);
+  const longDescription = t(`items.${project.slug}.longDescription`);
+
   return (
     <div className="group relative flex flex-col h-full rounded-xl border border-white/10 bg-background/40 backdrop-blur-md overflow-hidden transition-all duration-300 hover:border-accent/50 hover:shadow-[0_0_30px_rgba(59,130,246,0.15)]">
       <Link
         href={`/projets/${project.slug}`}
         className="absolute inset-0 z-10"
-        aria-label={`Voir les détails du projet ${project.title}`}
+        aria-label={t("card.viewDetailsAria", { title: translatedTitle })}
       />
 
       {/* ESPACE IMAGE */}
@@ -26,7 +32,7 @@ export function ProjectCard({
         {project.imageUrl ? (
           <Image
             src={project.imageUrl}
-            alt={`Aperçu du projet ${project.title}`}
+            alt={t("card.previewAlt", { title: translatedTitle })}
             fill
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
             preload={priority}
@@ -50,7 +56,7 @@ export function ProjectCard({
                 <polyline points="21 15 16 10 5 21"></polyline>
               </svg>
               <span className="text-xs font-mono tracking-wider">
-                Image à venir...
+                {t("card.imageComingSoon")}
               </span>
             </div>
           </div>
@@ -60,21 +66,21 @@ export function ProjectCard({
       <div className="flex flex-col flex-1 p-5">
         <div className="flex items-start justify-between gap-2 mb-3">
           <h3 className="text-xl font-bold tracking-tight group-hover:text-accent transition-colors">
-            {project.title}
+            {translatedTitle}
           </h3>
           {project.status === "in-progress" && (
             <span className="shrink-0 rounded-full bg-accent/10 px-2.5 py-0.5 text-xs font-medium text-accent border border-accent/20">
-              En cours
+              {t("card.inProgress")}
             </span>
           )}
         </div>
 
         <p
-          className={`text-sm text-foreground/70 mb-5 flex-1 ${detailed ? "" : "line-clamp-3"}`}
+          className={`text-sm text-foreground/70 mb-5 flex-1 ${
+            detailed ? "" : "line-clamp-3"
+          }`}
         >
-          {detailed
-            ? project.longDescription || project.shortDescription
-            : project.shortDescription}
+          {detailed ? longDescription || shortDescription : shortDescription}
         </p>
 
         <div className="flex flex-wrap gap-2 mb-5">
@@ -90,7 +96,7 @@ export function ProjectCard({
 
         <div className="flex items-center justify-between mt-auto pt-4 border-t border-white/5">
           <span className="text-sm font-medium text-accent group-hover:underline flex items-center gap-1">
-            Détails du projet
+            {t("card.details")}
             <svg
               width="14"
               height="14"
@@ -100,6 +106,7 @@ export function ProjectCard({
               strokeWidth="2"
               strokeLinecap="round"
               strokeLinejoin="round"
+              className="rtl:-scale-x-100"
             >
               <path d="M5 12h14" />
               <path d="m12 5 7 7-7 7" />
@@ -113,7 +120,7 @@ export function ProjectCard({
               rel="noopener noreferrer"
               className="relative z-20 flex items-center gap-1.5 text-xs font-semibold text-foreground/80 hover:text-white bg-white/5 hover:bg-accent px-3 py-1.5 rounded-md transition-colors border border-white/10 hover:border-accent cursor-pointer"
             >
-              Site en ligne
+              {t("card.liveSite")}
               <svg
                 width="12"
                 height="12"
@@ -123,6 +130,7 @@ export function ProjectCard({
                 strokeWidth="2"
                 strokeLinecap="round"
                 strokeLinejoin="round"
+                className="rtl:-scale-x-100"
               >
                 <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
                 <polyline points="15 3 21 3 21 9" />

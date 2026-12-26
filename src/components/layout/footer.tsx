@@ -1,22 +1,23 @@
-import Link from "next/link";
+import { getTranslations } from "next-intl/server";
+import { Link } from "@/i18n/navigation";
 
 const NAV_LINKS = [
-  { href: "/projets", label: "Projets" },
-  { href: "/services", label: "Services" },
-  { href: "/a-propos", label: "À propos" },
-  { href: "/contact", label: "Contact" },
-  { href: "/cv", label: "CV" },
-];
+  { href: "/projets", key: "projets" },
+  { href: "/services", key: "services" },
+  { href: "/a-propos", key: "aPropos" },
+  { href: "/contact", key: "contact" },
+  { href: "/cv", key: "cv" },
+] as const;
 
 const LEGAL_LINKS = [
-  { href: "/mentions-legales", label: "Mentions légales" },
-  {
-    href: "/politique-de-confidentialite",
-    label: "Politique de confidentialité",
-  },
-];
+  { href: "/mentions-legales", key: "legal" },
+  { href: "/politique-de-confidentialite", key: "privacy" },
+] as const;
 
-export function Footer() {
+export async function Footer() {
+  const tNav = await getTranslations("Navigation");
+  const tFooter = await getTranslations("Footer");
+
   return (
     <footer className="border-t border-white/10 bg-background/50 mt-auto">
       <div className="container mx-auto px-4 py-8 sm:px-6 lg:px-8">
@@ -29,7 +30,7 @@ export function Footer() {
                 href={link.href}
                 className="text-sm text-foreground/70 hover:text-accent transition-colors"
               >
-                {link.label}
+                {tNav(link.key)}
               </Link>
             ))}
           </nav>
@@ -42,7 +43,7 @@ export function Footer() {
                 href={link.href}
                 className="text-sm text-foreground/70 hover:text-accent transition-colors"
               >
-                {link.label}
+                {tFooter(link.key)}
               </Link>
             ))}
             <a
@@ -51,13 +52,13 @@ export function Footer() {
               rel="noopener noreferrer"
               className="text-sm text-foreground/70 hover:text-accent transition-colors"
             >
-              GitHub
+              {tFooter("github")}
             </a>
           </div>
         </div>
 
         <div className="mt-6 text-center text-xs text-foreground/50">
-          © {new Date().getFullYear()} Matteo DevWeb. Tous droits réservés.
+          © {new Date().getFullYear()} Matteo DevWeb. {tFooter("rights")}
         </div>
       </div>
     </footer>

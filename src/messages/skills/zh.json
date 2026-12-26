@@ -1,0 +1,22 @@
+{
+  "Skills": {
+    "categories": {
+      "frontend": {
+        "title": "前端",
+        "description": "打造现代、响应式且无障碍的界面。"
+      },
+      "backend": {
+        "title": "后端",
+        "description": "开发稳健、安全且高性能的 API。"
+      },
+      "tools": {
+        "title": "工具与 DevOps",
+        "description": "管理应用程序生命周期与部署。"
+      },
+      "concepts": {
+        "title": "概念与质量",
+        "description": "构建高性能且安全应用的最佳实践。"
+      }
+    }
+  }
+}

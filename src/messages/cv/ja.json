@@ -1,0 +1,103 @@
+{
+  "Metadata": {
+    "CV": {
+      "title": "履歴書",
+      "description": "職務経歴、実務経験、学歴をご覧ください。PDF形式で履歴書をダウンロードできます。"
+    }
+  },
+  "CV": {
+    "title": "履歴書",
+    "subtitle": "以下に詳細な経歴を記載しています。PDF版はダウンロード・共有可能です。",
+    "downloadPdf": "PDFをダウンロード",
+    "role": "フルスタック Web 開発者",
+    "contactTitle": "お問い合わせ",
+    "location": "フランス・アンマス",
+    "skillsTitle": "スキル",
+    "languagesTitle": "言語",
+    "profileTitle": "プロフィール",
+    "profileText": "モダンで高性能かつ安全なWebアプリケーション開発において2年の経験を持つ情熱的な開発者です。ReactとNext.jsを用いたフロントエンド開発、PHP/SymfonyやJava Springを用いたバックエンド開発を得意とし、アーキテクチャ設計から本番リリースまでプロジェクトを一貫して管理できます。",
+    "experienceTitle": "職務経歴",
+    "projectsTitle": "業務・個人プロジェクト",
+    "educationTitle": "学歴",
+    "langs": {
+      "fr": { "name": "フランス語", "level": "ネイティブ" },
+      "en": { "name": "英語", "level": "ビジネス" },
+      "it": { "name": "イタリア語", "level": "中級" },
+      "th": { "name": "タイ語", "level": "初級" }
+    },
+    "exp": [
+      {
+        "role": "フロントエンド Web 開発者（フリーランス）",
+        "company": "L'Association Claie des Sens - コーポレートサイト",
+        "date": "2026",
+        "bullets": [
+          "Next.jsとTailwind CSSでコーポレートサイトを開発。",
+          "団体紹介、イベント、会員システムを実装。",
+          "パフォーマンス（Core Web Vitals）とローカルSEOを最適化。",
+          "全年齢向けのレスポンシブかつアクセシブルなデザイン。"
+        ]
+      },
+      {
+        "role": "フロントエンド Web 開発者（フリーランス）",
+        "company": "Les Nuances du Plaisir - コーポレートサイト",
+        "date": "2026",
+        "bullets": [
+          "Next.jsとTailwind CSSでコーポレートサイトを開発。",
+          "専門家のサービスと理念を効果的に訴求。",
+          "パフォーマンス（Core Web Vitals）とSEOを最適化。",
+          "堅牢なセキュリティ（GDPR、CSP）を実装。"
+        ]
+      }
+    ],
+    "proj": [
+      {
+        "role": "フルスタック Web 開発者",
+        "company": "DevFact-Flow - SaaSアプリケーション（見積書、請求書）",
+        "date": "2026 - 現在",
+        "bullets": [
+          "Next.js、TypeScript、PrismaでSaaSアプリを開発。",
+          "PostgreSQLデータベース管理、Dockerによるコンテナ化。",
+          "RedisキャッシュとResendメール送信を統合。",
+          "単体・結合テストおよび堅牢なセキュリティテストを実装。"
+        ]
+      },
+      {
+        "role": "フルスタック Web 開発者",
+        "company": "Car Palace - Eコマースプラットフォーム",
+        "date": "2026",
+        "bullets": [
+          "Next.jsとTailwind CSSでEコマースプラットフォームを開発。",
+          "柔軟で円滑な通信のためのPython（FastAPI）バックエンド。",
+          "データベース安全性のためSQLAlchemyを採用。",
+          "高負荷とサイバー攻撃耐性を考慮したアーキテクチャ。"
+        ]
+      },
+      {
+        "role": "バックエンド Web 開発者",
+        "company": "Touche Pas au Klaxon - イントラネットアプリケーション",
+        "date": "2026",
+        "bullets": [
+          "PHPでカーシェア用イントラネットアプリを開発。",
+          "BootstrapとSCSSでフロントエンドを設計。",
+          "PostgreSQLデータベース管理およびRenderへデプロイ。",
+          "テストとCI/CDを構築。"
+        ]
+      },
+      {
+        "role": "フロントエンド Web 開発者",
+        "company": "Flyer DevWeb - デジタル名刺",
+        "date": "2026",
+        "bullets": [
+          "Next.jsとTailwind CSSでサービスチラシをコード実装。",
+          "SNS共有を想定したモバイルファースト設計。",
+          "全デバイスでのエクスポートと共有を最適化。"
+        ]
+      }
+    ],
+    "edu": {
+      "degree": "Web開発学士",
+      "school": "Centre Européen de Formation (CEF)",
+      "date": "2025 - 2027"
+    }
+  }
+}

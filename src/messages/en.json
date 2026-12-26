@@ -1,0 +1,115 @@
+{
+  "Navigation": {
+    "brand": "Matteo DevWeb",
+    "home": "Home",
+    "projets": "Projects",
+    "services": "Services",
+    "aPropos": "About",
+    "contact": "Contact",
+    "cv": "Resume",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "languageSwitcherLabel": "Change language",
+    "themeToggleLabel": "Toggle theme"
+  },
+  "Footer": {
+    "rights": "All rights reserved.",
+    "legal": "Legal notice",
+    "privacy": "Privacy policy",
+    "github": "GitHub"
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "description": "Sorry, the page you are looking for does not exist, has been removed, or is temporarily unavailable.",
+    "backHome": "Back to home"
+  },
+  "Metadata": {
+    "Home": {
+      "title": "Matteo DevWeb — Full Stack Web Developer",
+      "description": "Portfolio of Matteo DevWeb, full stack web developer specialized in modern frontend and backend frameworks. Discover my projects, background, and get in touch."
+    },
+    "About": {
+      "title": "About",
+      "description": "Discover my background, my development philosophy, and the technologies I use daily to build high-performance web applications."
+    },
+    "Services": {
+      "title": "My Services",
+      "description": "Explore my web development services: showcase websites, MVPs, custom web applications, maintenance, and SEO optimization. Free quote."
+    },
+    "Contact": {
+      "title": "Contact",
+      "description": "Have a project in mind? Contact me directly by email or find me on my social networks."
+    }
+  },
+  "Home": {
+    "badge": "Available for new projects",
+    "greetingPrefix": "Hi, I'm ",
+    "greetingName": "Matteo DevWeb",
+    "intro": "I'm a passionate full stack web developer who loves building modern, high-performance, and secure experiences, applications, and websites.",
+    "ctaServices": "Discover my services",
+    "ctaContact": "Contact me",
+    "projectsTitle": "My Recent Projects"
+  },
+  "About": {
+    "greetingPrefix": "Nice to meet you, I'm ",
+    "greetingName": "Matteo DevWeb",
+    "bio1": "Coming from several educational backgrounds, including logistics, retail, and then hospitality, I retrained in web development about two years ago. Computing has always been a passion of mine, but I had never had the opportunity to dedicate myself fully to it beyond hobbies or pastimes. When I decided to change careers because I was never truly happy in the jobs I held, I chose to turn to web development. I experienced a genuine rebirth and can now say I have found my calling. I turned my passion into an ever-evolving profession in which I thrive.",
+    "bio2": "I still have a lot to learn and explore in web development, but I improve day by day because I deeply love what I do now, and I currently see no other professional field where I would be as happy to grow, offer my services, share my knowledge, and use my experience.",
+    "bio3": "I'd be delighted to tell you about my journey, my passion for coding, and what drives me every day.",
+    "ctaCv": "View my resume",
+    "ctaContact": "Contact me",
+    "skillsTitle": "My Skills",
+    "skillsSubtitle": "The technologies and tools I use to bring web projects to life.",
+    "jsonLdJobTitle": "Web Developer"
+  },
+  "Services": {
+    "jsonLdName": "Matteo Ventura - Web Developer",
+    "jsonLdDescription": "Full stack web development services: showcase websites, web applications, maintenance and optimization.",
+    "jsonLdCatalogName": "Web development services",
+    "jsonLdOffer1": "Showcase Website Creation",
+    "jsonLdOffer2": "MVP / Web Application Development",
+    "jsonLdOffer3": "Maintenance & Support",
+    "heroTitlePrefix": "My ",
+    "heroTitleAccent": "Services",
+    "heroSubtitle": "Whether you need a simple showcase website to grow your business or a complex web application, I support you from design to production deployment.",
+    "offersTitle": "My Offers",
+    "offer1Title": "Showcase Website",
+    "offer1Description": "Perfect for presenting your business, services, and generating leads. Custom design, fast and SEO-optimized.",
+    "offer2Title": "MVP / Web Application",
+    "offer2Description": "Custom solution development: member areas, dashboards, SaaS, e-commerce. Robust and scalable architecture.",
+    "offer3Title": "Maintenance & Support",
+    "offer3Description": "Security updates, bug fixes, continuous improvements, and technical support to sustain your project.",
+    "budgetTitle": "Free quote and pricing tailored to your budget!",
+    "budgetDescription": "Every project is unique. Let's discuss your needs together to find the most suitable solution.",
+    "commitmentsTitle": "My Commitments",
+    "commitment1Title": "Performance & Optimization (SEO)",
+    "commitment1Description": "Top SEO scores (Lighthouse) and a smooth, enjoyable user experience.",
+    "commitment2Title": "Accessibility",
+    "commitment2Description": "Websites designed to be usable by everyone, complying with WCAG standards.",
+    "commitment3Title": "Web Audit & Security",
+    "commitment3Description": "Protecting your data and your users' data (GDPR, XSS, CSRF vulnerabilities).",
+    "commitment4Title": "Cloud Architecture & Deployment",
+    "commitment4Description": "Setting up modern infrastructures (Vercel, CI/CD) for zero-downtime deployments.",
+    "commitment5Title": "Responsive Design & UI/UX",
+    "commitment5Description": "A flawless experience on mobile, tablet, and desktop, with a modern and intuitive design.",
+    "guaranteeTitle": "Guaranteed response within 24h",
+    "guaranteeDescription": "Need a quote or simple information? I commit to replying within 24 business hours.",
+    "ctaTitle": "Ready to bring your project to life?",
+    "ctaDescription": "Let's discuss your ideas, your needs, and the best way to make them happen together.",
+    "ctaButton": "Start a project"
+  },
+  "Contact": {
+    "mailtoSubject": "Project Inquiry - Portfolio",
+    "heroTitle": "Let's discuss your project",
+    "heroSubtitle": "Whether you have a specific idea, a question, or just want to collaborate, my inbox is always open.",
+    "cardTitle": "Send me an email",
+    "cardDescription": "Click the button below. It will open your default email app with my address pre-filled.",
+    "cardButton": "Write me a message",
+    "locationTitle": "Location",
+    "locationCity": "Annemasse, France",
+    "locationRemote": "Available for remote work",
+    "socialTitle": "Find me on",
+    "socialGithub": "GitHub",
+    "socialInstagram": "Instagram"
+  }
+}

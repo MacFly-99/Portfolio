@@ -1,0 +1,68 @@
+{
+  "Metadata": {
+    "Projects": {
+      "title": "Mes Projets",
+      "description": "Découvrez mon portfolio de projets. Des applications web modernes, performantes et sécurisées, conçues avec les dernières technologies."
+    },
+    "ProjectDetail": {
+      "notFoundTitle": "Projet introuvable"
+    }
+  },
+  "Projects": {
+    "pageTitle": "Tous mes projets",
+    "pageSubtitle": "Une sélection de mes réalisations les plus récentes. Glissez ou utilisez les flèches pour découvrir chaque projet en détail.",
+    "card": {
+      "details": "Détails du projet",
+      "liveSite": "Site en ligne",
+      "inProgress": "En cours",
+      "imageComingSoon": "Image à venir...",
+      "viewDetailsAria": "Voir les détails du projet {title}",
+      "previewAlt": "Aperçu du projet {title}"
+    },
+    "carousel": {
+      "previous": "Projet précédent",
+      "next": "Projet suivant",
+      "goToProject": "Aller au projet {index}"
+    },
+    "detail": {
+      "backToProjects": "Retour aux projets",
+      "inProgress": "En cours de développement",
+      "viewLive": "Voir le site en ligne",
+      "sourceCode": "Code source",
+      "loadingPreview": "Aperçu en cours de chargement...",
+      "aboutProject": "À propos de ce projet"
+    },
+    "items": {
+      "devfact-flow": {
+        "title": "DevFact-Flow",
+        "shortDescription": "Application SaaS de création de devis, factures et gestion de dépenses.",
+        "longDescription": "J'ai créé cette application SaaS pour aider les entreprises et les particuliers à gérer leur création de devis, factures et gestion de dépenses de manière efficace et intuitive. J'ai utilisé Next.js pour le développement de l'application, TypeScript pour la sécurité du code, Tailwind CSS pour le design responsive et moderne, Prisma pour la gestion de la base de données PostgreSQL, Docker pour la conteneurisation, Redis pour la mise en cache et Vercel pour le déploiement."
+      },
+      "car-palace": {
+        "title": "Car Palace",
+        "shortDescription": "Plateforme e-commerce pour l'achat/vente de pièces détachées automobiles.",
+        "longDescription": "J'ai créé cette plateforme e-commerce d'achat et de revente de pièces détachées automobiles entre particuliers afin de simplifier et fluidifier les transactions sur ce type de marché. J'ai construit cette application en anticipant les défis liés à une forte charge de trafic ou à d'éventuelles cyberattaques. Pour le frontend, j'ai utilisé Next.js avec TypeScript pour garantir un code robuste et sécurisé, et Tailwind CSS pour un design responsive et moderne. Côté backend, Python a été choisi pour la gestion des rôles, FastAPI pour sa flexibilité et la fluidité des échanges client-serveur, et SQLAlchemy pour assurer une sécurité et une intégrité optimales des données."
+      },
+      "flyer-devweb": {
+        "title": "Flyer DevWeb",
+        "shortDescription": "Un simple flyer de prestation et services réalisé entièrement en codage avec une approche mobile-first.",
+        "longDescription": "J'ai créé ce flyer pour avoir comme une carte de visite virtuelle qui serait facilement exportable et partageable tant sur ordinateur que sur téléphone ou tablette. J'ai décidé pour ce projet d'avoir une approche pensée en premier pour les téléphones et plus précisément les réseaux sociaux. Le flyer présente les prestations et services proposés, ainsi que des moyens de contact ou encore des horaires. J'ai utilisé Next.js pour le développement du site, TypeScript pour la sécurité du code, et Tailwind CSS pour le design responsive et moderne."
+      },
+      "l-association-claie-des-sens": {
+        "title": "L'Association Claie des Sens",
+        "shortDescription": "Site vitrine pour une association d'accompagnements et de bien-être physique et spirituel.",
+        "longDescription": "J'ai créé ce site vitrine pour une association qui accompagne des personnes de tout âge et de tout horizon à aller mieux dans leur corps et leur esprit. Le site présente l'histoire de l'association, accompagné de quelques mots de la présidente concernant les missions, les buts et les engagements de l'association. Ce site présente également la possibilité d'adhérer à l'association, et de participer à des ateliers, soins et évènements associatifs. J'ai utilisé Next.js pour le développement du site, TypeScript pour la sécurité du code, et Tailwind CSS pour le design responsive et moderne."
+      },
+      "les-nuances-du-plaisir": {
+        "title": "Les Nuances du Plaisir",
+        "shortDescription": "Site vitrine pour un sexothérapeute.",
+        "longDescription": "J'ai créé ce site vitrine pour un sexothérapeute. Le site présente les services et compétences du professionnel, ainsi que des informations sur son expérience et sa philosophie. J'ai utilisé Next.js pour le développement du site, TypeScript pour la sécurité du code, et Tailwind CSS pour le design responsive et moderne."
+      },
+      "touche-pas-au-klaxon": {
+        "title": "Touche Pas au Klaxon",
+        "shortDescription": "Application intranet de covoiturage.",
+        "longDescription": "J'ai créé cette application intranet pour gérer le covoiturage au sein d'une entreprise. L'application permet aux employés de proposer et de trouver des trajets, de gérer les réservations et de communiquer sur les annonces. J'ai utilisé PHP pour le développement backend, Bootstrap pour le design frontend, PostgreSQL pour la base de données et Render pour le déploiement."
+      }
+    }
+  }
+}

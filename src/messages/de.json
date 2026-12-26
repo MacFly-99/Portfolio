@@ -1,0 +1,115 @@
+{
+  "Navigation": {
+    "brand": "Matteo DevWeb",
+    "home": "Startseite",
+    "projets": "Projekte",
+    "services": "Leistungen",
+    "aPropos": "Über mich",
+    "contact": "Kontakt",
+    "cv": "Lebenslauf",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "languageSwitcherLabel": "Sprache ändern",
+    "themeToggleLabel": "Design wechseln"
+  },
+  "Footer": {
+    "rights": "Alle Rechte vorbehalten.",
+    "legal": "Impressum",
+    "privacy": "Datenschutzerklärung",
+    "github": "GitHub"
+  },
+  "NotFound": {
+    "title": "Seite nicht gefunden",
+    "description": "Entschuldigung, die gesuchte Seite existiert nicht, wurde entfernt oder ist vorübergehend nicht verfügbar.",
+    "backHome": "Zurück zur Startseite"
+  },
+  "Metadata": {
+    "Home": {
+      "title": "Matteo DevWeb — Full-Stack-Webentwickler",
+      "description": "Portfolio von Matteo DevWeb, Full-Stack-Webentwickler mit Spezialisierung auf moderne Frontend- und Backend-Frameworks. Entdecken Sie meine Projekte, meinen Werdegang und kontaktieren Sie mich."
+    },
+    "About": {
+      "title": "Über mich",
+      "description": "Entdecken Sie meinen Werdegang, meine Entwicklungsphilosophie und die Technologien, die ich täglich nutze, um leistungsstarke Webanwendungen zu erstellen."
+    },
+    "Services": {
+      "title": "Meine Leistungen",
+      "description": "Entdecken Sie meine Webentwicklungsleistungen: Erstellung von Unternehmenswebsites, MVPs, maßgeschneiderte Webanwendungen, Wartung und SEO-Optimierung. Kostenloses Angebot."
+    },
+    "Contact": {
+      "title": "Kontakt",
+      "description": "Haben Sie ein Projekt im Kopf? Kontaktieren Sie mich direkt per E-Mail oder finden Sie mich in meinen sozialen Netzwerken."
+    }
+  },
+  "Home": {
+    "badge": "Verfügbar für neue Projekte",
+    "greetingPrefix": "Hallo, ich bin ",
+    "greetingName": "Matteo DevWeb",
+    "intro": "Ich bin ein leidenschaftlicher Full-Stack-Webentwickler, der gerne moderne, leistungsstarke und sichere Erlebnisse, Anwendungen und Websites schafft.",
+    "ctaServices": "Meine Leistungen entdecken",
+    "ctaContact": "Kontakt aufnehmen",
+    "projectsTitle": "Meine neuesten Projekte"
+  },
+  "About": {
+    "greetingPrefix": "Freut mich, ich bin ",
+    "greetingName": "Matteo DevWeb",
+    "bio1": "Nach mehreren Ausbildungen – unter anderem in der Logistik, dann im Einzelhandel und schließlich in der Gastronomie – habe ich vor etwa zwei Jahren in die Webentwicklung umgeschult. Informatik war schon immer eine Leidenschaft für mich, aber ich hatte nie die Gelegenheit, mich ihr außerhalb von Hobbys oder Freizeitbeschäftigungen voll und ganz zu widmen. Als ich mich entschied, beruflich umzusatteln, weil ich in den Berufen, die ich ausübte, nie wirklich glücklich war, wandte ich mich der Webentwicklung zu. Ich erlebte eine wahre Wiedergeburt und kann heute sagen, dass ich meinen Weg gefunden habe. Ich habe meine Leidenschaft in einen sich ständig weiterentwickelnden Beruf verwandelt, in dem ich aufblühe.",
+    "bio2": "In der Webentwicklung gibt es noch viel zu lernen und zu entdecken, aber ich verbessere mich von Tag zu Tag, weil ich das, was ich heute tue, von Herzen liebe und derzeit keinen anderen Berufsbereich sehe, in dem ich so glücklich dabei wäre, voranzukommen, meine Dienste anzubieten, mein Wissen zu teilen und meine Erfahrung einzubringen.",
+    "bio3": "Gerne erzähle ich Ihnen von meinem Werdegang, meiner Leidenschaft fürs Programmieren und dem, was mich täglich antreibt.",
+    "ctaCv": "Meinen Lebenslauf ansehen",
+    "ctaContact": "Kontakt aufnehmen",
+    "skillsTitle": "Meine Fähigkeiten",
+    "skillsSubtitle": "Die Technologien und Werkzeuge, mit denen ich Webprojekte zum Leben erwecke.",
+    "jsonLdJobTitle": "Webentwickler"
+  },
+  "Services": {
+    "jsonLdName": "Matteo Ventura - Webentwickler",
+    "jsonLdDescription": "Full-Stack-Webentwicklungsleistungen: Unternehmenswebsites, Webanwendungen, Wartung und Optimierung.",
+    "jsonLdCatalogName": "Webentwicklungsleistungen",
+    "jsonLdOffer1": "Erstellung von Unternehmenswebsites",
+    "jsonLdOffer2": "MVP- / Webanwendungsentwicklung",
+    "jsonLdOffer3": "Wartung & Support",
+    "heroTitlePrefix": "Meine ",
+    "heroTitleAccent": "Leistungen",
+    "heroSubtitle": "Ob Sie eine einfache Website benötigen, um Ihr Geschäft auszubauen, oder eine komplexe Webanwendung – ich begleite Sie vom Design bis zur Produktionsfreigabe.",
+    "offersTitle": "Meine Angebote",
+    "offer1Title": "Unternehmenswebsite",
+    "offer1Description": "Perfekt, um Ihr Unternehmen und Ihre Leistungen zu präsentieren und Anfragen zu generieren. Maßgeschneidertes Design, schnell und SEO-optimiert.",
+    "offer2Title": "MVP / Webanwendung",
+    "offer2Description": "Entwicklung maßgeschneiderter Lösungen: Mitgliederbereiche, Dashboards, SaaS, E-Commerce. Robuste und skalierbare Architektur.",
+    "offer3Title": "Wartung & Support",
+    "offer3Description": "Sicherheitsupdates, Fehlerbehebungen, kontinuierliche Verbesserungen und technischer Support für die Langlebigkeit Ihres Projekts.",
+    "budgetTitle": "Kostenloses Angebot und Preise angepasst an Ihr Budget!",
+    "budgetDescription": "Jedes Projekt ist einzigartig. Lassen Sie uns gemeinsam Ihre Bedürfnisse besprechen, um die passendste Lösung zu finden.",
+    "commitmentsTitle": "Meine Verpflichtungen",
+    "commitment1Title": "Leistung & Optimierung (SEO)",
+    "commitment1Description": "Optimale SEO-Werte (Lighthouse) und ein flüssiges, angenehmes Benutzererlebnis.",
+    "commitment2Title": "Barrierefreiheit",
+    "commitment2Description": "Websites, die für alle nutzbar sind und den WCAG-Standards entsprechen.",
+    "commitment3Title": "Web-Audit & Sicherheit",
+    "commitment3Description": "Schutz Ihrer Daten und der Daten Ihrer Nutzer (DSGVO, XSS-, CSRF-Schwachstellen).",
+    "commitment4Title": "Cloud-Architektur & Deployment",
+    "commitment4Description": "Einrichtung moderner Infrastrukturen (Vercel, CI/CD) für unterbrechungsfreie Deployments.",
+    "commitment5Title": "Responsive Design & UI/UX",
+    "commitment5Description": "Eine perfekte Erfahrung auf Smartphone, Tablet und Desktop mit modernem und intuitivem Design.",
+    "guaranteeTitle": "Garantierte Antwort innerhalb von 24 Stunden",
+    "guaranteeDescription": "Sie benötigen ein Angebot oder einfache Informationen? Ich verpflichte mich, innerhalb von 24 Arbeitsstunden zu antworten.",
+    "ctaTitle": "Bereit, Ihr Projekt zum Leben zu erwecken?",
+    "ctaDescription": "Lassen Sie uns über Ihre Ideen, Ihre Bedürfnisse und den besten Weg zur gemeinsamen Umsetzung sprechen.",
+    "ctaButton": "Projekt starten"
+  },
+  "Contact": {
+    "mailtoSubject": "Kontaktanfrage - Portfolio",
+    "heroTitle": "Lassen Sie uns über Ihr Projekt sprechen",
+    "heroSubtitle": "Ob Sie eine konkrete Idee, eine Frage oder einfach Lust auf eine Zusammenarbeit haben – mein Postfach ist immer offen.",
+    "cardTitle": "Senden Sie mir eine E-Mail",
+    "cardDescription": "Klicken Sie auf die Schaltfläche unten. Dadurch öffnet sich Ihre Standard-E-Mail-App mit meiner bereits eingetragenen Adresse.",
+    "cardButton": "Nachricht schreiben",
+    "locationTitle": "Standort",
+    "locationCity": "Annemasse, Frankreich",
+    "locationRemote": "Verfügbar für Remote-Arbeit",
+    "socialTitle": "Finden Sie mich auf",
+    "socialGithub": "GitHub",
+    "socialInstagram": "Instagram"
+  }
+}

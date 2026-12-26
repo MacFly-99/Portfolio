@@ -1,0 +1,68 @@
+{
+  "Metadata": {
+    "Projects": {
+      "title": "プロジェクト",
+      "description": "最新技術で構築された、モダンで高性能かつ安全なWebアプリケーションのポートフォリオをご覧ください。"
+    },
+    "ProjectDetail": {
+      "notFoundTitle": "プロジェクトが見つかりません"
+    }
+  },
+  "Projects": {
+    "pageTitle": "すべてのプロジェクト",
+    "pageSubtitle": "最近の制作実績を厳選しました。スワイプまたは矢印で各プロジェクトの詳細をご覧ください。",
+    "card": {
+      "details": "プロジェクト詳細",
+      "liveSite": "公開サイト",
+      "inProgress": "進行中",
+      "imageComingSoon": "画像準備中...",
+      "viewDetailsAria": "プロジェクト {title} の詳細を見る",
+      "previewAlt": "プロジェクト {title} のプレビュー"
+    },
+    "carousel": {
+      "previous": "前のプロジェクト",
+      "next": "次のプロジェクト",
+      "goToProject": "プロジェクト {index} へ移動"
+    },
+    "detail": {
+      "backToProjects": "プロジェクト一覧に戻る",
+      "inProgress": "開発中",
+      "viewLive": "公開サイトを見る",
+      "sourceCode": "ソースコード",
+      "loadingPreview": "プレビュー読み込み中...",
+      "aboutProject": "このプロジェクトについて"
+    },
+    "items": {
+      "devfact-flow": {
+        "title": "DevFact-Flow",
+        "shortDescription": "見積書・請求書作成および経費管理のためのSaaSアプリケーション。",
+        "longDescription": "企業や個人が効率的かつ直感的に見積書・請求書作成と経費管理を行えるよう、このSaaSアプリケーションを開発しました。Next.jsで開発し、TypeScriptでコードの安全性を確保、Tailwind CSSでモダンでレスポンシブなデザインを実現しました。PostgreSQLはPrisma、コンテナ化はDocker、キャッシュはRedis、デプロイはVercelを使用しています。"
+      },
+      "car-palace": {
+        "title": "Car Palace",
+        "shortDescription": "自動車部品の売買向けEコマースプラットフォーム。",
+        "longDescription": "個人間の自動車部品売買を簡素化・円滑化するため、このEコマースプラットフォームを制作しました。高トラフィックやサイバー攻撃の可能性も考慮して設計しています。フロントエンドはNext.jsとTypeScriptで堅牢かつ安全なコードを実現し、Tailwind CSSでレスポンシブデザインを構築しました。バックエンドはロール管理にPython、柔軟な通信にFastAPI、データの安全性と整合性にSQLAlchemyを採用しました。"
+      },
+      "flyer-devweb": {
+        "title": "Flyer DevWeb",
+        "shortDescription": "モバイルファーストで全てコード実装されたシンプルなサービスチラシ。",
+        "longDescription": "PC・スマートフォン・タブレットで簡単にエクスポート・共有できるデジタル名刺のようなチラシを制作しました。スマートフォン、特にSNSでの共有を優先した設計です。提供サービス、連絡手段、営業時間を掲載し、Next.js、TypeScript、Tailwind CSSで構築しました。"
+      },
+      "l-association-claie-des-sens": {
+        "title": "L'Association Claie des Sens",
+        "shortDescription": "身体的・精神的ウェルビーイングと伴走支援を行う協会の紹介サイト。",
+        "longDescription": "あらゆる年齢・背景の人が心身の健康を高められるよう支援する協会のサイトを制作しました。協会の歴史や会長からのメッセージ、入会やワークショップ・施術・イベント参加機能を掲載しています。Next.js、TypeScript、Tailwind CSSで構築しました。"
+      },
+      "les-nuances-du-plaisir": {
+        "title": "Les Nuances du Plaisir",
+        "shortDescription": "セックスセラピスト向けの紹介サイト。",
+        "longDescription": "セックスセラピスト向けの紹介サイトを制作しました。専門家のサービスやスキル、経験、理念を紹介しています。Next.js、TypeScript、Tailwind CSSで構築しました。"
+      },
+      "touche-pas-au-klaxon": {
+        "title": "Touche Pas au Klaxon",
+        "shortDescription": "カーシェア（相乗り）イントラネットアプリケーション。",
+        "longDescription": "社内の相乗りを管理するイントラネットアプリを制作しました。従業員がルートを提案・検索し、予約管理や告知の共有ができます。バックエンドはPHP、フロントエンドはBootstrap、DBはPostgreSQL、デプロイはRenderを使用しています。"
+      }
+    }
+  }
+}

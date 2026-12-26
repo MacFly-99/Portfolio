@@ -1,0 +1,22 @@
+{
+  "Skills": {
+    "categories": {
+      "frontend": {
+        "title": "Frontend",
+        "description": "Erstellung moderner, reaktiver und barrierefreier Oberflächen."
+      },
+      "backend": {
+        "title": "Backend",
+        "description": "Entwicklung robuster, sicherer und leistungsstarker APIs."
+      },
+      "tools": {
+        "title": "Tools & DevOps",
+        "description": "Verwaltung des Anwendungslebenszyklus und Deployment."
+      },
+      "concepts": {
+        "title": "Konzepte & Qualität",
+        "description": "Best Practices für leistungsstarke und sichere Anwendungen."
+      }
+    }
+  }
+}

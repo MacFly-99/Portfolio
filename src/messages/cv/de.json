@@ -1,0 +1,103 @@
+{
+  "Metadata": {
+    "CV": {
+      "title": "Mein Lebenslauf",
+      "description": "Sehen Sie sich meinen beruflichen Werdegang, meine Erfahrungen und meine Ausbildung an. Laden Sie meinen Lebenslauf im PDF-Format herunter."
+    }
+  },
+  "CV": {
+    "title": "Mein Lebenslauf",
+    "subtitle": "Unten finden Sie meinen detaillierten Werdegang. Die PDF-Version steht zum Herunterladen und Teilen bereit.",
+    "downloadPdf": "Als PDF herunterladen",
+    "role": "Full-Stack-Webentwickler",
+    "contactTitle": "Kontakt",
+    "location": "Annemasse, Frankreich",
+    "skillsTitle": "Fähigkeiten",
+    "languagesTitle": "Sprachen",
+    "profileTitle": "Profil",
+    "profileText": "Leidenschaftlicher Entwickler mit 2 Jahren Erfahrung in der Erstellung moderner, leistungsstarker und sicherer Webanwendungen. Besonders begeistert von der Frontend-Entwicklung mit React und Next.js sowie der Backend-Entwicklung mit PHP/Symfony und Java Spring: Ich kann ein Projekt von A bis Z betreuen, vom Architekturdesign bis zur Produktionsfreigabe.",
+    "experienceTitle": "Berufserfahrung",
+    "projectsTitle": "Berufliche & persönliche Projekte",
+    "educationTitle": "Ausbildung",
+    "langs": {
+      "fr": { "name": "Französisch", "level": "Muttersprache" },
+      "en": { "name": "Englisch", "level": "Verhandlungssicher" },
+      "it": { "name": "Italienisch", "level": "Mittelstufe" },
+      "th": { "name": "Thailändisch", "level": "Grundkenntnisse" }
+    },
+    "exp": [
+      {
+        "role": "Frontend-Webentwickler (Freelance)",
+        "company": "L'Association Claie des Sens - Unternehmenswebsite",
+        "date": "2026",
+        "bullets": [
+          "Entwicklung einer Website mit Next.js und Tailwind CSS.",
+          "Umsetzung der Vereinspräsentation, Veranstaltungen und des Mitgliedschaftssystems.",
+          "Optimierung der Leistung (Core Web Vitals) und lokalen SEO.",
+          "Responsives und barrierefreies Design für alle Altersgruppen."
+        ]
+      },
+      {
+        "role": "Frontend-Webentwickler (Freelance)",
+        "company": "Les Nuances du Plaisir - Unternehmenswebsite",
+        "date": "2026",
+        "bullets": [
+          "Entwicklung einer Website mit Next.js und Tailwind CSS.",
+          "Hervorhebung der Leistungen und der Philosophie des Fachmanns.",
+          "Optimierung der Leistung (Core Web Vitals) und SEO.",
+          "Umsetzung robuster Sicherheit (DSGVO, CSP)."
+        ]
+      }
+    ],
+    "proj": [
+      {
+        "role": "Full-Stack-Webentwickler",
+        "company": "DevFact-Flow - SaaS-Anwendung (Angebote, Rechnungen)",
+        "date": "2026 - Heute",
+        "bullets": [
+          "Entwicklung einer SaaS-Anwendung mit Next.js, TypeScript und Prisma.",
+          "Verwaltung der PostgreSQL-Datenbank, Containerisierung mit Docker.",
+          "Integration von Redis für Caching und Resend für E-Mails.",
+          "Umsetzung von Unit-, Integrations- und robusten Sicherheitstests."
+        ]
+      },
+      {
+        "role": "Full-Stack-Webentwickler",
+        "company": "Car Palace - E-Commerce-Plattform",
+        "date": "2026",
+        "bullets": [
+          "Entwicklung einer E-Commerce-Plattform mit Next.js und Tailwind CSS.",
+          "Python-Backend (FastAPI) für Flexibilität und reibungslosen Austausch.",
+          "Verwendung von SQLAlchemy für die Datenbanksicherheit.",
+          "Architektur für hohe Lasten und Widerstandsfähigkeit gegen Cyberangriffe."
+        ]
+      },
+      {
+        "role": "Backend-Webentwickler",
+        "company": "Touche Pas au Klaxon - Intranet-Anwendung",
+        "date": "2026",
+        "bullets": [
+          "Entwicklung einer Intranet-Anwendung für Fahrgemeinschaften mit PHP.",
+          "Frontend-Design mit Bootstrap und SCSS.",
+          "Verwaltung der PostgreSQL-Datenbank und Deployment auf Render.",
+          "Umsetzung von Tests und CI/CD."
+        ]
+      },
+      {
+        "role": "Frontend-Webentwickler",
+        "company": "Flyer DevWeb - Virtuelle Visitenkarte",
+        "date": "2026",
+        "bullets": [
+          "Erstellung eines Leistungs-Flyers mit Next.js und Tailwind CSS.",
+          "Mobile-First-Ansatz für das Teilen in sozialen Netzwerken.",
+          "Optimierung für einfachen Export und Teilen auf allen Geräten."
+        ]
+      }
+    ],
+    "edu": {
+      "degree": "Bachelor in Webentwicklung",
+      "school": "Centre Européen de Formation (CEF)",
+      "date": "2025 - 2027"
+    }
+  }
+}
