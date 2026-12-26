@@ -24,6 +24,7 @@ export default async function NotFound() {
           strokeWidth="2"
           strokeLinecap="round"
           strokeLinejoin="round"
+          className="rtl:-scale-x-100"
         >
           <path d="m15 18-6-6 6-6" />
         </svg>

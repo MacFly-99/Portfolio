@@ -29,7 +29,7 @@ export function ProjectCarousel({ projects }: ProjectCarouselProps) {
         <button
           type="button"
           onClick={prevProject}
-          className="absolute left-0 top-1/2 -translate-y-1/2 z-20 flex h-10 w-10 sm:h-12 sm:w-12 items-center justify-center rounded-full bg-background/80 backdrop-blur-md border border-white/10 text-foreground hover:bg-accent hover:text-white transition-all shadow-lg cursor-pointer"
+          className="absolute inset-s-0 top-1/2 -translate-y-1/2 z-20 flex h-10 w-10 sm:h-12 sm:w-12 items-center justify-center rounded-full bg-background/80 backdrop-blur-md border border-white/10 text-foreground hover:bg-accent hover:text-white transition-all shadow-lg cursor-pointer"
           aria-label={t("carousel.previous")}
         >
           <svg
@@ -41,6 +41,7 @@ export function ProjectCarousel({ projects }: ProjectCarouselProps) {
             strokeWidth="2"
             strokeLinecap="round"
             strokeLinejoin="round"
+            className="rtl:-scale-x-100"
           >
             <path d="m15 18-6-6 6-6" />
           </svg>
@@ -60,7 +61,7 @@ export function ProjectCarousel({ projects }: ProjectCarouselProps) {
         <button
           type="button"
           onClick={nextProject}
-          className="absolute right-0 top-1/2 -translate-y-1/2 z-20 flex h-10 w-10 sm:h-12 sm:w-12 items-center justify-center rounded-full bg-background/80 backdrop-blur-md border border-white/10 text-foreground hover:bg-accent hover:text-white transition-all shadow-lg cursor-pointer"
+          className="absolute inset-e-0 top-1/2 -translate-y-1/2 z-20 flex h-10 w-10 sm:h-12 sm:w-12 items-center justify-center rounded-full bg-background/80 backdrop-blur-md border border-white/10 text-foreground hover:bg-accent hover:text-white transition-all shadow-lg cursor-pointer"
           aria-label={t("carousel.next")}
         >
           <svg
@@ -72,6 +73,7 @@ export function ProjectCarousel({ projects }: ProjectCarouselProps) {
             strokeWidth="2"
             strokeLinecap="round"
             strokeLinejoin="round"
+            className="rtl:-scale-x-100"
           >
             <path d="m9 18 6-6-6-6" />
           </svg>

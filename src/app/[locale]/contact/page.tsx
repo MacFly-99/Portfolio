@@ -39,7 +39,7 @@ export default async function ContactPage({ params }: Props) {
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16">
         {/* Colonne de gauche : Carte de contact bien visible */}
-        <div className="flex flex-col justify-center rounded-2xl border-2 border-accent/40 bg-linear-to-br from-accent/10 via-background/60 to-background p-8 md:p-12 relative overflow-hidden shadow-[0_0_50px_-12px_rgba(59,130,246,0.3)] group">
+        <div className="flex flex-col justify-center rounded-2xl border-2 border-accent/40 bg-linear-to-br from-accent/10 via-background/60 to-background p-8 md:p-12 relative overflow-hidden shadow-[0_0_50px_-12px_rgba(59,130,246,0.3)] group rtl:bg-linear-to-bl">
           {/* Halo lumineux au survol */}
           <div className="absolute inset-0 bg-accent/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 
@@ -60,7 +60,7 @@ export default async function ContactPage({ params }: Props) {
             className="inline-flex items-center justify-between w-full bg-accent text-white px-6 py-4 rounded-xl font-semibold text-lg hover:bg-accent/90 transition-all hover:shadow-[0_0_20px_rgba(59,130,246,0.4)] hover:scale-[1.02] active:scale-95 relative z-10 cursor-pointer"
           >
             <span>{t("cardButton")}</span>
-            <ArrowRight className="w-5 h-5" />
+            <ArrowRight className="w-5 h-5 rtl:-scale-x-100" />
           </a>
 
           <p className="mt-5 text-sm text-center font-medium text-accent/80 relative z-10 tracking-wide">
@@ -99,7 +99,7 @@ export default async function ContactPage({ params }: Props) {
                   <GithubIcon className="h-5 w-5 text-foreground/70 group-hover:text-foreground transition-colors" />
                   <span className="font-medium">{t("socialGithub")}</span>
                 </div>
-                <ArrowRight className="w-4 h-4 text-foreground/30 group-hover:text-accent transition-colors -translate-x-2 group-hover:translate-x-0" />
+                <ArrowRight className="w-4 h-4 text-foreground/30 group-hover:text-accent transition-colors -translate-x-2 group-hover:translate-x-0 rtl:translate-x-2 rtl:group-hover:translate-x-0 rtl:-scale-x-100" />
               </a>
 
               {/* Instagram */}
@@ -113,7 +113,7 @@ export default async function ContactPage({ params }: Props) {
                   <InstagramIcon className="h-5 w-5 text-foreground/70 group-hover:text-foreground transition-colors" />
                   <span className="font-medium">{t("socialInstagram")}</span>
                 </div>
-                <ArrowRight className="w-4 h-4 text-foreground/30 group-hover:text-accent transition-colors -translate-x-2 group-hover:translate-x-0" />
+                <ArrowRight className="w-4 h-4 text-foreground/30 group-hover:text-accent transition-colors -translate-x-2 group-hover:translate-x-0 rtl:translate-x-2 rtl:group-hover:translate-x-0 rtl:-scale-x-100" />
               </a>
             </div>
           </div>

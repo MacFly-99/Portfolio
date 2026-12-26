@@ -159,7 +159,7 @@ export default async function ServicesPage({ params }: Props) {
 
               {/* Encart Devis / Budget (Style Flyer) */}
               <div className="rounded-xl border border-accent/40 bg-accent/5 backdrop-blur-md p-6 mt-6 relative overflow-hidden group">
-                <div className="absolute inset-0 bg-linear-to-r from-accent/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                <div className="absolute inset-0 bg-linear-to-r from-accent/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rtl:bg-linear-to-l" />
                 <div className="flex items-start gap-4 relative z-10">
                   <AlertTriangle className="w-6 h-6 text-accent shrink-0 mt-0.5" />
                   <div>
@@ -267,7 +267,7 @@ export default async function ServicesPage({ params }: Props) {
 
         {/* SECTION REPONSE GARANTIE 24H */}
         <section className="max-w-4xl mx-auto mb-20">
-          <div className="rounded-2xl border-2 border-accent/40 bg-linear-to-br from-accent/10 via-background/60 to-background p-8 text-center relative overflow-hidden shadow-[0_0_50px_-12px_rgba(59,130,246,0.3)]">
+          <div className="rounded-2xl border-2 border-accent/40 bg-linear-to-br from-accent/10 via-background/60 to-background p-8 text-center relative overflow-hidden shadow-[0_0_50px_-12px_rgba(59,130,246,0.3)] rtl:bg-linear-to-bl">
             <div className="absolute inset-0 bg-accent/5 opacity-50" />
             <div className="relative z-10 flex flex-col items-center gap-4">
               <div className="w-16 h-16 rounded-full bg-accent/20 flex items-center justify-center border border-accent/30 shadow-[0_0_20px_rgba(59,130,246,0.2)] mb-2">
@@ -296,7 +296,7 @@ export default async function ServicesPage({ params }: Props) {
             className="inline-flex items-center justify-center gap-2 bg-accent text-white px-8 py-4 rounded-xl font-semibold text-lg hover:bg-accent/90 transition-all hover:shadow-[0_0_20px_rgba(59,130,246,0.4)] hover:scale-105 active:scale-95 cursor-pointer"
           >
             {t("ctaButton")}
-            <ArrowRight className="w-5 h-5" />
+            <ArrowRight className="w-5 h-5 rtl:-scale-x-100" />
           </Link>
         </section>
       </div>

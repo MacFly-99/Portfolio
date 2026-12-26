@@ -68,7 +68,7 @@ export default async function CVPage({ params }: Props) {
       <div className="rounded-2xl border border-white/10 bg-background/60 backdrop-blur-md overflow-hidden shadow-2xl">
         <div className="grid grid-cols-1 md:grid-cols-3">
           {/* Colonne de gauche (Infos & Skills) */}
-          <div className="bg-white/5 p-8 border-b md:border-b-0 md:border-r border-white/10">
+          <div className="bg-white/5 p-8 border-b md:border-b-0 md:border-e border-white/10">
             <div className="mb-10">
               <h2 className="text-3xl font-bold text-foreground mb-1">
                 Matteo
@@ -176,9 +176,9 @@ export default async function CVPage({ params }: Props) {
                 {exp.map((item, idx) => (
                   <div
                     key={idx}
-                    className="relative pl-6 before:absolute before:left-0 before:top-2 before:bottom-0 before:w-px before:bg-white/10"
+                    className="relative ps-6 before:absolute before:inset-s-0 before:top-2 before:bottom-0 before:w-px before:bg-white/10"
                   >
-                    <div className="absolute left-0 top-2 w-2 h-2 rounded-full bg-accent translate-x-[3.5px]"></div>
+                    <div className="absolute inset-s-0 top-2 w-2 h-2 rounded-full bg-accent translate-x-[3.5px] rtl:translate-x-[-3.5px]"></div>
                     <h4 className="text-lg font-bold text-foreground">
                       {item.role}
                     </h4>
@@ -211,9 +211,9 @@ export default async function CVPage({ params }: Props) {
                 {proj.map((item, idx) => (
                   <div
                     key={idx}
-                    className="relative pl-6 before:absolute before:left-0 before:top-2 before:bottom-0 before:w-px before:bg-white/10"
+                    className="relative ps-6 before:absolute before:inset-s-0 before:top-2 before:bottom-0 before:w-px before:bg-white/10"
                   >
-                    <div className="absolute left-0 top-2 w-2 h-2 rounded-full bg-accent translate-x-[3.5px]"></div>
+                    <div className="absolute inset-s-0 top-2 w-2 h-2 rounded-full bg-accent translate-x-[3.5px] rtl:translate-x-[-3.5px]"></div>
                     <h4 className="text-lg font-bold text-foreground">
                       {item.role}
                     </h4>
@@ -243,8 +243,8 @@ export default async function CVPage({ params }: Props) {
               </h3>
 
               <div className="space-y-8">
-                <div className="relative pl-6 before:absolute before:left-0 before:top-2 before:bottom-0 before:w-px before:bg-white/10">
-                  <div className="absolute left-0 top-2 w-2 h-2 rounded-full bg-white/30 translate-x-[3.5px]"></div>
+                <div className="relative ps-6 before:absolute before:inset-s-0 before:top-2 before:bottom-0 before:w-px before:bg-white/10">
+                  <div className="absolute inset-s-0 top-2 w-2 h-2 rounded-full bg-white/30 translate-x-[3.5px] rtl:translate-x-[-3.5px]"></div>
                   <h4 className="text-lg font-bold text-foreground">
                     {edu.degree}
                   </h4>
