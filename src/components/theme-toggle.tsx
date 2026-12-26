@@ -1,11 +1,13 @@
 "use client";
 
 import { useTheme } from "next-themes";
+import { useTranslations } from "next-intl";
 import { useSyncExternalStore } from "react";
 
 const subscribe = () => () => {};
 
 export function ThemeToggle() {
+  const t = useTranslations("Navigation");
   const { theme, setTheme } = useTheme();
   const mounted = useSyncExternalStore(
     subscribe,
@@ -21,9 +23,10 @@ export function ThemeToggle() {
 
   return (
     <button
+      type="button"
       onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
       className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-white/5 text-foreground/80 transition-colors hover:bg-accent hover:text-white cursor-pointer"
-      aria-label="Changer de thème"
+      aria-label={t("themeToggleLabel")}
     >
       {theme === "dark" ? (
         <svg

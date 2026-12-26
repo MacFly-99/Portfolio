@@ -9,7 +9,8 @@
     "cv": "Lebenslauf",
     "openMenu": "Menü öffnen",
     "closeMenu": "Menü schließen",
-    "languageSwitcherLabel": "Sprache ändern"
+    "languageSwitcherLabel": "Sprache ändern",
+    "themeToggleLabel": "Design wechseln"
   },
   "Footer": {
     "rights": "Alle Rechte vorbehalten.",

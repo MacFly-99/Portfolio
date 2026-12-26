@@ -9,7 +9,8 @@
     "cv": "เรซูเม่",
     "openMenu": "เปิดเมนู",
     "closeMenu": "ปิดเมนู",
-    "languageSwitcherLabel": "เปลี่ยนภาษา"
+    "languageSwitcherLabel": "เปลี่ยนภาษา",
+    "themeToggleLabel": "เปลี่ยนธีม"
   },
   "Footer": {
     "rights": "สงวนลิขสิทธิ์",

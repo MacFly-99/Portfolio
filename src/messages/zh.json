@@ -9,7 +9,8 @@
     "cv": "简历",
     "openMenu": "打开菜单",
     "closeMenu": "关闭菜单",
-    "languageSwitcherLabel": "切换语言"
+    "languageSwitcherLabel": "切换语言",
+    "themeToggleLabel": "切换主题"
   },
   "Footer": {
     "rights": "保留所有权利。",

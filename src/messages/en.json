@@ -9,7 +9,8 @@
     "cv": "Resume",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
-    "languageSwitcherLabel": "Change language"
+    "languageSwitcherLabel": "Change language",
+    "themeToggleLabel": "Toggle theme"
   },
   "Footer": {
     "rights": "All rights reserved.",

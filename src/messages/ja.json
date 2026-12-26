@@ -9,7 +9,8 @@
     "cv": "履歴書",
     "openMenu": "メニューを開く",
     "closeMenu": "メニューを閉じる",
-    "languageSwitcherLabel": "言語を変更"
+    "languageSwitcherLabel": "言語を変更",
+    "themeToggleLabel": "テーマを切り替える"
   },
   "Footer": {
     "rights": "無断転載を禁じます。",

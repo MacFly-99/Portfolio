@@ -9,7 +9,8 @@
     "cv": "이력서",
     "openMenu": "메뉴 열기",
     "closeMenu": "메뉴 닫기",
-    "languageSwitcherLabel": "언어 변경"
+    "languageSwitcherLabel": "언어 변경",
+    "themeToggleLabel": "테마 전환"
   },
   "Footer": {
     "rights": "모든 권리 보유.",

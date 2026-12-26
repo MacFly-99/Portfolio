@@ -9,7 +9,8 @@
     "cv": "CV",
     "openMenu": "Ouvrir le menu",
     "closeMenu": "Fermer le menu",
-    "languageSwitcherLabel": "Changer de langue"
+    "languageSwitcherLabel": "Changer de langue",
+    "themeToggleLabel": "Changer de thème"
   },
   "Footer": {
     "rights": "Tous droits réservés.",

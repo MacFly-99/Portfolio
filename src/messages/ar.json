@@ -9,7 +9,8 @@
     "cv": "السيرة الذاتية",
     "openMenu": "فتح القائمة",
     "closeMenu": "إغلاق القائمة",
-    "languageSwitcherLabel": "تغيير اللغة"
+    "languageSwitcherLabel": "تغيير اللغة",
+    "themeToggleLabel": "تبديل المظهر"
   },
   "Footer": {
     "rights": "جميع الحقوق محفوظة.",
