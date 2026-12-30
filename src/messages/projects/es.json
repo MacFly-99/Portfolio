@@ -38,8 +38,8 @@
         "shortDescription": "Aplicación SaaS para crear presupuestos, facturas y gestionar gastos.",
         "longDescription": "Creé esta aplicación SaaS para ayudar a empresas y particulares a gestionar la creación de presupuestos, facturas y gastos de forma eficaz e intuitiva. Utilicé Next.js para el desarrollo de la aplicación, TypeScript para la seguridad del código, Tailwind CSS para un diseño responsive y moderno, Prisma para la gestión de la base de datos PostgreSQL, Docker para la contenedorización, Redis para la caché y Vercel para el despliegue."
       },
-      "car-palace": {
-        "title": "Car Palace",
+      "tchop-auto": {
+        "title": "Tchop Auto",
         "shortDescription": "Plataforma de comercio electrónico para comprar y vender repuestos de automóvil.",
         "longDescription": "Creé esta plataforma de comercio electrónico para la compra y reventa de repuestos de automóvil entre particulares con el fin de simplificar y agilizar las transacciones en este mercado. Construí esta aplicación anticipando los retos de alta carga de tráfico o posibles ciberataques. En el frontend utilicé Next.js con TypeScript para garantizar un código robusto y seguro, y Tailwind CSS para un diseño responsive y moderno. En el backend, Python para la gestión de roles, FastAPI por su flexibilidad y fluidez en los intercambios cliente-servidor, y SQLAlchemy para garantizar una seguridad e integridad óptimas de los datos."
       },

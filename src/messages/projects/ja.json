@@ -38,8 +38,8 @@
         "shortDescription": "見積書・請求書作成および経費管理のためのSaaSアプリケーション。",
         "longDescription": "企業や個人が効率的かつ直感的に見積書・請求書作成と経費管理を行えるよう、このSaaSアプリケーションを開発しました。Next.jsで開発し、TypeScriptでコードの安全性を確保、Tailwind CSSでモダンでレスポンシブなデザインを実現しました。PostgreSQLはPrisma、コンテナ化はDocker、キャッシュはRedis、デプロイはVercelを使用しています。"
       },
-      "car-palace": {
-        "title": "Car Palace",
+      "tchop-auto": {
+        "title": "Tchop Auto",
         "shortDescription": "自動車部品の売買向けEコマースプラットフォーム。",
         "longDescription": "個人間の自動車部品売買を簡素化・円滑化するため、このEコマースプラットフォームを制作しました。高トラフィックやサイバー攻撃の可能性も考慮して設計しています。フロントエンドはNext.jsとTypeScriptで堅牢かつ安全なコードを実現し、Tailwind CSSでレスポンシブデザインを構築しました。バックエンドはロール管理にPython、柔軟な通信にFastAPI、データの安全性と整合性にSQLAlchemyを採用しました。"
       },

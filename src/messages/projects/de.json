@@ -38,8 +38,8 @@
         "shortDescription": "SaaS-Anwendung zur Erstellung von Angeboten, Rechnungen und zur Ausgabenverwaltung.",
         "longDescription": "Ich habe diese SaaS-Anwendung entwickelt, um Unternehmen und Privatpersonen bei der effizienten und intuitiven Erstellung von Angeboten, Rechnungen und der Ausgabenverwaltung zu helfen. Ich nutzte Next.js für die Entwicklung, TypeScript für die Codesicherheit, Tailwind CSS für ein modernes und responsives Design, Prisma für die PostgreSQL-Datenbankverwaltung, Docker für die Containerisierung, Redis für das Caching und Vercel für das Deployment."
       },
-      "car-palace": {
-        "title": "Car Palace",
+      "tchop-auto": {
+        "title": "Tchop Auto",
         "shortDescription": "E-Commerce-Plattform für den Kauf und Verkauf von Kfz-Ersatzteilen.",
         "longDescription": "Ich habe diese E-Commerce-Plattform für den Kauf und Weiterverkauf von Kfz-Ersatzteilen zwischen Privatpersonen erstellt, um Transaktionen in diesem Markt zu vereinfachen. Ich habe die Anwendung mit Blick auf hohe Traffic-Lasten und mögliche Cyberangriffe konzipiert. Im Frontend nutzte ich Next.js mit TypeScript für robusten und sicheren Code sowie Tailwind CSS für ein modernes responsives Design. Im Backend setzte ich auf Python für die Rollenverwaltung, FastAPI für Flexibilität und reibungslosen Client-Server-Austausch sowie SQLAlchemy für optimale Datensicherheit und -integrität."
       },
