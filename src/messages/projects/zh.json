@@ -38,8 +38,8 @@
         "shortDescription": "用于创建报价单、发票和费用管理的 SaaS 应用。",
         "longDescription": "我开发这款 SaaS 应用，旨在帮助企业和个人高效、直观地管理报价单、发票和费用。我使用 Next.js 进行应用开发，TypeScript 保障代码安全，Tailwind CSS 打造现代响应式设计，Prisma 管理 PostgreSQL 数据库，Docker 实现容器化，Redis 用于缓存，Vercel 进行部署。"
       },
-      "car-palace": {
-        "title": "Car Palace",
+      "tchop-auto": {
+        "title": "Tchop Auto",
         "shortDescription": "汽车零配件买卖电子商务平台。",
         "longDescription": "我创建了这个个人之间汽车零配件买卖的电商平台，以简化并提升该市场的交易效率。我在构建应用时充分考虑了高流量负载和潜在网络攻击的挑战。前端使用 Next.js 和 TypeScript 确保代码稳健安全，Tailwind CSS 实现现代响应式设计。后端使用 Python 管理角色，FastAPI 提供灵活的客户端-服务器交互，SQLAlchemy 保证数据安全与完整性。"
       },

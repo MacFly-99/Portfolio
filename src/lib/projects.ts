@@ -22,8 +22,8 @@ export const projects: Project[] = [
   },
   {
     id: "2",
-    title: "Car Palace",
-    slug: "car-palace",
+    title: "Tchop Auto",
+    slug: "tchop-auto",
     technologies: [
       "Next.js",
       "TypeScript",
@@ -31,10 +31,13 @@ export const projects: Project[] = [
       "Python",
       "FastAPI",
       "SQLAlchemy",
+      "PostgreSQL",
+      "Render",
     ],
-    liveUrl: "https:/example.com",
-    githubUrl: "https://github.com/MacFly-99/Car-Palace",
-    status: "in-progress",
+    liveUrl: "https://tchop-auto.vercel.app/",
+    githubUrl: "https://github.com/MacFly-99/Tchop-Auto",
+    imageUrl: "/images/tchop-auto.webp",
+    status: "completed",
   },
   {
     id: "3",
